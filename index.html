@@ -1,0 +1,946 @@
+<!DOCTYPE html>
+<html lang="en-AU" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <title>C&amp;C Makers | Bespoke 3D-Printed Merchandise &amp; NFC Smart Products in Adelaide, SA</title>
+  <meta name="description" content="Custom 2.5D flat-relief 3D-printed coasters, keychains, magnets, and smart NFC table stands crafted locally in Adelaide, South Australia.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&family=Inter:wght@400;500;600&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com?plugins=forms"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'warm-white': '#FAF8F5',
+            'on-warm-white': '#22252A',
+            'light-beige': '#EFEAE2',
+            'on-light-beige': '#22252A',
+            'greige': '#CFC8BE',
+            'charcoal-grey': '#22252A',
+            'on-charcoal-grey': '#FAF8F5',
+            'charcoal-surface': '#2E3132',
+            'on-charcoal-surface': '#FAF8F5',
+            'petrol-blue': '#1B5E73',
+            'on-petrol-blue': '#FFFFFF',
+            'petrol-blue-hover': '#004D61',
+            'petrol-blue-soft': '#DEF4FF',
+            'on-petrol-blue-soft': '#003544',
+            'muted-ink': '#5C5F60',
+            'muted-on-dark': '#C5C7C8'
+          },
+          borderRadius: {
+            'sm': '8px',
+            'DEFAULT': '12px',
+            'md': '12px',
+            'lg': '16px',
+            'xl': '24px',
+            'full': '9999px'
+          },
+          fontFamily: {
+            'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+            'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+            'body': ['"Inter"', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="styles/tokens.css">
+</head>
+<body class="bg-warm-white text-on-warm-white font-body antialiased selection:bg-petrol-blue selection:text-white">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- 1. STICKY NAVIGATION BAR -->
+    <header id="site-header" class="site-header sticky top-0 z-50 bg-warm-white/95 backdrop-blur-sm border-b border-greige">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8 h-20 flex items-center justify-between gap-6">
+        <!-- Brand Logo -->
+        <a href="index.html" class="inline-flex items-center gap-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-petrol-blue rounded-sm">
+          <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M22 9.5C19.8 7.5 16.8 6.5 13.5 7C8.2 7.8 4.5 12.6 5.3 18C6.1 23.4 10.9 27.2 16.3 26.5C18.9 26.2 21.1 24.9 22.7 23" stroke="#22252A" stroke-width="2.75" stroke-linecap="round"/>
+            <path d="M25.5 12.5C23.8 10.9 21.5 10 19 10.3C14.8 10.8 11.8 14.6 12.3 18.8C12.8 23 16.6 26 20.8 25.5C23.2 25.2 25.2 24 26.5 22.2" stroke="#22252A" stroke-width="2.75" stroke-linecap="round"/>
+            <path d="M27.5 15.2C28.8 16.8 28.8 19.2 27.5 20.8" stroke="#1B5E73" stroke-width="2.25" stroke-linecap="round"/>
+            <circle cx="24" cy="18" r="2.75" fill="#1B5E73"/>
+          </svg>
+          <span class="font-headline font-bold text-lg tracking-wider uppercase text-charcoal-grey">C&amp;C MAKERS</span>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-8">
+          <a href="#choose-experience" class="text-sm font-semibold text-charcoal-grey hover:text-petrol-blue transition-colors duration-150">For Business</a>
+          <a href="#choose-experience" class="text-sm font-semibold text-charcoal-grey hover:text-petrol-blue transition-colors duration-150">For Home</a>
+          <a href="#how-nfc-works" class="text-sm font-semibold text-charcoal-grey hover:text-petrol-blue transition-colors duration-150">NFC Solutions</a>
+          <a href="quote-estimator.html" class="text-sm font-semibold text-charcoal-grey hover:text-petrol-blue transition-colors duration-150">Quote Estimator</a>
+          <a href="#local-process" class="text-sm font-semibold text-charcoal-grey hover:text-petrol-blue transition-colors duration-150">About Us</a>
+        </nav>
+
+        <!-- Primary CTA + Mobile Toggle -->
+        <div class="flex items-center gap-2.5">
+          <a href="quote-estimator.html" class="hidden sm:inline-flex items-center justify-center px-5 py-2.5 rounded-md bg-petrol-blue text-on-petrol-blue text-sm font-semibold hover:bg-petrol-blue-hover transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-petrol-blue focus-visible:ring-offset-2 focus-visible:ring-offset-warm-white">
+            Request a Quote
+          </a>
+          <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-md bg-light-beige border border-greige text-charcoal-grey hover:bg-greige/50 transition-colors duration-150">
+            <span class="material-symbols-outlined text-xl" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Drawer -->
+      <nav id="mobile-nav" aria-label="Mobile Navigation" hidden class="lg:hidden bg-warm-white border-t border-greige px-6 py-4 flex flex-col gap-3">
+        <a href="#choose-experience" class="py-2 text-sm font-semibold text-charcoal-grey hover:text-petrol-blue">For Business</a>
+        <a href="#choose-experience" class="py-2 text-sm font-semibold text-charcoal-grey hover:text-petrol-blue">For Home</a>
+        <a href="#how-nfc-works" class="py-2 text-sm font-semibold text-charcoal-grey hover:text-petrol-blue">NFC Solutions</a>
+        <a href="quote-estimator.html" class="py-2 text-sm font-semibold text-petrol-blue">Quote Estimator &amp; AI Preview</a>
+        <a href="#local-process" class="py-2 text-sm font-semibold text-charcoal-grey hover:text-petrol-blue">About Us</a>
+        <a href="quote-estimator.html" class="mt-1 inline-flex items-center justify-center px-5 py-2.5 rounded-md bg-petrol-blue text-on-petrol-blue text-sm font-semibold">Request a Quote</a>
+      </nav>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- 2. HERO SECTION (High-Credibility Split Layout) -->
+      <section class="py-12 lg:py-20 border-b border-greige/70">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+          <!-- Left Column -->
+          <div class="lg:col-span-6 flex flex-col items-start gap-6">
+            <p class="text-sm font-semibold text-petrol-blue tracking-tight flex items-center gap-2">
+              <span class="w-2 h-2 rounded-full bg-petrol-blue" aria-hidden="true"></span>
+              Crafted in Adelaide, Australia · 3D Printed + NFC
+            </p>
+
+            <h1 class="font-display font-bold text-4xl sm:text-5xl lg:text-[54px] lg:leading-[1.08] tracking-tight text-charcoal-grey text-balance">
+              Custom 3D Products That Connect Your Brand With One Tap.
+            </h1>
+
+            <p class="text-base lg:text-lg text-muted-ink max-w-prose leading-relaxed">
+              Tactile flat-relief keychains, coasters, and magnets with embedded NFC technology, built locally for cafés, bars, hotels, and modern spaces.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-4 pt-1">
+              <a href="#product-showcase" class="inline-flex items-center justify-center px-6 py-3.5 rounded-md bg-petrol-blue text-on-petrol-blue text-sm font-semibold hover:bg-petrol-blue-hover transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-petrol-blue focus-visible:ring-offset-2 focus-visible:ring-offset-warm-white">
+                Explore Business Catalogue
+              </a>
+              <a href="quote-estimator.html" class="inline-flex items-center justify-center px-6 py-3.5 rounded-md bg-warm-white text-charcoal-grey text-sm font-semibold border border-greige hover:bg-light-beige transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-petrol-blue focus-visible:ring-offset-2 focus-visible:ring-offset-warm-white">
+                Try Quote Estimator
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Column: 3-Layer Smart Architecture Card -->
+          <div class="lg:col-span-6">
+            <article class="rounded-lg bg-light-beige border border-greige p-5 sm:p-6 shadow-[0_12px_32px_-8px_rgba(34,37,42,0.08)] flex flex-col gap-5">
+              <div class="relative rounded-md overflow-hidden border border-greige bg-warm-white">
+                <img src="assets/images/hero-coaster.jpg" alt="Matte 3D-printed custom café coaster on warm limestone counter" width="1200" height="720" fetchpriority="high" class="w-full h-64 sm:h-72 object-cover">
+                <div class="absolute top-3.5 right-3.5 inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-warm-white/95 border border-greige shadow-sm">
+                  <span class="material-symbols-outlined text-petrol-blue text-base" aria-hidden="true">contactless</span>
+                  <span class="text-xs font-semibold text-charcoal-grey">Tap phone → Opens Digital Menu</span>
+                </div>
+              </div>
+
+              <div class="flex flex-col gap-2.5">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-xs font-semibold text-muted-ink tracking-wide uppercase">3-Layer Smart Architecture</span>
+                  <span id="layer-status-hint" class="text-xs font-semibold text-petrol-blue">Layer 1 selected</span>
+                </div>
+
+                <div class="grid grid-cols-1 gap-2" role="group" aria-label="Product construction layers">
+                  <button type="button" data-layer-btn="1" aria-pressed="true" class="layer-callout-btn w-full text-left rounded-md bg-warm-white border border-petrol-blue p-3.5 flex items-center justify-between gap-4 transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-petrol-blue">
+                    <div class="flex items-center gap-3">
+                      <span class="layer-num inline-flex items-center justify-center w-7 h-7 rounded-full bg-petrol-blue text-on-petrol-blue text-xs font-semibold tabular-nums shrink-0">1</span>
+                      <div class="flex flex-col">
+                        <span class="font-headline font-semibold text-sm sm:text-base text-charcoal-grey">Flat 2.5D Multi-Colour Logo Top Layer</span>
+                        <span class="text-xs sm:text-sm text-muted-ink">Crisp matte relief printed flush to resist spills and daily wear</span>
+                      </div>
+                    </div>
+                    <span class="layer-icon material-symbols-outlined text-petrol-blue text-xl shrink-0" aria-hidden="true">layers</span>
+                  </button>
+
+                  <button type="button" data-layer-btn="2" aria-pressed="false" class="layer-callout-btn w-full text-left rounded-md bg-warm-white border border-greige hover:border-petrol-blue p-3.5 flex items-center justify-between gap-4 transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-petrol-blue">
+                    <div class="flex items-center gap-3">
+                      <span class="layer-num inline-flex items-center justify-center w-7 h-7 rounded-full bg-light-beige text-charcoal-grey border border-greige text-xs font-semibold tabular-nums shrink-0">2</span>
+                      <div class="flex flex-col">
+                        <span class="font-headline font-semibold text-sm sm:text-base text-charcoal-grey">Embedded Smart NFC Chip Core</span>
+                        <span class="text-xs sm:text-sm text-muted-ink">Sealed NTAG215 chip that works on iOS &amp; Android with no app</span>
+                      </div>
+                    </div>
+                    <span class="layer-icon material-symbols-outlined text-muted-ink text-xl shrink-0" aria-hidden="true">nfc</span>
+                  </button>
+
+                  <button type="button" data-layer-btn="3" aria-pressed="false" class="layer-callout-btn w-full text-left rounded-md bg-warm-white border border-greige hover:border-petrol-blue p-3.5 flex items-center justify-between gap-4 transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-petrol-blue">
+                    <div class="flex items-center gap-3">
+                      <span class="layer-num inline-flex items-center justify-center w-7 h-7 rounded-full bg-light-beige text-charcoal-grey border border-greige text-xs font-semibold tabular-nums shrink-0">3</span>
+                      <div class="flex flex-col">
+                        <span class="font-headline font-semibold text-sm sm:text-base text-charcoal-grey">Durable Heat-Resistant PETG Base</span>
+                        <span class="text-xs sm:text-sm text-muted-ink">Engineered PETG grip base built for hot coffee cups and hospitality service</span>
+                      </div>
+                    </div>
+                    <span class="layer-icon material-symbols-outlined text-muted-ink text-xl shrink-0" aria-hidden="true">texture</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. INTERACTIVE SPLIT-SCREEN CURTAIN REVEAL ("Choose Your Experience") -->
+      <section id="choose-experience" class="py-16 lg:py-20">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 flex flex-col gap-8">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+            <div class="flex flex-col gap-2 max-w-2xl">
+              <h2 class="font-headline font-bold text-3xl lg:text-4xl tracking-tight text-charcoal-grey text-balance">
+                Choose Your Experience
+              </h2>
+              <p class="text-base text-muted-ink leading-relaxed">
+                Hover either side to shift the spotlight, or click to expand the full showcase for your space.
+              </p>
+            </div>
+            <button id="split-reset-btn" type="button" hidden class="self-start md:self-auto inline-flex items-center gap-2 px-4 py-2 rounded-md bg-light-beige border border-greige text-sm font-semibold text-charcoal-grey hover:border-petrol-blue transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-petrol-blue">
+              <span class="material-symbols-outlined text-base" aria-hidden="true">vertical_split</span>
+              Back to Split View
+            </button>
+          </div>
+
+          <!-- Unified Split-Curtain Stage -->
+          <div id="split-stage" class="split-stage shadow-[0_16px_40px_-14px_rgba(34,37,42,0.18)]">
+            <!-- Center Moving Divider Line -->
+            <div class="split-divider" aria-hidden="true">
+              <div class="split-divider__knob">
+                <span class="material-symbols-outlined text-lg">code</span>
+              </div>
+            </div>
+
+            <!-- LEFT HALF: FOR BUSINESS -->
+            <article id="panel-business" data-split-panel="business" class="split-panel split-panel--business p-7 lg:p-10 text-on-charcoal-grey">
+              <img src="assets/images/for-business.jpg" alt="Branded 3D-printed hospitality coasters, keychains, and NFC table stand beside an espresso" loading="lazy" class="split-panel__img">
+              <div class="split-panel__scrim" aria-hidden="true"></div>
+
+              <div class="relative z-10 flex items-center justify-between gap-3">
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-petrol-blue text-on-petrol-blue text-xs font-semibold">
+                  Most Popular · Adelaide B2B
+                </span>
+                <span class="hidden sm:inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-charcoal-grey/60 text-xs font-semibold text-warm-white">
+                  Click to expand
+                  <span class="material-symbols-outlined text-sm" aria-hidden="true">open_in_full</span>
+                </span>
+              </div>
+
+              <div class="relative z-10 flex flex-col gap-4 max-w-xl">
+                <h3 id="business-panel-heading" tabindex="-1" class="font-headline font-bold text-3xl lg:text-[34px] leading-tight text-warm-white focus:outline-none">
+                  For Business
+                </h3>
+                <p class="text-sm sm:text-base text-warm-white/90 leading-relaxed">
+                  Custom branded coasters, keychains, magnets, and smart NFC table stands crafted for Adelaide cafés, restaurants, bars, and hotels.
+                </p>
+
+                <!-- Default Collapsed Action -->
+                <div class="split-collapsed-cta pt-1">
+                  <button type="button" data-expand-trigger="business" class="inline-flex items-center gap-2 px-5 py-3 rounded-md bg-petrol-blue text-on-petrol-blue text-sm font-semibold hover:bg-petrol-blue-hover transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-warm-white">
+                    Explore B2B Showcase
+                    <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span>
+                  </button>
+                </div>
+
+                <!-- Expanded Full-Width Details -->
+                <div class="split-expanded-details flex-col gap-5 pt-2">
+                  <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                    <div class="rounded-md bg-charcoal-grey/80 border border-warm-white/20 p-3.5">
+                      <p class="text-xs font-semibold text-petrol-blue-soft">Low B2B Minimum</p>
+                      <p class="text-sm font-semibold text-warm-white mt-0.5 tabular-nums">From 25 units (AUD)</p>
+                    </div>
+                    <div class="rounded-md bg-charcoal-grey/80 border border-warm-white/20 p-3.5">
+                      <p class="text-xs font-semibold text-petrol-blue-soft">Built for Hospitality</p>
+                      <p class="text-sm font-semibold text-warm-white mt-0.5">Heat-resistant PETG</p>
+                    </div>
+                    <div class="rounded-md bg-charcoal-grey/80 border border-warm-white/20 p-3.5">
+                      <p class="text-xs font-semibold text-petrol-blue-soft">Local Turnaround</p>
+                      <p class="text-sm font-semibold text-warm-white mt-0.5">5–7 days in Adelaide</p>
+                    </div>
+                  </div>
+                  <div class="flex flex-wrap items-center gap-3">
+                    <a href="quote-estimator.html?product=coaster" class="inline-flex items-center gap-2 px-5 py-3 rounded-md bg-petrol-blue text-on-petrol-blue text-sm font-semibold hover:bg-petrol-blue-hover transition-colors duration-150">
+                      Open Business Quote Estimator
+                      <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span>
+                    </a>
+                    <a href="#product-showcase" class="inline-flex items-center gap-2 px-5 py-3 rounded-md bg-warm-white/15 border border-warm-white/40 text-warm-white text-sm font-semibold hover:bg-warm-white/25 transition-colors duration-150">
+                      Browse 2.5D Catalogue
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- RIGHT HALF: FOR HOME -->
+            <article id="panel-home" data-split-panel="home" class="split-panel split-panel--home p-7 lg:p-10 text-on-charcoal-grey">
+              <img src="assets/images/for-home.jpg" alt="Minimalist personalised 3D-printed home coasters, trays, and magnets on pale oak" loading="lazy" class="split-panel__img">
+              <div class="split-panel__scrim" aria-hidden="true"></div>
+
+              <div class="relative z-10 flex items-center justify-between gap-3">
+                <span class="inline-flex items-center px-3 py-1 rounded-full bg-warm-white/95 text-charcoal-grey text-xs font-semibold">
+                  Growing Collection
+                </span>
+                <span class="hidden sm:inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-charcoal-grey/60 text-xs font-semibold text-warm-white">
+                  Click to expand
+                  <span class="material-symbols-outlined text-sm" aria-hidden="true">open_in_full</span>
+                </span>
+              </div>
+
+              <div class="relative z-10 flex flex-col gap-4 max-w-xl">
+                <h3 id="home-panel-heading" tabindex="-1" class="font-headline font-bold text-3xl lg:text-[34px] leading-tight text-warm-white focus:outline-none">
+                  For Home
+                </h3>
+                <p class="text-sm sm:text-base text-warm-white/90 leading-relaxed">
+                  Minimalist decorative and functional personalised pieces crafted in small batches for warm modern living spaces.
+                </p>
+
+                <!-- Default Collapsed Action -->
+                <div class="split-collapsed-cta pt-1">
+                  <button type="button" data-expand-trigger="home" class="inline-flex items-center gap-2 px-5 py-3 rounded-md bg-warm-white/15 border border-warm-white/50 text-warm-white text-sm font-semibold hover:bg-warm-white hover:text-charcoal-grey transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-warm-white">
+                    Preview Home Collection
+                    <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span>
+                  </button>
+                </div>
+
+                <!-- Expanded Full-Width Details -->
+                <div class="split-expanded-details flex-col gap-5 pt-2">
+                  <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                    <div class="rounded-md bg-charcoal-grey/80 border border-warm-white/20 p-3.5">
+                      <p class="text-xs font-semibold text-petrol-blue-soft">Personalised Sets</p>
+                      <p class="text-sm font-semibold text-warm-white mt-0.5">Coasters, trays &amp; magnets</p>
+                    </div>
+                    <div class="rounded-md bg-charcoal-grey/80 border border-warm-white/20 p-3.5">
+                      <p class="text-xs font-semibold text-petrol-blue-soft">Smart Guest Touch</p>
+                      <p class="text-sm font-semibold text-warm-white mt-0.5">Optional Tap-for-Wi-Fi NFC</p>
+                    </div>
+                    <div class="rounded-md bg-charcoal-grey/80 border border-warm-white/20 p-3.5">
+                      <p class="text-xs font-semibold text-petrol-blue-soft">Custom Palette</p>
+                      <p class="text-sm font-semibold text-warm-white mt-0.5">Warm matte studio finishes</p>
+                    </div>
+                  </div>
+                  <div class="flex flex-wrap items-center gap-3">
+                    <a href="quote-estimator.html?product=magnet" class="inline-flex items-center gap-2 px-5 py-3 rounded-md bg-petrol-blue text-on-petrol-blue text-sm font-semibold hover:bg-petrol-blue-hover transition-colors duration-150">
+                      Request a Custom Home Piece
+                      <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. INTERACTIVE "HOW NFC WORKS" FEATURE STRIP -->
+      <section id="how-nfc-works" class="py-16 lg:py-20 bg-charcoal-grey text-on-charcoal-grey">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+
+          <!-- Left: Tap Visual + Accessible Interactive Tablist -->
+          <div class="lg:col-span-7 flex flex-col gap-6">
+            <div class="flex flex-col gap-3">
+              <h2 class="font-headline font-bold text-3xl lg:text-4xl tracking-tight text-on-charcoal-grey text-balance">
+                One Tap. Any Digital Destination.
+              </h2>
+              <p class="text-base text-muted-on-dark max-w-prose leading-relaxed">
+                Customers hold their smartphone near your coaster, keychain, or table stand. No QR codes to squint at and no apps to download. Select a destination to preview what opens:
+              </p>
+            </div>
+
+            <!-- Accessible Tablist for 6 NFC Destinations -->
+            <div id="nfc-tablist" role="tablist" aria-label="NFC destination use cases" class="flex flex-wrap items-center gap-2.5">
+              <button type="button" role="tab" id="tab-menus" aria-selected="false" tabindex="-1" data-nfc-case="menus" class="nfc-tab accessible-tab px-4 py-2.5 rounded-full text-sm font-semibold bg-charcoal-surface text-on-charcoal-surface border border-greige/30 hover:border-warm-white transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-warm-white">
+                Digital Menus
+              </button>
+              <button type="button" role="tab" id="tab-reviews" aria-selected="true" tabindex="0" data-nfc-case="reviews" class="nfc-tab accessible-tab px-4 py-2.5 rounded-full text-sm font-semibold bg-petrol-blue text-on-petrol-blue border border-petrol-blue transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-warm-white">
+                Google Reviews
+              </button>
+              <button type="button" role="tab" id="tab-social" aria-selected="false" tabindex="-1" data-nfc-case="social" class="nfc-tab accessible-tab px-4 py-2.5 rounded-full text-sm font-semibold bg-charcoal-surface text-on-charcoal-surface border border-greige/30 hover:border-warm-white transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-warm-white">
+                Social Media
+              </button>
+              <button type="button" role="tab" id="tab-promos" aria-selected="false" tabindex="-1" data-nfc-case="promos" class="nfc-tab accessible-tab px-4 py-2.5 rounded-full text-sm font-semibold bg-charcoal-surface text-on-charcoal-surface border border-greige/30 hover:border-warm-white transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-warm-white">
+                Promotions
+              </button>
+              <button type="button" role="tab" id="tab-loyalty" aria-selected="false" tabindex="-1" data-nfc-case="loyalty" class="nfc-tab accessible-tab px-4 py-2.5 rounded-full text-sm font-semibold bg-charcoal-surface text-on-charcoal-surface border border-greige/30 hover:border-warm-white transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-warm-white">
+                Digital Loyalty Cards
+              </button>
+              <button type="button" role="tab" id="tab-custom" aria-selected="false" tabindex="-1" data-nfc-case="custom" class="nfc-tab accessible-tab px-4 py-2.5 rounded-full text-sm font-semibold bg-charcoal-surface text-on-charcoal-surface border border-greige/30 hover:border-warm-white transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-warm-white">
+                Custom Links
+              </button>
+            </div>
+
+            <!-- Phone Tapping Coaster Visual -->
+            <div class="rounded-lg overflow-hidden border border-greige/20 bg-charcoal-surface flex flex-col sm:flex-row items-center gap-4 p-4">
+              <img src="assets/images/nfc-tap.jpg" alt="Smartphone tapping a 3D-printed café coaster on a timber bar counter" loading="lazy" class="w-full sm:w-52 h-36 object-cover rounded-md shrink-0">
+              <div class="flex flex-col gap-1.5">
+                <div class="inline-flex items-center gap-2 text-on-charcoal-surface">
+                  <span class="material-symbols-outlined text-petrol-blue-soft text-lg" aria-hidden="true">tap_and_play</span>
+                  <span class="font-headline font-semibold text-base">Static or Dynamic NFC Options</span>
+                </div>
+                <p class="text-sm text-muted-on-dark leading-relaxed">
+                  Lock a permanent URL for zero ongoing fees, or choose dynamic links to update seasonal menus and promotions without reprinting coasters.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Live Phone Screen Mockup (Full Dynamic Visual Updates) -->
+          <div class="lg:col-span-5 flex justify-center">
+            <div class="w-full max-w-xs rounded-xl bg-charcoal-surface border border-greige/30 p-3 shadow-2xl">
+              <div role="tabpanel" id="nfc-phone-panel" aria-labelledby="tab-reviews" tabindex="0" class="rounded-lg bg-warm-white text-charcoal-grey p-5 flex flex-col gap-5 min-h-[390px]">
+                <div class="flex items-center justify-between border-b border-greige pb-3">
+                  <span class="text-xs font-semibold text-muted-ink tabular-nums">9:41 AM</span>
+                  <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-petrol-blue-soft text-on-petrol-blue-soft text-xs font-semibold">
+                    <span class="material-symbols-outlined text-sm" aria-hidden="true">contactless</span>
+                    NFC Detected
+                  </span>
+                </div>
+
+                <div class="flex-1 flex flex-col justify-between gap-4">
+                  <div class="flex flex-col gap-1.5">
+                    <span id="nfc-preview-eyebrow" class="text-xs font-semibold text-petrol-blue uppercase tracking-wider">Google Review</span>
+                    <h3 id="nfc-preview-title" class="font-headline font-bold text-xl text-charcoal-grey">Rundle St. Espresso</h3>
+                    <p id="nfc-preview-desc" class="text-sm text-muted-ink leading-snug">Loved your flat white? Leave a quick 5-star review in one tap.</p>
+                  </div>
+
+                  <!-- Dynamic Visual Widget (updates per tab!) -->
+                  <div id="nfc-preview-widget" class="rounded-md bg-light-beige border border-greige p-4 flex flex-col items-center gap-2 text-center">
+                    <div class="flex items-center gap-1 text-petrol-blue" aria-label="5 out of 5 stars">
+                      <span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                      <span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                      <span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                      <span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                      <span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                    </div>
+                    <span class="text-xs font-semibold text-charcoal-grey tabular-nums">4.9 · 318 Adelaide Reviews</span>
+                  </div>
+
+                  <a href="quote-estimator.html" id="nfc-preview-cta" class="w-full py-2.5 px-4 rounded-md bg-petrol-blue text-on-petrol-blue text-sm font-semibold text-center hover:bg-petrol-blue-hover transition-colors duration-150">
+                    Post 5-Star Review
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- 5. SIGNATURE 2.5D FLAT-RELIEF PRODUCT SHOWCASE GRID -->
+      <section id="product-showcase" class="py-16 lg:py-20 bg-light-beige border-y border-greige">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 flex flex-col gap-10">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+            <div class="flex flex-col gap-2 max-w-2xl">
+              <h2 class="font-headline font-bold text-3xl lg:text-4xl tracking-tight text-on-light-beige text-balance">
+                Signature 2.5D Flat-Relief Range
+              </h2>
+              <p class="text-base text-muted-ink leading-relaxed">
+                Precision multi-colour 3D prints with optional embedded NFC chips, priced transparently in Australian Dollars.
+              </p>
+            </div>
+            <p class="text-sm font-semibold text-petrol-blue tabular-nums">
+              MOQ from 25 units · Prices in AUD (ex. GST)
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
+            <!-- Product 1 -->
+            <article class="h-full rounded-lg bg-warm-white border border-greige p-4 flex flex-col justify-between gap-4 hover:border-petrol-blue transition-colors duration-150">
+              <div class="flex flex-col gap-4">
+                <div class="relative rounded-md overflow-hidden border border-greige bg-light-beige">
+                  <img src="assets/images/product-keychain.jpg" alt="Custom 2.5D flat-relief 3D-printed keychain concept" loading="lazy" class="w-full h-48 object-cover">
+                </div>
+                <div class="flex flex-col gap-1">
+                  <div class="flex items-center justify-between gap-2">
+                    <h3 class="font-headline font-semibold text-lg text-charcoal-grey">Custom Keychains</h3>
+                    <span class="inline-flex items-center gap-1 text-xs font-semibold text-petrol-blue">
+                      <span class="material-symbols-outlined text-sm" aria-hidden="true">contactless</span>
+                      NFC
+                    </span>
+                  </div>
+                  <p class="text-sm text-muted-ink">Flat 2.5D multi-colour logo relief with brushed metal hardware.</p>
+                </div>
+              </div>
+              <div class="pt-3 border-t border-greige flex items-center justify-between gap-2">
+                <span class="text-sm font-semibold text-charcoal-grey tabular-nums">From AUD $4.50 / ea</span>
+                <a href="quote-estimator.html?product=keychain" class="text-sm font-semibold text-petrol-blue hover:text-petrol-blue-hover transition-colors duration-150">
+                  Customise →
+                </a>
+              </div>
+            </article>
+
+            <!-- Product 2 -->
+            <article class="h-full rounded-lg bg-warm-white border border-greige p-4 flex flex-col justify-between gap-4 hover:border-petrol-blue transition-colors duration-150">
+              <div class="flex flex-col gap-4">
+                <div class="relative rounded-md overflow-hidden border border-greige bg-light-beige">
+                  <img src="assets/images/product-coaster.jpg" alt="Heat-resistant branded 3D-printed café coaster with NFC" loading="lazy" class="w-full h-48 object-cover">
+                </div>
+                <div class="flex flex-col gap-1">
+                  <div class="flex items-center justify-between gap-2">
+                    <h3 class="font-headline font-semibold text-lg text-charcoal-grey">Branded Coasters</h3>
+                    <span class="inline-flex items-center gap-1 text-xs font-semibold text-petrol-blue">
+                      <span class="material-symbols-outlined text-sm" aria-hidden="true">contactless</span>
+                      NFC
+                    </span>
+                  </div>
+                  <p class="text-sm text-muted-ink">Heat-resistant PETG + NFC core for digital menus, ordering, and reviews.</p>
+                </div>
+              </div>
+              <div class="pt-3 border-t border-greige flex items-center justify-between gap-2">
+                <span class="text-sm font-semibold text-charcoal-grey tabular-nums">From AUD $7.50 / ea</span>
+                <a href="quote-estimator.html?product=coaster" class="text-sm font-semibold text-petrol-blue hover:text-petrol-blue-hover transition-colors duration-150">
+                  Customise →
+                </a>
+              </div>
+            </article>
+
+            <!-- Product 3 -->
+            <article class="h-full rounded-lg bg-warm-white border border-greige p-4 flex flex-col justify-between gap-4 hover:border-petrol-blue transition-colors duration-150">
+              <div class="flex flex-col gap-4">
+                <div class="relative rounded-md overflow-hidden border border-greige bg-light-beige">
+                  <img src="assets/images/product-magnet.jpg" alt="Multi-colour 2.5D flat-relief custom 3D-printed magnet" loading="lazy" class="w-full h-48 object-cover">
+                </div>
+                <div class="flex flex-col gap-1">
+                  <div class="flex items-center justify-between gap-2">
+                    <h3 class="font-headline font-semibold text-lg text-charcoal-grey">Custom Magnets</h3>
+                    <span class="inline-flex items-center gap-1 text-xs font-semibold text-petrol-blue">
+                      <span class="material-symbols-outlined text-sm" aria-hidden="true">contactless</span>
+                      NFC
+                    </span>
+                  </div>
+                  <p class="text-sm text-muted-ink">Multi-colour relief with flush-recessed neodymium magnetic grip.</p>
+                </div>
+              </div>
+              <div class="pt-3 border-t border-greige flex items-center justify-between gap-2">
+                <span class="text-sm font-semibold text-charcoal-grey tabular-nums">From AUD $3.80 / ea</span>
+                <a href="quote-estimator.html?product=magnet" class="text-sm font-semibold text-petrol-blue hover:text-petrol-blue-hover transition-colors duration-150">
+                  Customise →
+                </a>
+              </div>
+            </article>
+
+            <!-- Product 4 -->
+            <article class="h-full rounded-lg bg-warm-white border border-greige p-4 flex flex-col justify-between gap-4 hover:border-petrol-blue transition-colors duration-150">
+              <div class="flex flex-col gap-4">
+                <div class="relative rounded-md overflow-hidden border border-greige bg-light-beige">
+                  <img src="assets/images/product-stand.jpg" alt="Smart NFC table stand in matte charcoal with petrol blue emblem" loading="lazy" class="w-full h-48 object-cover">
+                </div>
+                <div class="flex flex-col gap-1">
+                  <div class="flex items-center justify-between gap-2">
+                    <h3 class="font-headline font-semibold text-lg text-charcoal-grey">NFC Table Stands</h3>
+                    <span class="inline-flex items-center gap-1 text-xs font-semibold text-petrol-blue">
+                      <span class="material-symbols-outlined text-sm" aria-hidden="true">contactless</span>
+                      NFC
+                    </span>
+                  </div>
+                  <p class="text-sm text-muted-ink">Weighted countertop displays for instant tap-to-review and Wi-Fi access.</p>
+                </div>
+              </div>
+              <div class="pt-3 border-t border-greige flex items-center justify-between gap-2">
+                <span class="text-sm font-semibold text-charcoal-grey tabular-nums">From AUD $14.00 / ea</span>
+                <a href="quote-estimator.html?product=stand" class="text-sm font-semibold text-petrol-blue hover:text-petrol-blue-hover transition-colors duration-150">
+                  Customise →
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. INTERACTIVE PREVIEW TEASER BANNER -->
+      <section id="quote-preview" class="py-16 lg:py-20">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+          <div class="rounded-lg bg-light-beige border border-greige p-8 lg:p-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-8 flex flex-col gap-4">
+              <h2 class="font-headline font-bold text-3xl lg:text-4xl tracking-tight text-on-light-beige text-balance">
+                Visualise Before We Print
+              </h2>
+              <p class="text-base lg:text-lg text-muted-ink max-w-prose leading-relaxed">
+                Upload your logo, choose shape and colours, calculate bulk AUD pricing in seconds, and preview how your piece looks on your own café counter.
+              </p>
+              <div class="flex flex-wrap items-center gap-6 pt-1 text-sm font-semibold text-charcoal-grey">
+                <span class="inline-flex items-center gap-2">
+                  <span class="material-symbols-outlined text-petrol-blue text-lg" aria-hidden="true">upload_file</span>
+                  SVG / PNG Logo Upload
+                </span>
+                <span class="inline-flex items-center gap-2">
+                  <span class="material-symbols-outlined text-petrol-blue text-lg" aria-hidden="true">layers</span>
+                  Interactive 3-Layer View
+                </span>
+                <span class="inline-flex items-center gap-2">
+                  <span class="material-symbols-outlined text-petrol-blue text-lg" aria-hidden="true">calculate</span>
+                  Instant AUD Bulk Tiers
+                </span>
+              </div>
+            </div>
+
+            <div class="lg:col-span-4 flex lg:justify-end">
+              <a href="quote-estimator.html" class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-md bg-petrol-blue text-on-petrol-blue text-sm font-semibold hover:bg-petrol-blue-hover transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-petrol-blue">
+                <span class="material-symbols-outlined text-lg" aria-hidden="true">view_in_ar</span>
+                Launch Quote &amp; Preview Tool
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. LOCAL TRUST & PROCESS BAR -->
+      <section id="local-process" class="pb-16 lg:pb-20">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+          <ol class="rounded-lg bg-warm-white border border-greige p-6 lg:p-8 grid grid-cols-1 md:grid-cols-3 gap-8">
+            <li class="flex items-start gap-4">
+              <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-petrol-blue text-on-petrol-blue text-sm font-semibold tabular-nums shrink-0">1</span>
+              <div class="flex flex-col gap-1">
+                <h3 class="font-headline font-semibold text-base text-charcoal-grey">Share your logo or concept</h3>
+                <p class="text-sm text-muted-ink">Send your vector mark, brand colours, and desired NFC destination.</p>
+              </div>
+            </li>
+            <li class="flex items-start gap-4">
+              <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-petrol-blue text-on-petrol-blue text-sm font-semibold tabular-nums shrink-0">2</span>
+              <div class="flex flex-col gap-1">
+                <h3 class="font-headline font-semibold text-base text-charcoal-grey">Receive digital proof &amp; AUD quote</h3>
+                <p class="text-sm text-muted-ink">Approve your 2.5D colour-layer render and transparent pricing within 24 hours.</p>
+              </div>
+            </li>
+            <li class="flex items-start gap-4">
+              <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-petrol-blue text-on-petrol-blue text-sm font-semibold tabular-nums shrink-0">3</span>
+              <div class="flex flex-col gap-1">
+                <h3 class="font-headline font-semibold text-base text-charcoal-grey">3D printed in Adelaide &amp; delivered</h3>
+                <p class="text-sm text-muted-ink">Printed locally, NFC-tested, and ready for Adelaide pickup or Australia Post.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 8. CLEAN AUSTRALIAN B2B FOOTER -->
+    <footer class="bg-charcoal-grey text-on-charcoal-grey border-t border-greige/20 py-12 lg:py-16">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8 flex flex-col gap-10">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-10">
+          <!-- Brand Column -->
+          <div class="md:col-span-5 flex flex-col gap-4">
+            <a href="index.html" class="inline-flex items-center gap-3">
+              <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M22 9.5C19.8 7.5 16.8 6.5 13.5 7C8.2 7.8 4.5 12.6 5.3 18C6.1 23.4 10.9 27.2 16.3 26.5C18.9 26.2 21.1 24.9 22.7 23" stroke="#FAF8F5" stroke-width="2.75" stroke-linecap="round"/>
+                <path d="M25.5 12.5C23.8 10.9 21.5 10 19 10.3C14.8 10.8 11.8 14.6 12.3 18.8C12.8 23 16.6 26 20.8 25.5C23.2 25.2 25.2 24 26.5 22.2" stroke="#FAF8F5" stroke-width="2.75" stroke-linecap="round"/>
+                <path d="M27.5 15.2C28.8 16.8 28.8 19.2 27.5 20.8" stroke="#DEF4FF" stroke-width="2.25" stroke-linecap="round"/>
+                <circle cx="24" cy="18" r="2.75" fill="#1B5E73"/>
+              </svg>
+              <span class="font-headline font-bold text-base tracking-wider uppercase text-on-charcoal-grey">C&amp;C MAKERS</span>
+            </a>
+            <p class="text-sm text-muted-on-dark max-w-sm leading-relaxed">
+              Bespoke 3D-printed custom merchandise and smart NFC product studio crafted locally in Adelaide, South Australia.
+            </p>
+            <div class="flex items-center gap-2 text-muted-on-dark text-sm">
+              <span class="material-symbols-outlined text-lg text-petrol-blue-soft" aria-hidden="true">location_on</span>
+              <span>Adelaide, South Australia · Local Pickup &amp; Australia Post</span>
+            </div>
+          </div>
+
+          <!-- Explore -->
+          <div class="md:col-span-3 flex flex-col gap-3">
+            <h4 class="text-xs font-semibold uppercase tracking-wider text-muted-on-dark">Explore</h4>
+            <ul class="flex flex-col gap-2 text-sm">
+              <li><a href="#choose-experience" class="text-on-charcoal-grey hover:text-petrol-blue-soft transition-colors duration-150">For Business</a></li>
+              <li><a href="#choose-experience" class="text-on-charcoal-grey hover:text-petrol-blue-soft transition-colors duration-150">For Home</a></li>
+              <li><a href="#how-nfc-works" class="text-on-charcoal-grey hover:text-petrol-blue-soft transition-colors duration-150">NFC Solutions</a></li>
+              <li><a href="quote-estimator.html" class="text-on-charcoal-grey hover:text-petrol-blue-soft transition-colors duration-150">Quote Estimator</a></li>
+              <li><a href="#local-process" class="text-on-charcoal-grey hover:text-petrol-blue-soft transition-colors duration-150">About Us</a></li>
+            </ul>
+          </div>
+
+          <!-- Australian B2B Contact (Email & Phone/SMS Primary, WhatsApp Secondary Outlined) -->
+          <div class="md:col-span-4 flex flex-col gap-3">
+            <h4 class="text-xs font-semibold uppercase tracking-wider text-muted-on-dark">Studio Contact</h4>
+            <a href="mailto:hello@ccmakers.com.au" class="inline-flex items-center gap-2 text-sm font-semibold text-on-charcoal-grey hover:text-petrol-blue-soft transition-colors duration-150">
+              <span class="material-symbols-outlined text-base text-petrol-blue-soft" aria-hidden="true">mail</span>
+              hello@ccmakers.com.au
+            </a>
+            <a href="tel:+61412345678" class="inline-flex items-center gap-2 text-sm font-semibold text-on-charcoal-grey hover:text-petrol-blue-soft transition-colors duration-150 tabular-nums">
+              <span class="material-symbols-outlined text-base text-petrol-blue-soft" aria-hidden="true">call</span>
+              Phone / SMS: 0412 345 678 (Placeholder)
+            </a>
+            <a href="#instagram" class="inline-flex items-center gap-2 text-sm text-muted-on-dark hover:text-on-charcoal-grey transition-colors duration-150">
+              <span class="material-symbols-outlined text-base" aria-hidden="true">photo_camera</span>
+              Instagram: @ccmakers.adelaide
+            </a>
+            <div class="pt-2">
+              <a href="#whatsapp" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-md bg-charcoal-surface border border-greige/40 text-on-charcoal-grey text-sm font-semibold hover:border-petrol-blue-soft hover:text-petrol-blue-soft transition-colors duration-150">
+                <span class="material-symbols-outlined text-base" aria-hidden="true">chat</span>
+                Quick Chat on WhatsApp Business
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="pt-6 border-t border-greige/20 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-muted-on-dark">
+          <span class="tabular-nums">© 2026 C&amp;C Makers · ABN 48 612 904 318 (Placeholder) · All prices in AUD</span>
+          <div class="flex items-center gap-6">
+            <a href="#privacy" class="hover:text-on-charcoal-grey transition-colors duration-150">Privacy Policy</a>
+            <a href="#terms" class="hover:text-on-charcoal-grey transition-colors duration-150">Custom Order Terms</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      // 1. Header scroll state & Mobile Drawer
+      const header = document.getElementById('site-header');
+      const mobileBtn = document.getElementById('mobile-menu-btn');
+      const mobileNav = document.getElementById('mobile-nav');
+
+      window.addEventListener('scroll', () => {
+        header.classList.toggle('is-scrolled', window.scrollY > 12);
+      }, { passive: true });
+
+      mobileBtn?.addEventListener('click', () => {
+        const expanded = mobileBtn.getAttribute('aria-expanded') === 'true';
+        mobileBtn.setAttribute('aria-expanded', String(!expanded));
+        mobileNav.hidden = expanded;
+      });
+
+      mobileNav?.querySelectorAll('a').forEach((link) => {
+        link.addEventListener('click', () => {
+          mobileNav.hidden = true;
+          mobileBtn.setAttribute('aria-expanded', 'false');
+        });
+      });
+
+      // 2. Hero 3-Layer Smart Architecture Interactive Inspector
+      const layerBtns = document.querySelectorAll('.layer-callout-btn');
+      const layerHint = document.getElementById('layer-status-hint');
+      const layerLabels = {
+        '1': 'Layer 1 selected · 2.5D Matte Relief',
+        '2': 'Layer 2 selected · Sealed NTAG215 Chip',
+        '3': 'Layer 3 selected · Heat-Resistant PETG'
+      };
+
+      layerBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const id = btn.dataset.layerBtn;
+          layerBtns.forEach((b) => {
+            const active = b === btn;
+            b.setAttribute('aria-pressed', String(active));
+            b.classList.toggle('border-petrol-blue', active);
+            b.classList.toggle('border-greige', !active);
+
+            const num = b.querySelector('.layer-num');
+            const icon = b.querySelector('.layer-icon');
+            if (num) {
+              num.classList.toggle('bg-petrol-blue', active);
+              num.classList.toggle('text-on-petrol-blue', active);
+              num.classList.toggle('bg-light-beige', !active);
+              num.classList.toggle('text-charcoal-grey', !active);
+              num.classList.toggle('border', !active);
+              num.classList.toggle('border-greige', !active);
+            }
+            if (icon) {
+              icon.classList.toggle('text-petrol-blue', active);
+              icon.classList.toggle('text-muted-ink', !active);
+            }
+          });
+          if (layerHint && layerLabels[id]) {
+            layerHint.textContent = layerLabels[id];
+          }
+        });
+      });
+
+      // 3. Interactive Split-Screen Curtain Reveal (with Same-Document View Transition + Focus Routing)
+      const splitStage = document.getElementById('split-stage');
+      const splitResetBtn = document.getElementById('split-reset-btn');
+      const splitPanels = document.querySelectorAll('[data-split-panel]');
+
+      function setSplitExpanded(side) {
+        if (!splitStage) return;
+        const applyDom = () => {
+          if (side) {
+            splitStage.dataset.expanded = side;
+            splitResetBtn.hidden = false;
+          } else {
+            delete splitStage.dataset.expanded;
+            splitResetBtn.hidden = true;
+          }
+        };
+
+        const routeFocus = () => {
+          if (side === 'business') {
+            document.getElementById('business-panel-heading')?.focus();
+          } else if (side === 'home') {
+            document.getElementById('home-panel-heading')?.focus();
+          }
+          delete splitStage.dataset.transitioning;
+        };
+
+        if (side) {
+          splitStage.dataset.transitioning = side;
+        }
+
+        if (!document.startViewTransition) {
+          applyDom();
+          routeFocus();
+          return;
+        }
+
+        const transition = document.startViewTransition(() => {
+          applyDom();
+        });
+        transition.finished.finally(routeFocus);
+      }
+
+      splitPanels.forEach((panel) => {
+        panel.addEventListener('click', (e) => {
+          if (e.target.closest('a')) return;
+          const side = panel.dataset.splitPanel;
+          if (!splitStage.dataset.expanded) {
+            setSplitExpanded(side);
+          }
+        });
+      });
+
+      document.querySelectorAll('[data-expand-trigger]').forEach((btn) => {
+        btn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          setSplitExpanded(btn.dataset.expandTrigger);
+        });
+      });
+
+      splitResetBtn?.addEventListener('click', () => {
+        setSplitExpanded(null);
+      });
+
+      // 4. Accessible NFC Destination Simulator (Full Dynamic Widget per Tab)
+      const nfcTabs = Array.from(document.querySelectorAll('.nfc-tab'));
+      const nfcPanel = document.getElementById('nfc-phone-panel');
+      const elEyebrow = document.getElementById('nfc-preview-eyebrow');
+      const elTitle = document.getElementById('nfc-preview-title');
+      const elDesc = document.getElementById('nfc-preview-desc');
+      const elWidget = document.getElementById('nfc-preview-widget');
+      const elCta = document.getElementById('nfc-preview-cta');
+
+      const nfcData = {
+        menus: {
+          eyebrow: 'Digital Menu',
+          title: 'Rundle St. Espresso',
+          desc: 'Browse seasonal brunch plates, single-origin pours, and daily pastries.',
+          cta: 'View Full Menu',
+          widgetHtml: `
+            <div class="w-full flex flex-col gap-2 text-left text-xs">
+              <div class="flex justify-between font-semibold text-charcoal-grey"><span>Flat White · Single Origin</span><span class="tabular-nums">$5.20</span></div>
+              <div class="flex justify-between text-muted-ink"><span>Avocado Sourdough</span><span class="tabular-nums">$19.50</span></div>
+              <div class="flex justify-between text-muted-ink"><span>Cold Brew Tonic</span><span class="tabular-nums">$6.50</span></div>
+            </div>`
+        },
+        reviews: {
+          eyebrow: 'Google Review',
+          title: 'Rundle St. Espresso',
+          desc: 'Loved your flat white? Leave a quick 5-star review in one tap.',
+          cta: 'Post 5-Star Review',
+          widgetHtml: `
+            <div class="flex items-center gap-1 text-petrol-blue" aria-label="5 out of 5 stars">
+              <span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+              <span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+              <span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+              <span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+              <span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+            </div>
+            <span class="text-xs font-semibold text-charcoal-grey tabular-nums">4.9 · 318 Adelaide Reviews</span>`
+        },
+        social: {
+          eyebrow: 'Instagram Profile',
+          title: '@rundlest.espresso',
+          desc: 'Follow for weekend roast drops, latte art, and Adelaide pop-ups.',
+          cta: 'Follow on Instagram',
+          widgetHtml: `
+            <span class="material-symbols-outlined text-3xl text-petrol-blue" aria-hidden="true">photo_camera</span>
+            <span class="text-xs font-semibold text-charcoal-grey tabular-nums">12.4k Local Followers · 420 Posts</span>`
+        },
+        promos: {
+          eyebrow: 'Weekend Offer',
+          title: '2-for-1 Cold Brew',
+          desc: 'Unlock happy hour specials straight from your table coaster.',
+          cta: 'Claim Table Offer',
+          widgetHtml: `
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-petrol-blue text-on-petrol-blue text-xs font-semibold">CODE: ADELAIDE2FOR1</span>
+            <span class="text-xs text-muted-ink">Valid Fri–Sun · 2:00 PM to 5:00 PM</span>`
+        },
+        loyalty: {
+          eyebrow: 'Digital Loyalty Card',
+          title: 'Buy 8, Get 1 Free',
+          desc: 'Collect digital coffee stamps directly in Apple or Google Wallet.',
+          cta: 'Add Card to Wallet',
+          widgetHtml: `
+            <div class="grid grid-cols-4 gap-2">
+              <span class="w-6 h-6 rounded-full bg-petrol-blue text-white text-xs flex items-center justify-center">✓</span>
+              <span class="w-6 h-6 rounded-full bg-petrol-blue text-white text-xs flex items-center justify-center">✓</span>
+              <span class="w-6 h-6 rounded-full bg-petrol-blue text-white text-xs flex items-center justify-center">✓</span>
+              <span class="w-6 h-6 rounded-full bg-petrol-blue text-white text-xs flex items-center justify-center">✓</span>
+              <span class="w-6 h-6 rounded-full bg-petrol-blue text-white text-xs flex items-center justify-center">✓</span>
+              <span class="w-6 h-6 rounded-full bg-petrol-blue text-white text-xs flex items-center justify-center">✓</span>
+              <span class="w-6 h-6 rounded-full bg-warm-white border border-greige text-xs"></span>
+              <span class="w-6 h-6 rounded-full bg-warm-white border border-greige text-xs"></span>
+            </div>
+            <span class="text-xs font-semibold text-charcoal-grey tabular-nums">6 of 8 Stamps Collected</span>`
+        },
+        custom: {
+          eyebrow: 'Custom Destination',
+          title: 'Guest Wi-Fi & Booking',
+          desc: 'Route taps to any URL, booking page, or instant guest Wi-Fi.',
+          cta: 'Open Custom Link',
+          widgetHtml: `
+            <span class="material-symbols-outlined text-3xl text-petrol-blue" aria-hidden="true">wifi</span>
+            <span class="text-xs font-semibold text-charcoal-grey">ccmakers.com.au/c/rundle-espresso</span>`
+        }
+      };
+
+      function selectNfcTab(tab) {
+        const key = tab.dataset.nfcCase;
+        const data = nfcData[key];
+        if (!data) return;
+
+        nfcTabs.forEach((t) => {
+          const isSelected = t === tab;
+          t.setAttribute('aria-selected', String(isSelected));
+          t.tabIndex = isSelected ? 0 : -1;
+          t.classList.toggle('bg-petrol-blue', isSelected);
+          t.classList.toggle('text-on-petrol-blue', isSelected);
+          t.classList.toggle('border-petrol-blue', isSelected);
+          t.classList.toggle('bg-charcoal-surface', !isSelected);
+          t.classList.toggle('text-on-charcoal-surface', !isSelected);
+          t.classList.toggle('border-greige/30', !isSelected);
+        });
+
+        nfcPanel?.setAttribute('aria-labelledby', tab.id);
+        if (elEyebrow) elEyebrow.textContent = data.eyebrow;
+        if (elTitle) elTitle.textContent = data.title;
+        if (elDesc) elDesc.textContent = data.desc;
+        if (elWidget) elWidget.innerHTML = data.widgetHtml;
+        if (elCta) elCta.textContent = data.cta;
+      }
+
+      nfcTabs.forEach((tab, idx) => {
+        tab.addEventListener('click', () => selectNfcTab(tab));
+        tab.addEventListener('keydown', (e) => {
+          let nextIdx = null;
+          if (e.key === 'ArrowRight') nextIdx = (idx + 1) % nfcTabs.length;
+          if (e.key === 'ArrowLeft') nextIdx = (idx - 1 + nfcTabs.length) % nfcTabs.length;
+          if (e.key === 'Home') nextIdx = 0;
+          if (e.key === 'End') nextIdx = nfcTabs.length - 1;
+          if (nextIdx !== null) {
+            e.preventDefault();
+            nfcTabs[nextIdx].focus();
+            selectNfcTab(nfcTabs[nextIdx]);
+          }
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

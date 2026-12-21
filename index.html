@@ -55,8 +55,8 @@
 <body class="bg-warm-white text-on-warm-white font-body antialiased selection:bg-petrol-blue selection:text-white">
   <div class="min-h-screen flex flex-col">
 
-    <!-- 1. CLEAN 4-ITEM NAVIGATION BAR -->
-    <header id="site-header" class="site-header sticky top-0 z-50 bg-warm-white/95 backdrop-blur-sm border-b border-greige">
+    <!-- 1. SEAMLESS BORDERLESS-TO-SOLID STICKY HEADER -->
+    <header id="site-header" class="site-header sticky top-0 z-50">
       <div class="max-w-6xl mx-auto px-5 sm:px-8 h-18 sm:h-20 py-3 flex items-center justify-between gap-4">
         <a href="index.html" class="inline-flex items-center gap-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-petrol-blue rounded-sm">
           <svg width="34" height="34" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -98,21 +98,22 @@
 
     <main class="flex-1">
 
-      <!-- 2. HERO: AIRY, MOBILE-FIRST, BENEFIT-LED, WARM TECH -->
-      <section class="pt-12 pb-16 sm:pt-16 sm:pb-24">
-        <div class="max-w-6xl mx-auto px-5 sm:px-8 flex flex-col gap-10 sm:gap-14">
+      <!-- 2. HERO: MONUMENTAL KINETIC OPENING + LIVING HARDWARE REEL -->
+      <section class="hero-ambient-stage -mt-20 pt-28 pb-16 sm:pt-32 sm:pb-24">
+        <div class="max-w-6xl mx-auto px-5 sm:px-8 flex flex-col gap-10 sm:gap-12">
 
-          <!-- Centered Editorial Opening (Instant clarity on mobile & desktop) -->
-          <div class="max-w-3xl mx-auto text-center flex flex-col items-center gap-6">
-            <h1 class="font-display font-bold text-4xl sm:text-5xl lg:text-[62px] leading-[1.06] tracking-tight text-charcoal-grey text-balance">
-              Custom products.<br>Smarter connections.
+          <!-- Monumental Centered Headline -->
+          <div class="max-w-4xl mx-auto text-center flex flex-col items-center gap-6">
+            <h1 class="font-display font-bold text-[44px] sm:text-6xl lg:text-[76px] leading-[0.98] tracking-[-0.035em] text-charcoal-grey text-balance">
+              <span class="block hero-stagger-1">Custom products.</span>
+              <span class="block hero-stagger-2 text-petrol-blue mt-1">Smarter connections.</span>
             </h1>
 
-            <p class="text-base sm:text-lg text-muted-ink max-w-xl leading-relaxed">
-              Personalised brand products with built-in NFC and QR technology to invite reviews, share links, and reward repeat customers. Designed in Adelaide.
+            <p class="hero-stagger-3 text-base sm:text-lg text-muted-ink max-w-xl leading-relaxed">
+              Personalised products with built-in NFC and QR technology to grow reviews, bookings, and repeat visits in Adelaide.
             </p>
 
-            <div class="flex flex-col sm:flex-row items-center gap-4 pt-1 w-full sm:w-auto">
+            <div class="hero-stagger-3 flex flex-col sm:flex-row items-center gap-4 pt-1 w-full sm:w-auto">
               <a href="#products" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-4 rounded-md bg-petrol-blue text-on-petrol-blue text-base font-semibold hover:bg-petrol-blue-hover transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-petrol-blue focus-visible:ring-offset-2 focus-visible:ring-offset-warm-white">
                 Explore Products
                 <span class="material-symbols-outlined text-lg" aria-hidden="true">arrow_downward</span>
@@ -124,28 +125,91 @@
             </div>
           </div>
 
-          <!-- Wide Architectural Multi-Industry Studio Visual -->
-          <div class="rounded-xl overflow-hidden border border-greige bg-light-beige shadow-[0_18px_42px_-16px_rgba(34,37,42,0.12)]">
-            <div class="relative aspect-[16/10] sm:aspect-[16/9] bg-light-beige">
-              <img src="assets/images/hero-studio.jpg" alt="Bespoke matte charcoal and warm beige smart NFC and QR stand, keychains, business card, and coaster on travertine stone" width="1200" height="675" fetchpriority="high" class="w-full h-full object-cover">
+          <!-- LIVING HARDWARE SHOWCASE REEL (Auto-panning motion reel + live tap notification + Pause/Play control) -->
+          <div id="hero-reel" class="hero-stagger-4 reel-stage rounded-xl overflow-hidden border border-greige bg-charcoal-grey shadow-[0_24px_54px_-20px_rgba(34,37,42,0.22)]" data-paused="false">
+            <div class="relative aspect-[16/11] sm:aspect-[16/9] overflow-hidden bg-charcoal-grey">
+
+              <!-- 4 Cross-Fading Studio Motion Chapters (Ready for real <video> swap later!) -->
+              <div class="reel-slide is-active" data-slide="0">
+                <img src="assets/images/hero-studio.jpg" alt="Complete C&amp;C Makers smart NFC and QR range on travertine stone" width="1200" height="675" fetchpriority="high">
+              </div>
+              <div class="reel-slide" data-slide="1">
+                <img src="assets/images/product-stand.jpg" alt="Matte charcoal countertop NFC smart stand" width="800" height="600" loading="lazy">
+              </div>
+              <div class="reel-slide" data-slide="2">
+                <img src="assets/images/product-keychain.jpg" alt="Custom geometric matte keychains with NFC emblem" width="800" height="600" loading="lazy">
+              </div>
+              <div class="reel-slide" data-slide="3">
+                <img src="assets/images/product-cards.jpg" alt="Matte charcoal smart NFC business card paired with warm white QR card" width="800" height="600" loading="lazy">
+              </div>
+
+              <!-- Soft Bottom Scrim for Legible Interactive Overlays -->
+              <div class="absolute inset-0 bg-gradient-to-t from-charcoal-grey/75 via-transparent to-charcoal-grey/15 pointer-events-none z-10" aria-hidden="true"></div>
+
+              <!-- Animated NFC Radar Hotspot Beacon -->
+              <div id="reel-beacon-pos" class="hidden sm:flex items-center justify-center absolute left-[36.5%] top-[25%] z-20 pointer-events-none transition-transform duration-500">
+                <span class="nfc-beacon" aria-hidden="true"></span>
+              </div>
+
+              <!-- Top-Right Accessible Pause / Play Control (WCAG 2.2.2) -->
+              <div class="absolute top-4 right-4 z-30 flex items-center gap-2">
+                <button id="reel-toggle-btn" type="button" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-charcoal-grey/80 text-warm-white border border-warm-white/20 text-xs font-semibold backdrop-blur-sm hover:bg-charcoal-grey transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-warm-white">
+                  <span id="reel-toggle-icon" class="material-symbols-outlined text-sm" aria-hidden="true">pause</span>
+                  <span id="reel-toggle-label">Pause reel</span>
+                </button>
+              </div>
+
+              <!-- Live Animated Phone Tap Response Card -->
+              <div id="reel-toast" class="reel-toast absolute left-4 right-4 sm:left-6 sm:right-auto bottom-4 sm:bottom-6 z-20 sm:max-w-sm rounded-lg bg-warm-white/95 text-charcoal-grey border border-greige p-3.5 sm:p-4 shadow-xl backdrop-blur-sm flex items-center gap-3.5">
+                <div class="w-10 h-10 rounded-md bg-petrol-blue text-on-petrol-blue flex items-center justify-center shrink-0">
+                  <span id="reel-toast-icon" class="material-symbols-outlined text-xl" aria-hidden="true">contactless</span>
+                </div>
+                <div class="min-w-0 flex-1">
+                  <p id="reel-toast-kicker" class="text-xs font-semibold text-petrol-blue truncate">Tap or Scan · Instant Action</p>
+                  <p id="reel-toast-title" class="font-headline font-bold text-sm sm:text-base text-charcoal-grey truncate">Smart Stands, Keychains &amp; Cards</p>
+                  <p id="reel-toast-sub" class="text-xs text-muted-ink truncate">Works on iPhone &amp; Android with no app required</p>
+                </div>
+              </div>
             </div>
 
-            <!-- Subtle Warm Tech Capability Strip -->
-            <div class="bg-charcoal-grey text-on-charcoal-grey px-5 py-4 sm:px-8 sm:py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-sm">
-              <div class="flex items-center gap-3">
-                <span class="nfc-ring-dot w-2.5 h-2.5 rounded-full bg-petrol-blue-soft shrink-0" aria-hidden="true"></span>
-                <span class="font-semibold">Tap with NFC or scan with QR · Works on iPhone &amp; Android with no app</span>
-              </div>
-              <span class="text-muted-on-dark">Built for hospitality, studios, retail &amp; modern local brands</span>
+            <!-- Interactive 4-Chapter Video-Style Scrubber Bar -->
+            <div class="bg-charcoal-grey text-on-charcoal-grey px-4 py-3.5 sm:px-6 sm:py-4 grid grid-cols-2 lg:grid-cols-4 gap-3 border-t border-warm-white/10">
+              <button type="button" data-reel-jump="0" aria-current="true" class="reel-chapter-btn text-left flex flex-col gap-2 group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-petrol-blue-soft rounded-sm">
+                <span class="h-1 w-full rounded-full bg-warm-white/15 overflow-hidden block">
+                  <span class="reel-progress-fill block h-full bg-petrol-blue-soft"></span>
+                </span>
+                <span class="text-xs font-semibold text-warm-white group-hover:text-petrol-blue-soft transition-colors duration-150">Studio Range</span>
+              </button>
+
+              <button type="button" data-reel-jump="1" aria-current="false" class="reel-chapter-btn text-left flex flex-col gap-2 group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-petrol-blue-soft rounded-sm">
+                <span class="h-1 w-full rounded-full bg-warm-white/15 overflow-hidden block">
+                  <span class="reel-progress-fill block h-full bg-petrol-blue-soft"></span>
+                </span>
+                <span class="text-xs font-semibold text-muted-on-dark group-hover:text-warm-white transition-colors duration-150">Counter Stands</span>
+              </button>
+
+              <button type="button" data-reel-jump="2" aria-current="false" class="reel-chapter-btn text-left flex flex-col gap-2 group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-petrol-blue-soft rounded-sm">
+                <span class="h-1 w-full rounded-full bg-warm-white/15 overflow-hidden block">
+                  <span class="reel-progress-fill block h-full bg-petrol-blue-soft"></span>
+                </span>
+                <span class="text-xs font-semibold text-muted-on-dark group-hover:text-warm-white transition-colors duration-150">Loyalty Keychains</span>
+              </button>
+
+              <button type="button" data-reel-jump="3" aria-current="false" class="reel-chapter-btn text-left flex flex-col gap-2 group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-petrol-blue-soft rounded-sm">
+                <span class="h-1 w-full rounded-full bg-warm-white/15 overflow-hidden block">
+                  <span class="reel-progress-fill block h-full bg-petrol-blue-soft"></span>
+                </span>
+                <span class="text-xs font-semibold text-muted-on-dark group-hover:text-warm-white transition-colors duration-150">Smart Cards</span>
+              </button>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- 3. HOW IT WORKS IN 5 SECONDS (Zero Jargon) -->
-      <section class="py-14 sm:py-20 bg-light-beige border-y border-greige">
+      <!-- 3. HOW IT WORKS IN 5 SECONDS (Animated Optical Signal Flow) -->
+      <section class="py-16 sm:py-22 bg-light-beige border-y border-greige">
         <div class="max-w-6xl mx-auto px-5 sm:px-8 flex flex-col gap-10">
-          <div class="max-w-2xl flex flex-col gap-3">
+          <div class="scroll-reveal max-w-2xl flex flex-col gap-3">
             <h2 class="font-headline font-bold text-3xl sm:text-4xl tracking-tight text-charcoal-grey text-balance">
               Simple for your customers. Powerful for your business.
             </h2>
@@ -154,8 +218,11 @@
             </p>
           </div>
 
+          <!-- Animated Signal Line (Desktop visual connector) -->
+          <div class="hidden lg:block signal-track h-1 rounded-full bg-greige/70 -mb-5" aria-hidden="true"></div>
+
           <ol class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-            <li class="rounded-lg bg-warm-white border border-greige p-6 flex flex-col gap-4">
+            <li class="scroll-reveal rounded-lg bg-warm-white border border-greige p-6 flex flex-col gap-4">
               <div class="flex items-center justify-between">
                 <span class="w-9 h-9 rounded-md bg-charcoal-grey text-on-charcoal-grey text-sm font-bold inline-flex items-center justify-center tabular-nums">01</span>
                 <span class="material-symbols-outlined text-2xl text-petrol-blue" aria-hidden="true">category</span>
@@ -166,7 +233,7 @@
               </div>
             </li>
 
-            <li class="rounded-lg bg-warm-white border border-greige p-6 flex flex-col gap-4">
+            <li class="scroll-reveal rounded-lg bg-warm-white border border-greige p-6 flex flex-col gap-4">
               <div class="flex items-center justify-between">
                 <span class="w-9 h-9 rounded-md bg-charcoal-grey text-on-charcoal-grey text-sm font-bold inline-flex items-center justify-center tabular-nums">02</span>
                 <span class="material-symbols-outlined text-2xl text-petrol-blue" aria-hidden="true">contactless</span>
@@ -177,7 +244,7 @@
               </div>
             </li>
 
-            <li class="rounded-lg bg-warm-white border border-greige p-6 flex flex-col gap-4">
+            <li class="scroll-reveal rounded-lg bg-warm-white border border-greige p-6 flex flex-col gap-4">
               <div class="flex items-center justify-between">
                 <span class="w-9 h-9 rounded-md bg-charcoal-grey text-on-charcoal-grey text-sm font-bold inline-flex items-center justify-center tabular-nums">03</span>
                 <span class="material-symbols-outlined text-2xl text-petrol-blue" aria-hidden="true">open_in_new</span>
@@ -188,7 +255,7 @@
               </div>
             </li>
 
-            <li class="rounded-lg bg-warm-white border border-greige p-6 flex flex-col gap-4">
+            <li class="scroll-reveal rounded-lg bg-warm-white border border-greige p-6 flex flex-col gap-4">
               <div class="flex items-center justify-between">
                 <span class="w-9 h-9 rounded-md bg-petrol-blue text-on-petrol-blue text-sm font-bold inline-flex items-center justify-center tabular-nums">04</span>
                 <span class="material-symbols-outlined text-2xl text-petrol-blue" aria-hidden="true">handshake</span>
@@ -202,12 +269,11 @@
         </div>
       </section>
 
-      <!-- 4. PRODUCTS & READY-TO-SELL PACKAGES (80% Business / 20% Home, Progressive Disclosure) -->
+      <!-- 4. PRODUCTS & PACKAGES (View-Transition Morphing Filter + Tactile Motion Cards) -->
       <section id="products" class="py-16 sm:py-24">
         <div class="max-w-6xl mx-auto px-5 sm:px-8 flex flex-col gap-12">
 
-          <!-- Header + Touch-Friendly Category Filter -->
-          <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+          <div class="scroll-reveal flex flex-col md:flex-row md:items-end justify-between gap-6">
             <div class="max-w-xl flex flex-col gap-3">
               <h2 class="font-headline font-bold text-3xl sm:text-4xl tracking-tight text-charcoal-grey text-balance">
                 Products made for your brand
@@ -217,7 +283,7 @@
               </p>
             </div>
 
-            <!-- Accessible Segmented Filter (No hover dependency) -->
+            <!-- Accessible Segmented Filter (Smooth View Transition Grid Morphing!) -->
             <div id="catalog-filter" role="tablist" aria-label="Filter products by audience" class="inline-flex self-start md:self-auto p-1 rounded-md bg-light-beige border border-greige">
               <button type="button" role="tab" aria-selected="true" tabindex="0" data-filter="all" class="filter-tab accessible-tab px-4 py-2 rounded-sm text-sm font-semibold bg-charcoal-grey text-on-charcoal-grey transition-colors duration-150">
                 All
@@ -231,14 +297,14 @@
             </div>
           </div>
 
-          <!-- 6-Product Grid with Progressive Disclosure (<details>) -->
+          <!-- 6-Product Grid (Each card has unique view-transition-name for smooth filter morph) -->
           <div id="product-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
 
             <!-- Product 1: Smart Stands -->
-            <article data-category="business" class="product-card rounded-lg bg-warm-white border border-greige overflow-hidden flex flex-col justify-between">
+            <article data-category="business" style="view-transition-name: card-stand;" class="scroll-reveal product-card rounded-lg bg-warm-white border border-greige overflow-hidden flex flex-col justify-between">
               <div>
                 <div class="aspect-[4/3] bg-light-beige overflow-hidden border-b border-greige">
-                  <img src="assets/images/product-stand.jpg" alt="Matte charcoal smart NFC and QR countertop stand" loading="lazy" width="800" height="600" class="w-full h-full object-cover">
+                  <img src="assets/images/product-stand.jpg" alt="Matte charcoal smart NFC and QR countertop stand" loading="lazy" width="800" height="600" class="product-card__img w-full h-full object-cover">
                 </div>
                 <div class="p-6 flex flex-col gap-3">
                   <div class="flex items-baseline justify-between gap-2">
@@ -248,8 +314,6 @@
                   <p class="text-sm text-muted-ink leading-relaxed">
                     Countertop displays for reception desks, checkout counters, and tables. Invite reviews, bookings, or menus in one tap.
                   </p>
-
-                  <!-- Progressive Disclosure Specs -->
                   <div class="spec-accordion pt-2">
                     <details>
                       <summary>Sizes &amp; materials</summary>
@@ -271,10 +335,10 @@
             </article>
 
             <!-- Product 2: Keychains -->
-            <article data-category="business home" class="product-card rounded-lg bg-warm-white border border-greige overflow-hidden flex flex-col justify-between">
+            <article data-category="business home" style="view-transition-name: card-keychain;" class="scroll-reveal product-card rounded-lg bg-warm-white border border-greige overflow-hidden flex flex-col justify-between">
               <div>
                 <div class="aspect-[4/3] bg-light-beige overflow-hidden border-b border-greige">
-                  <img src="assets/images/product-keychain.jpg" alt="Matte charcoal and warm greige geometric custom keychains with NFC emblem" loading="lazy" width="800" height="600" class="w-full h-full object-cover">
+                  <img src="assets/images/product-keychain.jpg" alt="Matte charcoal and warm greige geometric custom keychains with NFC emblem" loading="lazy" width="800" height="600" class="product-card__img w-full h-full object-cover">
                 </div>
                 <div class="p-6 flex flex-col gap-3">
                   <div class="flex items-baseline justify-between gap-2">
@@ -284,7 +348,6 @@
                   <p class="text-sm text-muted-ink leading-relaxed">
                     Your brand, made to carry. Ideal for merchandise, client gifts, memberships, and no-app loyalty tags.
                   </p>
-
                   <div class="spec-accordion pt-2">
                     <details>
                       <summary>Sizes &amp; materials</summary>
@@ -306,10 +369,10 @@
             </article>
 
             <!-- Product 3: Coasters -->
-            <article data-category="business home" class="product-card rounded-lg bg-warm-white border border-greige overflow-hidden flex flex-col justify-between">
+            <article data-category="business home" style="view-transition-name: card-coaster;" class="scroll-reveal product-card rounded-lg bg-warm-white border border-greige overflow-hidden flex flex-col justify-between">
               <div>
                 <div class="aspect-[4/3] bg-light-beige overflow-hidden border-b border-greige">
-                  <img src="assets/images/product-coaster.jpg" alt="Matte charcoal and warm stone custom circular coasters with petrol blue geometric relief and NFC icon" loading="lazy" width="800" height="600" class="w-full h-full object-cover">
+                  <img src="assets/images/product-coaster.jpg" alt="Matte charcoal and warm stone custom circular coasters with petrol blue geometric relief and NFC icon" loading="lazy" width="800" height="600" class="product-card__img w-full h-full object-cover">
                 </div>
                 <div class="p-6 flex flex-col gap-3">
                   <div class="flex items-baseline justify-between gap-2">
@@ -319,7 +382,6 @@
                   <p class="text-sm text-muted-ink leading-relaxed">
                     Tactile branded coasters for bars, breweries, hospitality venues, offices, and personalised home sets.
                   </p>
-
                   <div class="spec-accordion pt-2">
                     <details>
                       <summary>Sizes &amp; materials</summary>
@@ -341,10 +403,10 @@
             </article>
 
             <!-- Product 4: Smart Business Cards -->
-            <article data-category="business" class="product-card rounded-lg bg-warm-white border border-greige overflow-hidden flex flex-col justify-between">
+            <article data-category="business" style="view-transition-name: card-business-card;" class="scroll-reveal product-card rounded-lg bg-warm-white border border-greige overflow-hidden flex flex-col justify-between">
               <div>
                 <div class="aspect-[4/3] bg-light-beige overflow-hidden border-b border-greige">
-                  <img src="assets/images/product-cards.jpg" alt="Matte charcoal smart NFC business card and warm white QR card on stone" loading="lazy" width="800" height="600" class="w-full h-full object-cover">
+                  <img src="assets/images/product-cards.jpg" alt="Matte charcoal smart NFC business card and warm white QR card on stone" loading="lazy" width="800" height="600" class="product-card__img w-full h-full object-cover">
                 </div>
                 <div class="p-6 flex flex-col gap-3">
                   <div class="flex items-baseline justify-between gap-2">
@@ -354,7 +416,6 @@
                   <p class="text-sm text-muted-ink leading-relaxed">
                     Reusable digital contact cards. Share your phone, portfolio, website, or booking link in a single tap or scan.
                   </p>
-
                   <div class="spec-accordion pt-2">
                     <details>
                       <summary>Sizes &amp; materials</summary>
@@ -376,10 +437,10 @@
             </article>
 
             <!-- Product 5: Tags & Plaques -->
-            <article data-category="business home" class="product-card rounded-lg bg-warm-white border border-greige overflow-hidden flex flex-col justify-between">
+            <article data-category="business home" style="view-transition-name: card-plaque;" class="scroll-reveal product-card rounded-lg bg-warm-white border border-greige overflow-hidden flex flex-col justify-between">
               <div>
                 <div class="aspect-[4/3] bg-light-beige overflow-hidden border-b border-greige">
-                  <img src="assets/images/product-plaques.jpg" alt="Minimalist matte charcoal NFC and QR counter plaque beside a warm white smart reception tag" loading="lazy" width="800" height="600" class="w-full h-full object-cover">
+                  <img src="assets/images/product-plaques.jpg" alt="Minimalist matte charcoal NFC and QR counter plaque beside a warm white smart reception tag" loading="lazy" width="800" height="600" class="product-card__img w-full h-full object-cover">
                 </div>
                 <div class="p-6 flex flex-col gap-3">
                   <div class="flex items-baseline justify-between gap-2">
@@ -389,7 +450,6 @@
                   <p class="text-sm text-muted-ink leading-relaxed">
                     Clean wall, desk, room, and register plaques for guest Wi-Fi, feedback, bookings, or service info.
                   </p>
-
                   <div class="spec-accordion pt-2">
                     <details>
                       <summary>Sizes &amp; materials</summary>
@@ -411,10 +471,10 @@
             </article>
 
             <!-- Product 6: Magnets -->
-            <article data-category="business home" class="product-card rounded-lg bg-warm-white border border-greige overflow-hidden flex flex-col justify-between">
+            <article data-category="business home" style="view-transition-name: card-magnet;" class="scroll-reveal product-card rounded-lg bg-warm-white border border-greige overflow-hidden flex flex-col justify-between">
               <div>
                 <div class="aspect-[4/3] bg-light-beige overflow-hidden border-b border-greige">
-                  <img src="assets/images/product-magnet.jpg" alt="Multi-colour custom matte geometric magnet" loading="lazy" width="800" height="600" class="w-full h-full object-cover">
+                  <img src="assets/images/product-magnet.jpg" alt="Multi-colour custom matte geometric magnet" loading="lazy" width="800" height="600" class="product-card__img w-full h-full object-cover">
                 </div>
                 <div class="p-6 flex flex-col gap-3">
                   <div class="flex items-baseline justify-between gap-2">
@@ -424,7 +484,6 @@
                   <p class="text-sm text-muted-ink leading-relaxed">
                     Memorable promotional giveaways, event keepsakes, and personalised pieces that stay visible every day.
                   </p>
-
                   <div class="spec-accordion pt-2">
                     <details>
                       <summary>Sizes &amp; materials</summary>
@@ -451,8 +510,8 @@
             *Indicative starting estimates in Australian Dollars (AUD). Exact unit pricing, minimum quantities, applicable GST, and turnaround are confirmed with your personalised quote.
           </p>
 
-          <!-- 4 READY-TO-SELL PACKAGES (PDF Page 5) -->
-          <div class="pt-6 border-t border-greige flex flex-col gap-7">
+          <!-- 4 READY-TO-SELL PACKAGES -->
+          <div class="scroll-reveal pt-6 border-t border-greige flex flex-col gap-7">
             <div class="max-w-xl flex flex-col gap-2">
               <h3 class="font-headline font-bold text-2xl sm:text-3xl tracking-tight text-charcoal-grey">
                 Ready-to-start packages
@@ -463,7 +522,7 @@
             </div>
 
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-              <a href="quote-estimator.html?pack=starter" class="group rounded-lg bg-light-beige border border-greige p-6 flex flex-col justify-between gap-5 hover:border-petrol-blue transition-colors duration-150">
+              <a href="quote-estimator.html?pack=starter" class="group rounded-lg bg-light-beige border border-greige p-6 flex flex-col justify-between gap-5 hover:border-petrol-blue hover:-translate-y-1 transition-transform duration-200">
                 <div class="flex flex-col gap-2">
                   <h4 class="font-headline font-semibold text-lg text-charcoal-grey group-hover:text-petrol-blue transition-colors duration-150">Smart Starter</h4>
                   <p class="text-sm text-muted-ink leading-relaxed">2 Smart Stands + custom NFC/QR review or booking link setup.</p>
@@ -471,7 +530,7 @@
                 <span class="text-sm font-semibold text-petrol-blue inline-flex items-center gap-1">Configure pack →</span>
               </a>
 
-              <a href="quote-estimator.html?pack=venue" class="group rounded-lg bg-light-beige border border-greige p-6 flex flex-col justify-between gap-5 hover:border-petrol-blue transition-colors duration-150">
+              <a href="quote-estimator.html?pack=venue" class="group rounded-lg bg-light-beige border border-greige p-6 flex flex-col justify-between gap-5 hover:border-petrol-blue hover:-translate-y-1 transition-transform duration-200">
                 <div class="flex flex-col gap-2">
                   <h4 class="font-headline font-semibold text-lg text-charcoal-grey group-hover:text-petrol-blue transition-colors duration-150">Venue &amp; Hospitality</h4>
                   <p class="text-sm text-muted-ink leading-relaxed">25 Branded Coasters + 2 Smart Stands for menus, orders, and reviews.</p>
@@ -479,7 +538,7 @@
                 <span class="text-sm font-semibold text-petrol-blue inline-flex items-center gap-1">Configure pack →</span>
               </a>
 
-              <a href="quote-estimator.html?pack=loyalty" class="group rounded-lg bg-light-beige border border-greige p-6 flex flex-col justify-between gap-5 hover:border-petrol-blue transition-colors duration-150">
+              <a href="quote-estimator.html?pack=loyalty" class="group rounded-lg bg-light-beige border border-greige p-6 flex flex-col justify-between gap-5 hover:border-petrol-blue hover:-translate-y-1 transition-transform duration-200">
                 <div class="flex flex-col gap-2">
                   <h4 class="font-headline font-semibold text-lg text-charcoal-grey group-hover:text-petrol-blue transition-colors duration-150">Customer Loyalty Pilot</h4>
                   <p class="text-sm text-muted-ink leading-relaxed">50 Smart Keychains + no-app loyalty card setup for repeat visits.</p>
@@ -487,7 +546,7 @@
                 <span class="text-sm font-semibold text-petrol-blue inline-flex items-center gap-1">Configure pack →</span>
               </a>
 
-              <a href="quote-estimator.html?pack=merch" class="group rounded-lg bg-light-beige border border-greige p-6 flex flex-col justify-between gap-5 hover:border-petrol-blue transition-colors duration-150">
+              <a href="quote-estimator.html?pack=merch" class="group rounded-lg bg-light-beige border border-greige p-6 flex flex-col justify-between gap-5 hover:border-petrol-blue hover:-translate-y-1 transition-transform duration-200">
                 <div class="flex flex-col gap-2">
                   <h4 class="font-headline font-semibold text-lg text-charcoal-grey group-hover:text-petrol-blue transition-colors duration-150">Brand Merchandise</h4>
                   <p class="text-sm text-muted-ink leading-relaxed">Flexible mix of custom keychains, magnets, and coasters for events.</p>
@@ -497,9 +556,9 @@
             </div>
           </div>
 
-          <!-- 20% FOR HOME SPOTLIGHT (Clean, balanced, non-competing) -->
-          <div class="rounded-lg bg-warm-white border border-greige overflow-hidden grid grid-cols-1 md:grid-cols-12 items-center">
-            <div class="md:col-span-5 h-56 md:h-full bg-light-beige">
+          <!-- 20% FOR HOME SPOTLIGHT -->
+          <div class="scroll-reveal rounded-lg bg-warm-white border border-greige overflow-hidden grid grid-cols-1 md:grid-cols-12 items-center">
+            <div class="md:col-span-5 h-56 md:h-full bg-light-beige overflow-hidden">
               <img src="assets/images/for-home.jpg" alt="Personalised minimalist coasters, trays, and magnets on a wooden shelf" loading="lazy" width="900" height="600" class="w-full h-full object-cover">
             </div>
             <div class="md:col-span-7 p-7 sm:p-10 flex flex-col gap-4">
@@ -519,12 +578,11 @@
         </div>
       </section>
 
-      <!-- 5. SMART SOLUTIONS (WARM TECH ARCHITECTURAL DARK SECTION + INTERACTIVE LOYALTY DEMO) -->
+      <!-- 5. SMART SOLUTIONS (LIVING INTERACTIVE NFC TAP & NO-APP LOYALTY CARD) -->
       <section id="smart-solutions" class="tech-dark-surface text-on-charcoal-grey py-16 sm:py-24">
         <div class="max-w-6xl mx-auto px-5 sm:px-8 flex flex-col gap-14">
 
-          <!-- Intro -->
-          <div class="max-w-2xl flex flex-col gap-3">
+          <div class="scroll-reveal max-w-2xl flex flex-col gap-3">
             <h2 class="font-headline font-bold text-3xl sm:text-4xl tracking-tight text-warm-white text-balance">
               Smart Solutions: NFC &amp; QR built for real business results
             </h2>
@@ -533,54 +591,52 @@
             </p>
           </div>
 
-          <!-- 6 Multi-Industry Solutions (Google Maps Policy Compliant!) -->
           <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
-            <div class="rounded-lg bg-charcoal-surface/90 border border-warm-white/10 p-6 flex flex-col gap-2.5">
+            <div class="scroll-reveal rounded-lg bg-charcoal-surface/90 border border-warm-white/10 p-6 flex flex-col gap-2.5">
               <span class="material-symbols-outlined text-2xl text-petrol-blue-soft" aria-hidden="true">rate_review</span>
               <h3 class="font-headline font-semibold text-lg text-warm-white">Smart Reviews</h3>
               <p class="text-sm text-muted-on-dark leading-relaxed">Make it effortless for happy clients to leave a genuine Google review at reception or checkout.</p>
             </div>
 
-            <div class="rounded-lg bg-charcoal-surface/90 border border-warm-white/10 p-6 flex flex-col gap-2.5">
+            <div class="scroll-reveal rounded-lg bg-charcoal-surface/90 border border-warm-white/10 p-6 flex flex-col gap-2.5">
               <span class="material-symbols-outlined text-2xl text-petrol-blue-soft" aria-hidden="true">calendar_month</span>
               <h3 class="font-headline font-semibold text-lg text-warm-white">Smart Menus &amp; Bookings</h3>
               <p class="text-sm text-muted-on-dark leading-relaxed">Open digital menus, treatment lists, class timetables, or instant appointment booking pages.</p>
             </div>
 
-            <div class="rounded-lg bg-charcoal-surface/90 border border-warm-white/10 p-6 flex flex-col gap-2.5">
+            <div class="scroll-reveal rounded-lg bg-charcoal-surface/90 border border-warm-white/10 p-6 flex flex-col gap-2.5">
               <span class="material-symbols-outlined text-2xl text-petrol-blue-soft" aria-hidden="true">loyalty</span>
               <h3 class="font-headline font-semibold text-lg text-warm-white">Smart Loyalty (No App)</h3>
               <p class="text-sm text-muted-on-dark leading-relaxed">Keychain stamp cards with zero app downloads and zero personal data forms. Privacy-first by design.</p>
             </div>
 
-            <div class="rounded-lg bg-charcoal-surface/90 border border-warm-white/10 p-6 flex flex-col gap-2.5">
+            <div class="scroll-reveal rounded-lg bg-charcoal-surface/90 border border-warm-white/10 p-6 flex flex-col gap-2.5">
               <span class="material-symbols-outlined text-2xl text-petrol-blue-soft" aria-hidden="true">local_offer</span>
               <h3 class="font-headline font-semibold text-lg text-warm-white">Smart Promotions</h3>
               <p class="text-sm text-muted-on-dark leading-relaxed">Share seasonal offers, member discounts, or event sign-ups straight from counters and merch.</p>
             </div>
 
-            <div class="rounded-lg bg-charcoal-surface/90 border border-warm-white/10 p-6 flex flex-col gap-2.5">
+            <div class="scroll-reveal rounded-lg bg-charcoal-surface/90 border border-warm-white/10 p-6 flex flex-col gap-2.5">
               <span class="material-symbols-outlined text-2xl text-petrol-blue-soft" aria-hidden="true">wifi</span>
               <h3 class="font-headline font-semibold text-lg text-warm-white">Smart Links &amp; Wi-Fi</h3>
               <p class="text-sm text-muted-on-dark leading-relaxed">Route taps to social profiles, guest Wi-Fi access, or a branded link hub.</p>
             </div>
 
-            <div class="rounded-lg bg-charcoal-surface/90 border border-warm-white/10 p-6 flex flex-col gap-2.5">
+            <div class="scroll-reveal rounded-lg bg-charcoal-surface/90 border border-warm-white/10 p-6 flex flex-col gap-2.5">
               <span class="material-symbols-outlined text-2xl text-petrol-blue-soft" aria-hidden="true">badge</span>
               <h3 class="font-headline font-semibold text-lg text-warm-white">Smart Connect</h3>
               <p class="text-sm text-muted-on-dark leading-relaxed">Professional tap-to-save contact cards for founders, studios, trades, and teams.</p>
             </div>
           </div>
 
-          <!-- INTERACTIVE DEMO WORKSPACE: TAP DESTINATIONS + NO-APP LOYALTY CARD PILOT -->
-          <div id="loyalty-demo" class="rounded-xl bg-charcoal-surface border border-warm-white/15 p-6 sm:p-10 flex flex-col gap-8">
+          <!-- INTERACTIVE DEMO WORKSPACE -->
+          <div id="loyalty-demo" class="scroll-reveal rounded-xl bg-charcoal-surface border border-warm-white/15 p-6 sm:p-10 flex flex-col gap-8">
             <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-5 border-b border-warm-white/10 pb-6">
               <div class="flex flex-col gap-1.5">
                 <h3 class="font-headline font-bold text-2xl text-warm-white">Interactive Smart Preview</h3>
-                <p class="text-sm text-muted-on-dark">Test how a customer experiences your smart product, including our privacy-first No-App Loyalty pilot.</p>
+                <p class="text-sm text-muted-on-dark">Simulate a live NFC tap and test how our privacy-first No-App Loyalty pilot works.</p>
               </div>
 
-              <!-- Accessible Demo Mode Switcher -->
               <div id="demo-tablist" role="tablist" aria-label="Choose interactive demo" class="inline-flex self-start p-1 rounded-md bg-charcoal-grey border border-warm-white/15">
                 <button type="button" role="tab" id="demo-tab-loyalty" aria-selected="true" tabindex="0" data-demo="loyalty" class="demo-tab accessible-tab px-4 py-2.5 rounded-sm text-sm font-semibold bg-petrol-blue text-on-petrol-blue transition-colors duration-150">
                   No-App Loyalty Card
@@ -591,7 +647,7 @@
               </div>
             </div>
 
-            <!-- DEMO PANEL A: NO-APP LOYALTY CARD (Andre's Audio Vision + Page 7 Architecture) -->
+            <!-- DEMO PANEL A: NO-APP LOYALTY CARD WITH LIVE TAP RIPPLE -->
             <div id="demo-panel-loyalty" role="tabpanel" aria-labelledby="demo-tab-loyalty" class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
               <div class="lg:col-span-6 flex flex-col gap-6">
                 <div class="flex flex-col gap-2">
@@ -603,7 +659,6 @@
                   </p>
                 </div>
 
-                <!-- 1. Brand Customisation Switcher -->
                 <div class="flex flex-col gap-2.5">
                   <span class="text-xs font-semibold uppercase tracking-wider text-muted-on-dark">1. Customisable per business</span>
                   <div class="flex flex-wrap gap-2">
@@ -619,15 +674,20 @@
                   </div>
                 </div>
 
-                <!-- 2. Role Switcher: Customer (Read-Only) vs Staff (Authorised Validation) -->
                 <div class="flex flex-col gap-2.5">
                   <span class="text-xs font-semibold uppercase tracking-wider text-muted-on-dark">2. Try Customer View vs Authorised Staff Mode</span>
-                  <div class="inline-flex self-start p-1 rounded-md bg-charcoal-grey border border-warm-white/15">
-                    <button type="button" id="role-customer-btn" aria-pressed="true" class="px-4 py-2 rounded-sm text-xs font-semibold bg-warm-white text-charcoal-grey transition-colors duration-150">
-                      Customer View (Read-only)
-                    </button>
-                    <button type="button" id="role-staff-btn" aria-pressed="false" class="px-4 py-2 rounded-sm text-xs font-semibold text-muted-on-dark hover:text-warm-white transition-colors duration-150">
-                      Staff Device (Add Check)
+                  <div class="flex flex-wrap items-center gap-3">
+                    <div class="inline-flex p-1 rounded-md bg-charcoal-grey border border-warm-white/15">
+                      <button type="button" id="role-customer-btn" aria-pressed="true" class="px-3.5 py-2 rounded-sm text-xs font-semibold bg-warm-white text-charcoal-grey transition-colors duration-150">
+                        Customer View
+                      </button>
+                      <button type="button" id="role-staff-btn" aria-pressed="false" class="px-3.5 py-2 rounded-sm text-xs font-semibold text-muted-on-dark hover:text-warm-white transition-colors duration-150">
+                        Staff Device
+                      </button>
+                    </div>
+                    <button type="button" id="simulate-tap-btn" class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-md bg-petrol-blue/25 border border-petrol-blue-soft/40 text-petrol-blue-soft text-xs font-semibold hover:bg-petrol-blue hover:text-white transition-colors duration-150">
+                      <span class="material-symbols-outlined text-base" aria-hidden="true">contactless</span>
+                      Simulate NFC Tap
                     </button>
                   </div>
                   <p id="role-helper-text" class="text-xs text-muted-on-dark">
@@ -636,11 +696,12 @@
                 </div>
               </div>
 
-              <!-- Right: Live Virtual Loyalty Card Device Preview -->
+              <!-- Right: Live Virtual Loyalty Card with Ripple Burst & Spring Stamp Pop -->
               <div class="lg:col-span-6 flex justify-center">
                 <div class="w-full max-w-sm rounded-xl bg-charcoal-grey border border-warm-white/15 p-3.5 shadow-2xl">
-                  <div class="rounded-lg bg-warm-white text-charcoal-grey p-5 flex flex-col gap-5">
-                    <!-- Top Card Header -->
+                  <div class="loyalty-card-shell rounded-lg bg-warm-white text-charcoal-grey p-5 flex flex-col gap-5">
+                    <span id="loyalty-tap-wave" class="loyalty-tap-wave" aria-hidden="true"></span>
+
                     <div class="flex items-center justify-between gap-2 border-b border-greige pb-3.5">
                       <div>
                         <p id="loyalty-brand-name" class="font-headline font-bold text-base text-charcoal-grey">Kora Wellness Studio</p>
@@ -651,13 +712,11 @@
                       </span>
                     </div>
 
-                    <!-- Reward Banner -->
-                    <div id="loyalty-card-banner" class="rounded-md bg-petrol-blue text-on-petrol-blue p-4 flex flex-col gap-1">
+                    <div id="loyalty-card-banner" class="rounded-md bg-petrol-blue text-on-petrol-blue p-4 flex flex-col gap-1 transition-colors duration-200">
                       <span class="text-[11px] font-semibold uppercase tracking-wider opacity-85">Active Reward</span>
                       <p id="loyalty-reward-text" class="font-headline font-bold text-lg">5 sessions → 6th visit 50% off</p>
                     </div>
 
-                    <!-- Interactive Stamp Grid -->
                     <div class="flex flex-col gap-2.5">
                       <div class="flex items-center justify-between text-xs font-semibold">
                         <span class="text-muted-ink">Progress</span>
@@ -666,7 +725,6 @@
                       <div id="loyalty-stamps-grid" class="grid grid-cols-5 gap-2.5"></div>
                     </div>
 
-                    <!-- Status / Staff Controls -->
                     <div id="loyalty-customer-footer" class="rounded-md bg-light-beige border border-greige p-3 text-xs text-muted-ink flex items-center gap-2">
                       <span class="material-symbols-outlined text-base text-petrol-blue shrink-0" aria-hidden="true">shield</span>
                       <span>No email or password stored. Present your keychain at reception to collect a check.</span>
@@ -691,7 +749,7 @@
               </div>
             </div>
 
-            <!-- DEMO PANEL B: TAP & SCAN DESTINATIONS (Multi-Industry & Google Maps Compliant) -->
+            <!-- DEMO PANEL B: TAP & SCAN DESTINATIONS -->
             <div id="demo-panel-tap" role="tabpanel" aria-labelledby="demo-tab-tap" hidden class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
               <div class="lg:col-span-6 flex flex-col gap-5">
                 <h4 class="font-headline font-semibold text-xl text-warm-white">
@@ -718,7 +776,7 @@
 
               <div class="lg:col-span-6 flex justify-center">
                 <div class="w-full max-w-sm rounded-xl bg-charcoal-grey border border-warm-white/15 p-3.5 shadow-2xl">
-                  <div class="rounded-lg bg-warm-white text-charcoal-grey p-5 flex flex-col gap-5 min-h-[290px] justify-between">
+                  <div id="tap-card-body" class="rounded-lg bg-warm-white text-charcoal-grey p-5 flex flex-col gap-5 min-h-[290px] justify-between">
                     <div class="flex items-center justify-between border-b border-greige pb-3">
                       <span class="text-xs font-semibold text-muted-ink tabular-nums">9:41 AM</span>
                       <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-petrol-blue-soft text-on-petrol-blue-soft text-xs font-semibold">
@@ -746,8 +804,8 @@
             </div>
           </div>
 
-          <!-- STATIC VS DYNAMIC NFC + QR BACKUP -->
-          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <!-- STATIC VS DYNAMIC NFC -->
+          <div class="scroll-reveal grid grid-cols-1 md:grid-cols-2 gap-6">
             <div class="rounded-lg bg-charcoal-surface/80 border border-warm-white/15 p-6 flex flex-col gap-2.5">
               <h3 class="font-headline font-semibold text-lg text-warm-white">Static NFC + QR</h3>
               <p class="text-sm text-muted-on-dark leading-relaxed">
@@ -765,10 +823,10 @@
         </div>
       </section>
 
-      <!-- 6. CUSTOM PROJECTS (Out-of-Catalog Ideas — PDF Pages 4 & 5) -->
+      <!-- 6. CUSTOM PROJECTS -->
       <section id="custom-projects" class="py-16 sm:py-24">
         <div class="max-w-6xl mx-auto px-5 sm:px-8">
-          <div class="rounded-xl bg-light-beige border border-greige p-8 sm:p-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div class="scroll-reveal rounded-xl bg-light-beige border border-greige p-8 sm:p-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             <div class="lg:col-span-8 flex flex-col gap-4">
               <h2 class="font-headline font-bold text-3xl sm:text-4xl tracking-tight text-charcoal-grey text-balance">
                 Have a custom shape or special event in mind?
@@ -860,15 +918,17 @@
 
   <script>
     (function () {
-      // 1. Header Scroll & Mobile Drawer
+      const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      // 1. Header Scroll Elevation & Mobile Drawer
       const header = document.getElementById('site-header');
       const mobileBtn = document.getElementById('mobile-menu-btn');
       const mobileNav = document.getElementById('mobile-nav');
       const mobileIcon = document.getElementById('mobile-menu-icon');
 
-      window.addEventListener('scroll', () => {
-        header.classList.toggle('is-scrolled', window.scrollY > 12);
-      }, { passive: true });
+      const syncHeader = () => header.classList.toggle('is-scrolled', window.scrollY > 18);
+      window.addEventListener('scroll', syncHeader, { passive: true });
+      syncHeader();
 
       mobileBtn?.addEventListener('click', () => {
         const expanded = mobileBtn.getAttribute('aria-expanded') === 'true';
@@ -885,24 +945,169 @@
         });
       });
 
-      // 2. Catalog Category Filter (Accessible Tablist)
+      // 2. IntersectionObserver Fallback for Scroll-Driven Reveals (only when CSS view() unsupported)
+      if (!CSS.supports('(animation-timeline: view()) and (animation-range: entry)') && !reducedMotion) {
+        const revealEls = document.querySelectorAll('.scroll-reveal');
+        revealEls.forEach((el) => el.classList.add('js-reveal-pending'));
+        const observer = new IntersectionObserver((entries, obs) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.remove('js-reveal-pending');
+              entry.target.classList.add('js-reveal-visible');
+              obs.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12 });
+        revealEls.forEach((el) => observer.observe(el));
+      }
+
+      // 3. LIVING HARDWARE HERO REEL (Auto-panning chapters + Pause/Play + Live Toast Sync)
+      const REEL_CHAPTERS = [
+        {
+          icon: 'contactless',
+          kicker: 'Tap or Scan · Instant Action',
+          title: 'Smart Stands, Keychains & Cards',
+          sub: 'Works on iPhone & Android with no app required',
+          beaconLeft: '36.5%',
+          beaconTop: '25%'
+        },
+        {
+          icon: 'rate_review',
+          kicker: 'NFC Tap Detected · Reception Stand',
+          title: 'Google Review Form Opened',
+          sub: 'Clients leave genuine feedback in seconds at checkout',
+          beaconLeft: '51%',
+          beaconTop: '44%'
+        },
+        {
+          icon: 'loyalty',
+          kicker: 'NFC Tap Detected · Loyalty Keychain',
+          title: '4 of 5 Checks Collected',
+          sub: 'No app, no email, no password — privacy-first loyalty',
+          beaconLeft: '38%',
+          beaconTop: '48%'
+        },
+        {
+          icon: 'badge',
+          kicker: 'NFC Tap Detected · Smart Business Card',
+          title: 'Contact & Booking Link Saved',
+          sub: 'Reusable matte card with backup QR code on reverse',
+          beaconLeft: '55%',
+          beaconTop: '42%'
+        }
+      ];
+
+      const reelEl = document.getElementById('hero-reel');
+      const reelSlides = Array.from(document.querySelectorAll('.reel-slide'));
+      const reelBtns = Array.from(document.querySelectorAll('.reel-chapter-btn'));
+      const reelToast = document.getElementById('reel-toast');
+      const reelBeacon = document.getElementById('reel-beacon-pos');
+      const reelToggleBtn = document.getElementById('reel-toggle-btn');
+      const reelToggleIcon = document.getElementById('reel-toggle-icon');
+      const reelToggleLabel = document.getElementById('reel-toggle-label');
+
+      let reelIndex = 0;
+      let reelPaused = reducedMotion;
+      let reelTimer = null;
+
+      function renderReelChapter(nextIdx) {
+        reelIndex = nextIdx;
+        const ch = REEL_CHAPTERS[reelIndex];
+
+        reelSlides.forEach((slide, i) => {
+          slide.classList.toggle('is-active', i === reelIndex);
+        });
+
+        reelBtns.forEach((btn, i) => {
+          const active = i === reelIndex;
+          btn.setAttribute('aria-current', String(active));
+          const label = btn.querySelectorAll('span')[2];
+          if (label) {
+            label.classList.toggle('text-warm-white', active);
+            label.classList.toggle('text-muted-on-dark', !active);
+          }
+          // Restart progress bar fill animation cleanly
+          const fill = btn.querySelector('.reel-progress-fill');
+          if (fill && active && !reducedMotion) {
+            fill.style.animation = 'none';
+            void fill.offsetWidth;
+            fill.style.animation = '';
+          }
+        });
+
+        if (reelBeacon) {
+          reelBeacon.style.left = ch.beaconLeft;
+          reelBeacon.style.top = ch.beaconTop;
+        }
+
+        if (reelToast) {
+          reelToast.classList.add('is-switching');
+          setTimeout(() => {
+            document.getElementById('reel-toast-icon').textContent = ch.icon;
+            document.getElementById('reel-toast-kicker').textContent = ch.kicker;
+            document.getElementById('reel-toast-title').textContent = ch.title;
+            document.getElementById('reel-toast-sub').textContent = ch.sub;
+            reelToast.classList.remove('is-switching');
+          }, reducedMotion ? 0 : 150);
+        }
+      }
+
+      function scheduleReel() {
+        clearInterval(reelTimer);
+        if (reelPaused) return;
+        reelTimer = setInterval(() => {
+          renderReelChapter((reelIndex + 1) % REEL_CHAPTERS.length);
+        }, 4800);
+      }
+
+      function syncPauseUI() {
+        reelEl.dataset.paused = String(reelPaused);
+        reelToggleIcon.textContent = reelPaused ? 'play_arrow' : 'pause';
+        reelToggleLabel.textContent = reelPaused ? 'Play reel' : 'Pause reel';
+      }
+
+      reelToggleBtn?.addEventListener('click', () => {
+        reelPaused = !reelPaused;
+        syncPauseUI();
+        scheduleReel();
+      });
+
+      reelBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          renderReelChapter(Number(btn.dataset.reelJump));
+          scheduleReel();
+        });
+      });
+
+      syncPauseUI();
+      scheduleReel();
+
+      // 4. Catalog Filter with Group View Transitions (Smooth Card Rearranging!)
       const filterTabs = Array.from(document.querySelectorAll('.filter-tab'));
       const productCards = document.querySelectorAll('.product-card');
 
       function applyCatalogFilter(tab) {
         const filter = tab.dataset.filter;
-        filterTabs.forEach((t) => {
-          const active = t === tab;
-          t.setAttribute('aria-selected', String(active));
-          t.tabIndex = active ? 0 : -1;
-          t.classList.toggle('bg-charcoal-grey', active);
-          t.classList.toggle('text-on-charcoal-grey', active);
-          t.classList.toggle('text-charcoal-grey', !active);
-        });
-        productCards.forEach((card) => {
-          const cats = (card.dataset.category || '').split(' ');
-          card.hidden = filter !== 'all' && !cats.includes(filter);
-        });
+        const updateDom = () => {
+          filterTabs.forEach((t) => {
+            const active = t === tab;
+            t.setAttribute('aria-selected', String(active));
+            t.tabIndex = active ? 0 : -1;
+            t.classList.toggle('bg-charcoal-grey', active);
+            t.classList.toggle('text-on-charcoal-grey', active);
+            t.classList.toggle('text-charcoal-grey', !active);
+          });
+          productCards.forEach((card) => {
+            const cats = (card.dataset.category || '').split(' ');
+            card.hidden = filter !== 'all' && !cats.includes(filter);
+          });
+        };
+
+        if (document.startViewTransition && !reducedMotion) {
+          document.startViewTransition(updateDom);
+        } else {
+          updateDom();
+        }
       }
 
       filterTabs.forEach((tab, idx) => {
@@ -919,7 +1124,7 @@
         });
       });
 
-      // 3. Smart Preview Main Demo Tabs (Loyalty vs Tap Actions)
+      // 5. Smart Preview Demo Switcher
       const demoTabs = Array.from(document.querySelectorAll('.demo-tab'));
       const demoPanels = {
         loyalty: document.getElementById('demo-panel-loyalty'),
@@ -953,7 +1158,7 @@
         });
       });
 
-      // 4. Interactive No-App Loyalty Card Pilot Demo
+      // 6. Interactive No-App Loyalty Card Pilot with Tap Ripple & Spring Stamp Pop
       const BRAND_PRESETS = {
         studio: {
           name: 'Kora Wellness Studio',
@@ -996,8 +1201,16 @@
       const elStaffControls = document.getElementById('loyalty-staff-controls');
       const elRoleHelper = document.getElementById('role-helper-text');
       const elAuditLog = document.getElementById('loyalty-audit-log');
+      const elTapWave = document.getElementById('loyalty-tap-wave');
 
-      function renderLoyaltyCard() {
+      function triggerTapRipple() {
+        if (!elTapWave || reducedMotion) return;
+        elTapWave.classList.remove('is-bursting');
+        void elTapWave.offsetWidth;
+        elTapWave.classList.add('is-bursting');
+      }
+
+      function renderLoyaltyCard(popIndex = -1) {
         const preset = BRAND_PRESETS[activePresetKey];
         elBrandName.textContent = preset.name;
         elMember.textContent = preset.member;
@@ -1015,7 +1228,7 @@
           const filled = i <= currentChecks;
           const slot = document.createElement('div');
           slot.className = filled
-            ? 'h-10 rounded-md bg-petrol-blue text-on-petrol-blue flex items-center justify-center font-bold text-sm'
+            ? `h-10 rounded-md bg-petrol-blue text-on-petrol-blue flex items-center justify-center font-bold text-sm${i === popIndex ? ' stamp-pop' : ''}`
             : 'h-10 rounded-md bg-light-beige border border-greige text-muted-ink flex items-center justify-center text-xs font-semibold tabular-nums';
           slot.textContent = filled ? '✓' : String(i);
           elStampsGrid.appendChild(slot);
@@ -1044,6 +1257,7 @@
             b.classList.toggle('border-warm-white/15', !active);
           });
           elAuditLog.textContent = 'Ready to validate';
+          triggerTapRipple();
           renderLoyaltyCard();
         });
       });
@@ -1056,11 +1270,11 @@
         roleCustBtn.setAttribute('aria-pressed', String(!isStaff));
         roleStaffBtn.setAttribute('aria-pressed', String(isStaff));
         roleCustBtn.className = !isStaff
-          ? 'px-4 py-2 rounded-sm text-xs font-semibold bg-warm-white text-charcoal-grey transition-colors duration-150'
-          : 'px-4 py-2 rounded-sm text-xs font-semibold text-muted-on-dark hover:text-warm-white transition-colors duration-150';
+          ? 'px-3.5 py-2 rounded-sm text-xs font-semibold bg-warm-white text-charcoal-grey transition-colors duration-150'
+          : 'px-3.5 py-2 rounded-sm text-xs font-semibold text-muted-on-dark hover:text-warm-white transition-colors duration-150';
         roleStaffBtn.className = isStaff
-          ? 'px-4 py-2 rounded-sm text-xs font-semibold bg-petrol-blue text-on-petrol-blue transition-colors duration-150'
-          : 'px-4 py-2 rounded-sm text-xs font-semibold text-muted-on-dark hover:text-warm-white transition-colors duration-150';
+          ? 'px-3.5 py-2 rounded-sm text-xs font-semibold bg-petrol-blue text-on-petrol-blue transition-colors duration-150'
+          : 'px-3.5 py-2 rounded-sm text-xs font-semibold text-muted-on-dark hover:text-warm-white transition-colors duration-150';
         elRoleHelper.textContent = isStaff
           ? 'Staff device signed in: tap customer keychain to log a verified check or confirm reward redemption.'
           : 'Customer taps their keychain to check progress. Scanning alone never adds a stamp.';
@@ -1070,22 +1284,39 @@
       roleCustBtn?.addEventListener('click', () => setRoleMode(false));
       roleStaffBtn?.addEventListener('click', () => setRoleMode(true));
 
+      document.getElementById('simulate-tap-btn')?.addEventListener('click', () => {
+        triggerTapRipple();
+        if (staffMode) {
+          const goal = BRAND_PRESETS[activePresetKey].goal;
+          if (currentChecks < goal) {
+            currentChecks += 1;
+            const now = new Date();
+            elAuditLog.textContent = `NFC Tap verified at ${String(now.getHours()).padStart(2, '0')}:${String(now.getMinutes()).padStart(2, '0')}`;
+            renderLoyaltyCard(currentChecks);
+          } else {
+            elAuditLog.textContent = 'Goal reached · Ready to redeem';
+            renderLoyaltyCard();
+          }
+        }
+      });
+
       document.getElementById('staff-add-check-btn')?.addEventListener('click', () => {
         const goal = BRAND_PRESETS[activePresetKey].goal;
+        triggerTapRipple();
         if (currentChecks < goal) {
           currentChecks += 1;
           const now = new Date();
-          const hh = String(now.getHours()).padStart(2, '0');
-          const mm = String(now.getMinutes()).padStart(2, '0');
-          elAuditLog.textContent = `Check logged at ${hh}:${mm}`;
+          elAuditLog.textContent = `Check logged at ${String(now.getHours()).padStart(2, '0')}:${String(now.getMinutes()).padStart(2, '0')}`;
+          renderLoyaltyCard(currentChecks);
         } else {
           elAuditLog.textContent = 'Goal reached · Ready to redeem';
+          renderLoyaltyCard();
         }
-        renderLoyaltyCard();
       });
 
       document.getElementById('staff-redeem-btn')?.addEventListener('click', () => {
         const goal = BRAND_PRESETS[activePresetKey].goal;
+        triggerTapRipple();
         if (currentChecks >= goal) {
           currentChecks = 0;
           elAuditLog.textContent = 'Reward redeemed · Card reset';
@@ -1097,7 +1328,7 @@
 
       renderLoyaltyCard();
 
-      // 5. Interactive Tap & Scan Destinations Demo (Google Maps Compliant)
+      // 7. Interactive Tap & Scan Destinations Demo
       const TAP_CASES = {
         reviews: {
           eyebrow: 'Google Review',
@@ -1142,6 +1373,10 @@
             b.classList.toggle('text-muted-on-dark', !active);
             b.classList.toggle('border-warm-white/15', !active);
           });
+          const body = document.getElementById('tap-card-body');
+          body.classList.remove('step-fade-in');
+          void body.offsetWidth;
+          body.classList.add('step-fade-in');
           document.getElementById('tap-eyebrow').textContent = data.eyebrow;
           document.getElementById('tap-title').textContent = data.title;
           document.getElementById('tap-desc').textContent = data.desc;

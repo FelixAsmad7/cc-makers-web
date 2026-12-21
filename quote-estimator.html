@@ -56,7 +56,7 @@
   <div class="min-h-screen flex flex-col">
 
     <!-- NAVIGATION -->
-    <header id="site-header" class="site-header sticky top-0 z-50 bg-warm-white/95 backdrop-blur-sm border-b border-greige">
+    <header id="site-header" class="site-header sticky top-0 z-50 border-b border-greige">
       <div class="max-w-6xl mx-auto px-5 sm:px-8 h-18 sm:h-20 py-3 flex items-center justify-between gap-4">
         <a href="index.html" class="inline-flex items-center gap-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-petrol-blue rounded-sm">
           <svg width="34" height="34" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -621,7 +621,13 @@
         }
         currentStep = stepNum;
         stepPanels.forEach((panel, idx) => {
-          panel.hidden = idx + 1 !== stepNum;
+          const isTarget = idx + 1 === stepNum;
+          panel.hidden = !isTarget;
+          if (isTarget) {
+            panel.classList.remove('step-fade-in');
+            void panel.offsetWidth;
+            panel.classList.add('step-fade-in');
+          }
         });
         stepNavBtns.forEach((btn) => {
           const n = Number(btn.dataset.stepJump);
@@ -652,7 +658,7 @@
           qtyInput.value = chip.dataset.qtyQuick;
           qtyInput.classList.remove('user-invalid-fallback');
           qtyInput.setAttribute('aria-invalid', 'false');
-          updateSummary();
+          updateSummary(true);
         });
       });
 
@@ -668,10 +674,16 @@
         return { prodKey, prod: PRODUCTS[prodKey], qty, smartMode, dest, linkType, colours, size };
       }
 
-      function updateSummary() {
+      function updateSummary(animatePrice = false) {
         const s = getState();
         document.getElementById('smart-details-wrap').hidden = s.smartMode === 'none';
-        document.getElementById('preview-product-img').src = s.prod.img;
+        const previewImg = document.getElementById('preview-product-img');
+        if (!previewImg.src.endsWith(s.prod.img)) {
+          previewImg.classList.remove('step-fade-in');
+          void previewImg.offsetWidth;
+          previewImg.src = s.prod.img;
+          previewImg.classList.add('step-fade-in');
+        }
         document.getElementById('sum-product-name').textContent = s.prod.name;
         document.getElementById('sum-qty-pill').textContent = `${s.qty} ${s.qty === 1 ? 'unit' : 'units'}`;
         document.getElementById('sum-smart').textContent = SMART_LABELS[s.smartMode];
@@ -682,10 +694,18 @@
         const totalEl = document.getElementById('sum-total-display');
         const discEl = document.getElementById('sum-disclaimer');
 
+        const pulseTotal = () => {
+          if (!animatePrice) return;
+          totalEl.classList.remove('price-tick');
+          void totalEl.offsetWidth;
+          totalEl.classList.add('price-tick');
+        };
+
         if (!s.prod.priceFn) {
           unitRateEl.textContent = 'Tailored quote';
           totalEl.textContent = 'Confirmed on quote';
           discEl.textContent = 'Custom items and bundles are quoted directly after reviewing your brief and logo.';
+          pulseTotal();
           return;
         }
 
@@ -703,21 +723,22 @@
         discEl.textContent = GST_REGISTERED
           ? 'Indicative guide including 10% GST. Exact price, shipping, and turnaround confirmed with your digital proof.'
           : 'Indicative AUD guide only. Exact price, GST applicability, shipping, and turnaround confirmed with your digital proof.';
+        pulseTotal();
       }
 
       document.querySelectorAll('input[name="product"]').forEach((r) => {
         r.addEventListener('change', () => {
           const p = PRODUCTS[r.value];
           if (p && !packKey) qtyInput.value = p.defaultQty;
-          updateSummary();
+          updateSummary(true);
         });
       });
 
       document.querySelectorAll('input[name="smartMode"], #destination-select, #link-type-select, #colours-select, #size-select').forEach((el) => {
-        el.addEventListener('change', updateSummary);
+        el.addEventListener('change', () => updateSummary(true));
       });
-      qtyInput.addEventListener('input', updateSummary);
-      updateSummary();
+      qtyInput.addEventListener('input', () => updateSummary(true));
+      updateSummary(false);
 
       // File Upload with Honest 5 MB Validation
       let attachedFileName = 'None attached';

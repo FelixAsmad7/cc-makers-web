@@ -1,4 +1,4 @@
-/* C&C Makers V2.5 — Living Warm Tech Studio Design System & Motion */
+/* C&C Makers V3 — Living Editorial Warm Tech Studio Design System */
 :root {
   --warm-white: #FAF8F5;
   --on-warm-white: #22252A;
@@ -29,28 +29,28 @@
   }
 }
 
-/* Group Element Transitions (Product Filter Grid Morphing) */
+/* Group Element Transitions (applied dynamically only during filter morph) */
 ::view-transition {
   pointer-events: none;
 }
 
 ::view-transition-group(.product-card-vt) {
-  animation-duration: 380ms;
+  animation-duration: 360ms;
   animation-timing-function: var(--ease-tactile);
 }
 
 ::view-transition-new(.product-card-vt):only-child {
-  animation: vt-card-in 320ms var(--ease-tactile) both;
+  animation: vt-card-in 300ms var(--ease-tactile) both;
 }
 
 ::view-transition-old(.product-card-vt):only-child {
-  animation: vt-card-out 220ms ease-in both;
+  animation: vt-card-out 200ms ease-in both;
 }
 
 @keyframes vt-card-in {
   from {
     opacity: 0;
-    transform: translateY(14px) scale(0.97);
+    transform: translateY(12px) scale(0.97);
   }
 }
 
@@ -97,17 +97,36 @@
   white-space: nowrap !important;
 }
 
-/* Hero architectural radial wash bleeding cleanly to y = 0 */
+/* =========================================================
+   ROCK-SOLID READABLE FROSTED STICKY HEADER (Zero Overlap!)
+   ========================================================= */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  isolation: isolate;
+  background-color: rgba(250, 248, 245, 0.96);
+  -webkit-backdrop-filter: blur(16px);
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--greige);
+  transition: box-shadow 200ms ease-out, background-color 200ms ease-out;
+}
+
+.site-header.is-scrolled {
+  background-color: rgba(250, 248, 245, 0.99);
+  box-shadow: 0 10px 30px -14px rgba(34, 37, 42, 0.2);
+}
+
+/* Subtle architectural Warm Tech light & dark surfaces */
 .hero-ambient-stage {
   background-color: var(--warm-white);
   background-image:
-    radial-gradient(ellipse 80% 55% at 50% 0%, rgba(239, 234, 226, 0.92) 0%, rgba(250, 248, 245, 0) 72%),
+    radial-gradient(ellipse 80% 55% at 50% 0%, rgba(239, 234, 226, 0.85) 0%, rgba(250, 248, 245, 0) 70%),
     linear-gradient(to right, rgba(34, 37, 42, 0.025) 1px, transparent 1px),
     linear-gradient(to bottom, rgba(34, 37, 42, 0.025) 1px, transparent 1px);
   background-size: 100% 100%, 48px 48px, 48px 48px;
 }
 
-/* Subtle architectural Warm Tech surface grid for dark sections */
 .tech-dark-surface {
   background-color: var(--charcoal-grey);
   background-image:
@@ -117,20 +136,6 @@
   background-size: 100% 100%, 40px 40px, 40px 40px;
 }
 
-/* Borderless-to-elevated header on scroll */
-.site-header {
-  border-bottom: 1px solid transparent;
-  background-color: rgba(250, 248, 245, 0.65);
-  backdrop-filter: blur(10px);
-  transition: box-shadow 220ms ease-out, background-color 220ms ease-out, border-color 220ms ease-out;
-}
-
-.site-header.is-scrolled {
-  background-color: rgba(250, 248, 245, 0.96);
-  border-bottom-color: var(--greige);
-  box-shadow: 0 10px 28px -16px rgba(34, 37, 42, 0.16);
-}
-
 /* =========================================================
    KINETIC HERO ENTRANCE (Visible at rest, opt-in motion)
    ========================================================= */
@@ -138,7 +143,7 @@
   @keyframes hero-rise {
     from {
       opacity: 0;
-      transform: translateY(18px);
+      transform: translateY(16px);
     }
     to {
       opacity: 1;
@@ -146,22 +151,14 @@
     }
   }
 
-  .hero-stagger-1 {
-    animation: hero-rise 520ms var(--ease-tactile) 40ms both;
-  }
-  .hero-stagger-2 {
-    animation: hero-rise 540ms var(--ease-tactile) 140ms both;
-  }
-  .hero-stagger-3 {
-    animation: hero-rise 560ms var(--ease-tactile) 240ms both;
-  }
-  .hero-stagger-4 {
-    animation: hero-rise 620ms var(--ease-tactile) 320ms both;
-  }
+  .hero-stagger-1 { animation: hero-rise 500ms var(--ease-tactile) 30ms both; }
+  .hero-stagger-2 { animation: hero-rise 520ms var(--ease-tactile) 120ms both; }
+  .hero-stagger-3 { animation: hero-rise 540ms var(--ease-tactile) 210ms both; }
+  .hero-stagger-4 { animation: hero-rise 600ms var(--ease-tactile) 290ms both; }
 }
 
 /* =========================================================
-   LIVING HARDWARE REEL (Cinematic Zero-MB Motion Stage)
+   LIVING REAL-LIFE EXPERIENCE REEL (Hero Showcase)
    ========================================================= */
 .reel-slide {
   position: absolute;
@@ -181,7 +178,7 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
-  transform: scale(1.02);
+  transform: scale(1.01);
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -190,7 +187,7 @@
   }
 
   .reel-slide.is-active img {
-    animation: ken-burns-drift 5.2s ease-out forwards;
+    animation: ken-burns-drift 5.4s ease-out forwards;
   }
 
   .reel-stage[data-paused="true"] .reel-slide.is-active img {
@@ -198,16 +195,12 @@
   }
 
   @keyframes ken-burns-drift {
-    from {
-      transform: scale(1.01) translate3d(0, 0, 0);
-    }
-    to {
-      transform: scale(1.075) translate3d(-1.2%, -0.8%, 0);
-    }
+    from { transform: scale(1.01) translate3d(0, 0, 0); }
+    to   { transform: scale(1.07) translate3d(-1.1%, -0.7%, 0); }
   }
 }
 
-/* Concentric NFC Radar Pulse over Hardware */
+/* Concentric NFC Radar Pulse over Hardware in Action */
 .nfc-beacon {
   position: relative;
   width: 14px;
@@ -215,7 +208,7 @@
   border-radius: 9999px;
   background-color: var(--petrol-blue);
   border: 2px solid var(--warm-white);
-  box-shadow: 0 2px 10px rgba(27, 94, 115, 0.55);
+  box-shadow: 0 2px 12px rgba(27, 94, 115, 0.65);
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -230,9 +223,7 @@
     animation: nfc-radar 2.4s cubic-bezier(0.2, 0.8, 0.2, 1) infinite;
   }
 
-  .nfc-beacon::after {
-    animation-delay: 1.2s;
-  }
+  .nfc-beacon::after { animation-delay: 1.2s; }
 
   .reel-stage[data-paused="true"] .nfc-beacon::before,
   .reel-stage[data-paused="true"] .nfc-beacon::after {
@@ -240,18 +231,12 @@
   }
 
   @keyframes nfc-radar {
-    0% {
-      transform: scale(0.7);
-      opacity: 0.85;
-    }
-    100% {
-      transform: scale(3.1);
-      opacity: 0;
-    }
+    0%   { transform: scale(0.7); opacity: 0.9; }
+    100% { transform: scale(3.2); opacity: 0; }
   }
 }
 
-/* Live Floating Phone Toast in Hero Reel */
+/* Live Floating Notification Toast */
 .reel-toast {
   transform: translateY(0);
   opacity: 1;
@@ -267,7 +252,7 @@
   }
 }
 
-/* Chapter Progress Scrubber Fill */
+/* Chapter Scrubber Progress Fill */
 .reel-progress-fill {
   transform-origin: left center;
   transform: scaleX(0);
@@ -279,59 +264,77 @@
 
 @media (prefers-reduced-motion: no-preference) {
   .reel-chapter-btn[aria-current="true"] .reel-progress-fill {
-    animation: chapter-fill 4.8s linear forwards;
+    animation: chapter-fill 5.0s linear forwards;
   }
   .reel-stage[data-paused="true"] .reel-chapter-btn[aria-current="true"] .reel-progress-fill {
     animation-play-state: paused;
   }
   @keyframes chapter-fill {
-    from {
-      transform: scaleX(0);
-    }
-    to {
-      transform: scaleX(1);
-    }
+    from { transform: scaleX(0); }
+    to   { transform: scaleX(1); }
   }
 }
 
 /* =========================================================
-   SCROLL-DRIVEN REVEALS (Native CSS + IO Fallback)
+   REAL-WORLD EXPERIENCE STORY CARDS (Hover Image Zoom)
+   ========================================================= */
+.story-card__img {
+  transform: scale(1);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .story-card {
+    transition: transform 240ms var(--ease-tactile), border-color 180ms ease-out;
+  }
+  .story-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--petrol-blue);
+  }
+  .story-card__img {
+    transition: transform 520ms var(--ease-tactile);
+  }
+  .story-card:hover .story-card__img {
+    transform: scale(1.05);
+  }
+}
+
+/* =========================================================
+   SCROLL-DRIVEN REVEALS (Compositor safe, never traps z-index)
    ========================================================= */
 @media (prefers-reduced-motion: no-preference) {
   @supports ((animation-timeline: view()) and (animation-range: entry)) {
     @keyframes scroll-reveal-up {
       from {
-        opacity: 0.15;
-        transform: translateY(24px) scale(0.985);
+        opacity: 0.2;
+        transform: translateY(20px);
       }
       to {
         opacity: 1;
-        transform: translateY(0) scale(1);
+        transform: translateY(0);
       }
     }
 
     .scroll-reveal {
       animation: scroll-reveal-up auto linear both;
       animation-timeline: view(block);
-      animation-range: entry 0% entry 32%;
+      animation-range: entry 0% entry 28%;
     }
   }
 }
 
-/* IO Fallback classes (applied only when CSS scroll-timeline unsupported) */
 .js-reveal-pending {
   opacity: 0;
-  transform: translateY(20px);
+  transform: translateY(18px);
 }
 
 .js-reveal-visible {
   opacity: 1;
   transform: translateY(0);
-  transition: opacity 480ms var(--ease-tactile), transform 520ms var(--ease-tactile);
+  transition: opacity 460ms var(--ease-tactile), transform 500ms var(--ease-tactile);
 }
 
 /* =========================================================
-   4-STEP ANIMATED OPTICAL SIGNAL BEAM (How It Works)
+   4-STEP ANIMATED OPTICAL SIGNAL BEAM
    ========================================================= */
 .signal-track {
   position: relative;
@@ -350,22 +353,14 @@
   }
 
   @keyframes signal-glide {
-    0% {
-      transform: translateX(0);
-    }
-    100% {
-      transform: translateX(460%);
-    }
+    0%   { transform: translateX(0); }
+    100% { transform: translateX(460%); }
   }
 }
 
 /* =========================================================
    TACTILE PRODUCT CARDS & PROGRESSIVE ACCORDIONS
    ========================================================= */
-.product-card {
-  view-transition-class: product-card-vt;
-}
-
 @media (prefers-reduced-motion: no-preference) {
   .product-card {
     transition: transform 240ms var(--ease-tactile), border-color 180ms ease-out, box-shadow 240ms ease-out;
@@ -386,7 +381,6 @@
   }
 }
 
-/* Accessible tablist active indicator (WCAG 1.4.1 — shape + colour) */
 .accessible-tab {
   position: relative;
 }
@@ -400,7 +394,6 @@
   border-bottom: 2px solid currentColor;
 }
 
-/* Progressive Disclosure Accordions (<details>) */
 .spec-accordion details {
   border-top: 1px solid var(--greige);
 }
@@ -489,14 +482,8 @@
   }
 
   @keyframes tap-wave-burst {
-    0% {
-      transform: scale(0.5);
-      opacity: 0.85;
-    }
-    100% {
-      transform: scale(7.5);
-      opacity: 0;
-    }
+    0%   { transform: scale(0.5); opacity: 0.85; }
+    100% { transform: scale(7.5); opacity: 0; }
   }
 
   .stamp-pop {
@@ -504,14 +491,8 @@
   }
 
   @keyframes stamp-spring {
-    0% {
-      transform: scale(0.65);
-      opacity: 0.3;
-    }
-    100% {
-      transform: scale(1);
-      opacity: 1;
-    }
+    0%   { transform: scale(0.65); opacity: 0.3; }
+    100% { transform: scale(1); opacity: 1; }
   }
 
   .step-fade-in {
@@ -519,14 +500,8 @@
   }
 
   @keyframes step-enter {
-    from {
-      opacity: 0;
-      transform: translateY(10px);
-    }
-    to {
-      opacity: 1;
-      transform: translateY(0);
-    }
+    from { opacity: 0; transform: translateY(10px); }
+    to   { opacity: 1; transform: translateY(0); }
   }
 
   .price-tick {
@@ -534,19 +509,12 @@
   }
 
   @keyframes price-pulse {
-    0% {
-      transform: scale(0.96);
-      color: var(--petrol-blue-soft);
-    }
-    100% {
-      transform: scale(1);
-    }
+    0%   { transform: scale(0.96); color: var(--petrol-blue-soft); }
+    100% { transform: scale(1); }
   }
 }
 
-/* =========================================================
-   FORM VALIDATION AFTER INTERACTION (:user-invalid)
-   ========================================================= */
+/* Form Validation After Interaction (:user-invalid) */
 .field-error {
   display: none;
   color: var(--error-red);

@@ -1,21 +1,23 @@
-/* C&C Makers V3 — Living Editorial Warm Tech Studio Design System */
+/* C&C Makers (Create & Connect) V4 — Precision Industrial Tech Design System */
 :root {
   --warm-white: #FAF8F5;
-  --on-warm-white: #22252A;
+  --on-warm-white: #181B1F;
   --light-beige: #EFEAE2;
-  --on-light-beige: #22252A;
+  --on-light-beige: #181B1F;
   --greige: #CFC8BE;
-  --charcoal-grey: #22252A;
+  --charcoal-grey: #181B1F;
+  --obsidian: #111418;
+  --obsidian-panel: #1A1E24;
+  --obsidian-border: rgba(250, 248, 245, 0.11);
   --on-charcoal-grey: #FAF8F5;
-  --charcoal-surface: #2B2F35;
-  --on-charcoal-surface: #FAF8F5;
   --petrol-blue: #1B5E73;
   --on-petrol-blue: #FFFFFF;
   --petrol-blue-hover: #004D61;
+  --petrol-cyan: #67C3DE;
   --petrol-blue-soft: #DEF4FF;
   --on-petrol-blue-soft: #003544;
   --muted-ink: #575B60;
-  --muted-on-dark: #C2C6CC;
+  --muted-on-dark: #A6AEB8;
   --error-red: #B42318;
   --error-bg: #FEF3F2;
   --ease-tactile: cubic-bezier(0.22, 1, 0.36, 1);
@@ -29,7 +31,6 @@
   }
 }
 
-/* Group Element Transitions (applied dynamically only during filter morph) */
 ::view-transition {
   pointer-events: none;
 }
@@ -48,17 +49,11 @@
 }
 
 @keyframes vt-card-in {
-  from {
-    opacity: 0;
-    transform: translateY(12px) scale(0.97);
-  }
+  from { opacity: 0; transform: translateY(12px) scale(0.97); }
 }
 
 @keyframes vt-card-out {
-  to {
-    opacity: 0;
-    transform: scale(0.96);
-  }
+  to { opacity: 0; transform: scale(0.96); }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -98,7 +93,7 @@
 }
 
 /* =========================================================
-   ROCK-SOLID READABLE FROSTED STICKY HEADER (Zero Overlap!)
+   ROCK-SOLID FROSTED STICKY HEADER
    ========================================================= */
 .site-header {
   position: sticky;
@@ -114,26 +109,34 @@
 
 .site-header.is-scrolled {
   background-color: rgba(250, 248, 245, 0.99);
-  box-shadow: 0 10px 30px -14px rgba(34, 37, 42, 0.2);
+  box-shadow: 0 10px 30px -16px rgba(24, 27, 31, 0.22);
 }
 
-/* Subtle architectural Warm Tech light & dark surfaces */
+/* =========================================================
+   ARCHITECTURAL SURFACES (Precision Industrial Tech)
+   ========================================================= */
 .hero-ambient-stage {
   background-color: var(--warm-white);
   background-image:
-    radial-gradient(ellipse 80% 55% at 50% 0%, rgba(239, 234, 226, 0.85) 0%, rgba(250, 248, 245, 0) 70%),
-    linear-gradient(to right, rgba(34, 37, 42, 0.025) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(34, 37, 42, 0.025) 1px, transparent 1px);
-  background-size: 100% 100%, 48px 48px, 48px 48px;
+    radial-gradient(ellipse 75% 50% at 50% 0%, rgba(239, 234, 226, 0.9) 0%, rgba(250, 248, 245, 0) 70%),
+    linear-gradient(to right, rgba(24, 27, 31, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(24, 27, 31, 0.03) 1px, transparent 1px);
+  background-size: 100% 100%, 64px 64px, 64px 64px;
 }
 
-.tech-dark-surface {
-  background-color: var(--charcoal-grey);
+.obsidian-lab-surface {
+  background-color: var(--obsidian);
   background-image:
-    radial-gradient(ellipse 65% 45% at 75% 20%, rgba(27, 94, 115, 0.22) 0%, transparent 70%),
-    linear-gradient(to right, rgba(250, 248, 245, 0.035) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(250, 248, 245, 0.035) 1px, transparent 1px);
-  background-size: 100% 100%, 40px 40px, 40px 40px;
+    radial-gradient(ellipse 60% 45% at 72% 28%, rgba(27, 94, 115, 0.28) 0%, transparent 68%),
+    radial-gradient(ellipse 40% 35% at 18% 80%, rgba(103, 195, 222, 0.09) 0%, transparent 65%),
+    linear-gradient(to right, rgba(250, 248, 245, 0.032) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(250, 248, 245, 0.032) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 48px 48px, 48px 48px;
+}
+
+/* Subtle CAD crosshair registration mark */
+.cad-corner {
+  position: relative;
 }
 
 /* =========================================================
@@ -141,24 +144,17 @@
    ========================================================= */
 @media (prefers-reduced-motion: no-preference) {
   @keyframes hero-rise {
-    from {
-      opacity: 0;
-      transform: translateY(16px);
-    }
-    to {
-      opacity: 1;
-      transform: translateY(0);
-    }
+    from { opacity: 0; transform: translateY(16px); }
+    to   { opacity: 1; transform: translateY(0); }
   }
-
-  .hero-stagger-1 { animation: hero-rise 500ms var(--ease-tactile) 30ms both; }
-  .hero-stagger-2 { animation: hero-rise 520ms var(--ease-tactile) 120ms both; }
-  .hero-stagger-3 { animation: hero-rise 540ms var(--ease-tactile) 210ms both; }
-  .hero-stagger-4 { animation: hero-rise 600ms var(--ease-tactile) 290ms both; }
+  .hero-stagger-1 { animation: hero-rise 480ms var(--ease-tactile) 30ms both; }
+  .hero-stagger-2 { animation: hero-rise 520ms var(--ease-tactile) 110ms both; }
+  .hero-stagger-3 { animation: hero-rise 540ms var(--ease-tactile) 190ms both; }
+  .hero-stagger-4 { animation: hero-rise 600ms var(--ease-tactile) 260ms both; }
 }
 
 /* =========================================================
-   LIVING REAL-LIFE EXPERIENCE REEL (Hero Showcase)
+   LIVING REAL-LIFE EXPERIENCE REEL
    ========================================================= */
 .reel-slide {
   position: absolute;
@@ -182,33 +178,23 @@
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  .reel-slide {
-    transition: opacity 620ms var(--ease-tactile);
-  }
-
-  .reel-slide.is-active img {
-    animation: ken-burns-drift 5.4s ease-out forwards;
-  }
-
-  .reel-stage[data-paused="true"] .reel-slide.is-active img {
-    animation-play-state: paused;
-  }
-
+  .reel-slide { transition: opacity 620ms var(--ease-tactile); }
+  .reel-slide.is-active img { animation: ken-burns-drift 5.4s ease-out forwards; }
+  .reel-stage[data-paused="true"] .reel-slide.is-active img { animation-play-state: paused; }
   @keyframes ken-burns-drift {
     from { transform: scale(1.01) translate3d(0, 0, 0); }
-    to   { transform: scale(1.07) translate3d(-1.1%, -0.7%, 0); }
+    to   { transform: scale(1.065) translate3d(-1%, -0.6%, 0); }
   }
 }
 
-/* Concentric NFC Radar Pulse over Hardware in Action */
 .nfc-beacon {
   position: relative;
   width: 14px;
   height: 14px;
   border-radius: 9999px;
-  background-color: var(--petrol-blue);
+  background-color: var(--petrol-cyan);
   border: 2px solid var(--warm-white);
-  box-shadow: 0 2px 12px rgba(27, 94, 115, 0.65);
+  box-shadow: 0 0 18px rgba(103, 195, 222, 0.75);
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -218,41 +204,29 @@
     position: absolute;
     inset: -6px;
     border-radius: 9999px;
-    border: 2px solid var(--petrol-blue-soft);
+    border: 2px solid var(--petrol-cyan);
     opacity: 0;
     animation: nfc-radar 2.4s cubic-bezier(0.2, 0.8, 0.2, 1) infinite;
   }
-
   .nfc-beacon::after { animation-delay: 1.2s; }
-
   .reel-stage[data-paused="true"] .nfc-beacon::before,
-  .reel-stage[data-paused="true"] .nfc-beacon::after {
-    animation-play-state: paused;
-  }
-
+  .reel-stage[data-paused="true"] .nfc-beacon::after { animation-play-state: paused; }
   @keyframes nfc-radar {
     0%   { transform: scale(0.7); opacity: 0.9; }
     100% { transform: scale(3.2); opacity: 0; }
   }
 }
 
-/* Live Floating Notification Toast */
 .reel-toast {
   transform: translateY(0);
   opacity: 1;
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  .reel-toast.is-switching {
-    opacity: 0;
-    transform: translateY(10px);
-  }
-  .reel-toast {
-    transition: opacity 240ms ease-out, transform 320ms var(--ease-tactile);
-  }
+  .reel-toast.is-switching { opacity: 0; transform: translateY(8px); }
+  .reel-toast { transition: opacity 220ms ease-out, transform 300ms var(--ease-tactile); }
 }
 
-/* Chapter Scrubber Progress Fill */
 .reel-progress-fill {
   transform-origin: left center;
   transform: scaleX(0);
@@ -276,66 +250,245 @@
 }
 
 /* =========================================================
-   REAL-WORLD EXPERIENCE STORY CARDS (Hover Image Zoom)
+   BESPOKE HARDWARE SIMULATOR: MACHINED PHONE + PHYSICAL KEYCHAIN
    ========================================================= */
-.story-card__img {
+.hardware-stage {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* Realistic Machined Titanium Smartphone Frame */
+.titanium-phone {
+  position: relative;
+  width: 100%;
+  max-width: 312px;
+  border-radius: 42px;
+  padding: 10px;
+  background: linear-gradient(145deg, #3c424b 0%, #1c2026 38%, #2a3038 72%, #15181d 100%);
+  box-shadow:
+    0 32px 68px -20px rgba(0, 0, 0, 0.72),
+    0 0 0 1px rgba(255, 255, 255, 0.14) inset,
+    0 0 40px -12px rgba(103, 195, 222, 0.22);
+}
+
+.titanium-phone__screen {
+  position: relative;
+  border-radius: 33px;
+  overflow: hidden;
+  background: #FAF8F5;
+  color: #181B1F;
+  min-height: 446px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Dynamic Island Hardware Pill */
+.dynamic-island {
+  width: 84px;
+  height: 22px;
+  border-radius: 9999px;
+  background: #0d0f12;
+  margin: 0 auto;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding-right: 7px;
+}
+
+.dynamic-island::after {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 9999px;
+  background: radial-gradient(circle at 35% 35%, #2b4c5e, #0d151a);
+}
+
+/* Native iOS-style NFC Detected Banner Drop */
+.nfc-system-pill {
+  position: absolute;
+  top: 42px;
+  left: 14px;
+  right: 14px;
+  z-index: 30;
+  border-radius: 14px;
+  background: rgba(24, 27, 31, 0.94);
+  color: #FAF8F5;
+  padding: 10px 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  box-shadow: 0 14px 30px -10px rgba(0, 0, 0, 0.45);
+  border: 1px solid rgba(103, 195, 222, 0.35);
+  opacity: 0;
+  transform: translateY(-16px) scale(0.96);
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .nfc-system-pill.is-showing {
+    animation: nfc-toast-drop 2.2s var(--ease-tactile) forwards;
+  }
+
+  @keyframes nfc-toast-drop {
+    0%   { opacity: 0; transform: translateY(-16px) scale(0.95); }
+    14%  { opacity: 1; transform: translateY(0) scale(1); }
+    82%  { opacity: 1; transform: translateY(0) scale(1); }
+    100% { opacity: 0; transform: translateY(-10px) scale(0.97); }
+  }
+}
+
+/* Physical Custom Matte Keychain Object (Tap-to-Phone Animation!) */
+.physical-tag-btn {
+  position: relative;
+  cursor: pointer;
+  user-select: none;
+  transform-origin: center;
+  transition: transform 320ms var(--ease-tactile);
+}
+
+.physical-tag-btn:hover {
+  transform: translateY(-4px) rotate(-2deg);
+}
+
+.physical-tag-body {
+  width: 112px;
+  height: 152px;
+  border-radius: 22px;
+  background:
+    repeating-linear-gradient(
+      0deg,
+      rgba(255, 255, 255, 0.025) 0px,
+      rgba(255, 255, 255, 0.025) 1px,
+      transparent 1px,
+      transparent 3px
+    ),
+    linear-gradient(155deg, #2b3038 0%, #191c22 100%);
+  border: 1.5px solid rgba(255, 255, 255, 0.14);
+  box-shadow:
+    0 22px 36px -14px rgba(0, 0, 0, 0.72),
+    0 2px 0 rgba(255, 255, 255, 0.08) inset,
+    0 -3px 0 rgba(0, 0, 0, 0.45) inset;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 12px;
+  transition: background-color 240ms ease-out, border-color 240ms ease-out;
+}
+
+.physical-tag-body.is-warm-stone {
+  background:
+    repeating-linear-gradient(
+      0deg,
+      rgba(24, 27, 31, 0.03) 0px,
+      rgba(24, 27, 31, 0.03) 1px,
+      transparent 1px,
+      transparent 3px
+    ),
+    linear-gradient(155deg, #e7e1d7 0%, #cec6ba 100%);
+  border-color: rgba(255, 255, 255, 0.5);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .physical-tag-btn.is-tapping {
+    animation: keychain-physical-tap 760ms var(--ease-tactile);
+  }
+
+  @keyframes keychain-physical-tap {
+    0%   { transform: translate3d(0, 0, 0) rotate(0deg); }
+    42%  { transform: translate3d(44px, -36px, 0) rotate(14deg) scale(1.04); }
+    58%  { transform: translate3d(44px, -36px, 0) rotate(14deg) scale(1.02); }
+    100% { transform: translate3d(0, 0, 0) rotate(0deg); }
+  }
+}
+
+/* Precision Electromagnetic Field Ripple on Phone Antenna */
+.em-wave-ring {
+  position: absolute;
+  left: 50%;
+  top: 24px;
+  width: 44px;
+  height: 44px;
+  margin-left: -22px;
+  border-radius: 9999px;
+  border: 2px solid var(--petrol-cyan);
+  pointer-events: none;
+  opacity: 0;
+  z-index: 25;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .em-wave-ring.is-bursting {
+    animation: em-burst 700ms var(--ease-tactile) forwards;
+  }
+
+  @keyframes em-burst {
+    0%   { transform: scale(0.5); opacity: 0.95; }
+    100% { transform: scale(6.8); opacity: 0; }
+  }
+
+  .stamp-pop {
+    animation: stamp-spring 400ms var(--ease-spring) both;
+  }
+
+  @keyframes stamp-spring {
+    0%   { transform: scale(0.55); opacity: 0.25; }
+    100% { transform: scale(1); opacity: 1; }
+  }
+
+  .step-fade-in {
+    animation: step-enter 280ms var(--ease-tactile) both;
+  }
+
+  @keyframes step-enter {
+    from { opacity: 0; transform: translateY(10px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  .price-tick {
+    animation: price-pulse 320ms var(--ease-tactile);
+  }
+
+  @keyframes price-pulse {
+    0%   { transform: scale(0.96); color: var(--petrol-cyan); }
+    100% { transform: scale(1); }
+  }
+}
+
+/* Clean Segmented Switch (NO colliding inner underlines!) */
+.lab-seg-btn {
+  position: relative;
+  border: 1px solid transparent;
+  transition: background-color 180ms ease-out, color 180ms ease-out, border-color 180ms ease-out;
+}
+
+.lab-seg-btn[aria-selected="true"] {
+  background-color: var(--petrol-blue);
+  color: #FFFFFF;
+  border-color: rgba(103, 195, 222, 0.4);
+  box-shadow: 0 4px 14px -4px rgba(27, 94, 115, 0.65);
+}
+
+/* =========================================================
+   EDITORIAL MAGAZINE CARDS & SIGNAL BEAM
+   ========================================================= */
+.editorial-tile__img {
   transform: scale(1);
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  .story-card {
-    transition: transform 240ms var(--ease-tactile), border-color 180ms ease-out;
+  .editorial-tile__img {
+    transition: transform 620ms var(--ease-tactile);
   }
-  .story-card:hover {
-    transform: translateY(-4px);
-    border-color: var(--petrol-blue);
-  }
-  .story-card__img {
-    transition: transform 520ms var(--ease-tactile);
-  }
-  .story-card:hover .story-card__img {
+  .editorial-tile:hover .editorial-tile__img {
     transform: scale(1.05);
   }
 }
 
-/* =========================================================
-   SCROLL-DRIVEN REVEALS (Compositor safe, never traps z-index)
-   ========================================================= */
-@media (prefers-reduced-motion: no-preference) {
-  @supports ((animation-timeline: view()) and (animation-range: entry)) {
-    @keyframes scroll-reveal-up {
-      from {
-        opacity: 0.2;
-        transform: translateY(20px);
-      }
-      to {
-        opacity: 1;
-        transform: translateY(0);
-      }
-    }
-
-    .scroll-reveal {
-      animation: scroll-reveal-up auto linear both;
-      animation-timeline: view(block);
-      animation-range: entry 0% entry 28%;
-    }
-  }
-}
-
-.js-reveal-pending {
-  opacity: 0;
-  transform: translateY(18px);
-}
-
-.js-reveal-visible {
-  opacity: 1;
-  transform: translateY(0);
-  transition: opacity 460ms var(--ease-tactile), transform 500ms var(--ease-tactile);
-}
-
-/* =========================================================
-   4-STEP ANIMATED OPTICAL SIGNAL BEAM
-   ========================================================= */
 .signal-track {
   position: relative;
   overflow: hidden;
@@ -348,8 +501,8 @@
     inset-block: 0;
     left: -28%;
     width: 28%;
-    background: linear-gradient(90deg, transparent, var(--petrol-blue), var(--petrol-blue-soft), transparent);
-    animation: signal-glide 3.6s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+    background: linear-gradient(90deg, transparent, var(--petrol-blue), var(--petrol-cyan), transparent);
+    animation: signal-glide 3.4s cubic-bezier(0.4, 0, 0.2, 1) infinite;
   }
 
   @keyframes signal-glide {
@@ -358,40 +511,45 @@
   }
 }
 
-/* =========================================================
-   TACTILE PRODUCT CARDS & PROGRESSIVE ACCORDIONS
-   ========================================================= */
+/* Scroll-Driven Reveals (Compositor safe) */
+@media (prefers-reduced-motion: no-preference) {
+  @supports ((animation-timeline: view()) and (animation-range: entry)) {
+    @keyframes scroll-reveal-up {
+      from { opacity: 0.2; transform: translateY(20px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    .scroll-reveal {
+      animation: scroll-reveal-up auto linear both;
+      animation-timeline: view(block);
+      animation-range: entry 0% entry 28%;
+    }
+  }
+}
+
+.js-reveal-pending { opacity: 0; transform: translateY(18px); }
+.js-reveal-visible {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 460ms var(--ease-tactile), transform 500ms var(--ease-tactile);
+}
+
+/* Tactile Product Cards & Native Accordions */
 @media (prefers-reduced-motion: no-preference) {
   .product-card {
     transition: transform 240ms var(--ease-tactile), border-color 180ms ease-out, box-shadow 240ms ease-out;
   }
-
   .product-card:hover {
     transform: translateY(-4px);
     border-color: var(--petrol-blue);
-    box-shadow: 0 18px 34px -18px rgba(34, 37, 42, 0.18);
+    box-shadow: 0 20px 36px -20px rgba(24, 27, 31, 0.18);
   }
-
   .product-card__img {
-    transition: transform 420ms var(--ease-tactile);
+    transition: transform 460ms var(--ease-tactile);
   }
-
   .product-card:hover .product-card__img {
     transform: scale(1.045);
   }
-}
-
-.accessible-tab {
-  position: relative;
-}
-
-.accessible-tab[aria-selected="true"]::after {
-  content: "";
-  position: absolute;
-  left: 14px;
-  right: 14px;
-  bottom: 0;
-  border-bottom: 2px solid currentColor;
 }
 
 .spec-accordion details {
@@ -416,8 +574,8 @@
 
 .spec-accordion summary::before {
   content: "";
-  width: 0.65rem;
-  height: 0.65rem;
+  width: 0.6rem;
+  height: 0.6rem;
   flex-shrink: 0;
   border-right: 2px solid var(--petrol-blue);
   border-bottom: 2px solid var(--petrol-blue);
@@ -430,9 +588,7 @@
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  .spec-accordion summary::before {
-    transition: transform 180ms ease-out;
-  }
+  .spec-accordion summary::before { transition: transform 180ms ease-out; }
 }
 
 .spec-accordion details::details-content {
@@ -451,66 +607,6 @@
     transition-duration: 240ms;
     transition-timing-function: ease-out;
     transition-behavior: allow-discrete;
-  }
-}
-
-/* =========================================================
-   LIVING LOYALTY CARD TAP RIPPLE & SPRING STAMP POP
-   ========================================================= */
-.loyalty-card-shell {
-  position: relative;
-  overflow: hidden;
-}
-
-.loyalty-tap-wave {
-  position: absolute;
-  left: 50%;
-  top: 22%;
-  width: 48px;
-  height: 48px;
-  margin-left: -24px;
-  margin-top: -24px;
-  border-radius: 9999px;
-  border: 3px solid var(--petrol-blue);
-  pointer-events: none;
-  opacity: 0;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .loyalty-tap-wave.is-bursting {
-    animation: tap-wave-burst 620ms var(--ease-tactile) forwards;
-  }
-
-  @keyframes tap-wave-burst {
-    0%   { transform: scale(0.5); opacity: 0.85; }
-    100% { transform: scale(7.5); opacity: 0; }
-  }
-
-  .stamp-pop {
-    animation: stamp-spring 380ms var(--ease-spring) both;
-  }
-
-  @keyframes stamp-spring {
-    0%   { transform: scale(0.65); opacity: 0.3; }
-    100% { transform: scale(1); opacity: 1; }
-  }
-
-  .step-fade-in {
-    animation: step-enter 280ms var(--ease-tactile) both;
-  }
-
-  @keyframes step-enter {
-    from { opacity: 0; transform: translateY(10px); }
-    to   { opacity: 1; transform: translateY(0); }
-  }
-
-  .price-tick {
-    animation: price-pulse 320ms var(--ease-tactile);
-  }
-
-  @keyframes price-pulse {
-    0%   { transform: scale(0.96); color: var(--petrol-blue-soft); }
-    100% { transform: scale(1); }
   }
 }
 

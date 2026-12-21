@@ -5,11 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex, nofollow">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-  <title>C&amp;C Makers | Custom Products &amp; Smart NFC/QR Experiences in Adelaide</title>
-  <meta name="description" content="Personalised brand products with built-in NFC and QR technology for Adelaide businesses: smart stands, coasters, keychains, business cards, plaques, and no-app loyalty.">
+  <title>C&amp;C Makers (Create &amp; Connect) | Bespoke Smart Products in Adelaide</title>
+  <meta name="description" content="C&amp;C Makers — Create &amp; Connect. Custom physical products engineered in Adelaide with embedded NFC and QR technology for reviews, bookings, digital contacts, and no-app loyalty.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&family=Inter:wght@400;500;600&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com?plugins=forms"></script>
   <script>
     tailwind.config = {
@@ -17,21 +17,22 @@
         extend: {
           colors: {
             'warm-white': '#FAF8F5',
-            'on-warm-white': '#22252A',
+            'on-warm-white': '#181B1F',
             'light-beige': '#EFEAE2',
-            'on-light-beige': '#22252A',
+            'on-light-beige': '#181B1F',
             'greige': '#CFC8BE',
-            'charcoal-grey': '#22252A',
+            'charcoal-grey': '#181B1F',
+            'obsidian': '#111418',
+            'obsidian-panel': '#1A1E24',
             'on-charcoal-grey': '#FAF8F5',
-            'charcoal-surface': '#2B2F35',
-            'on-charcoal-surface': '#FAF8F5',
             'petrol-blue': '#1B5E73',
             'on-petrol-blue': '#FFFFFF',
             'petrol-blue-hover': '#004D61',
+            'petrol-cyan': '#67C3DE',
             'petrol-blue-soft': '#DEF4FF',
             'on-petrol-blue-soft': '#003544',
             'muted-ink': '#575B60',
-            'muted-on-dark': '#C2C6CC'
+            'muted-on-dark': '#A6AEB8'
           },
           borderRadius: {
             'sm': '8px',
@@ -42,41 +43,45 @@
             'full': '9999px'
           },
           fontFamily: {
-            'display': ['"Plus Jakarta Sans"', 'sans-serif'],
-            'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+            'display': ['"Space Grotesk"', 'sans-serif'],
+            'headline': ['"Space Grotesk"', 'sans-serif'],
             'body': ['"Inter"', 'sans-serif']
           }
         }
       }
     };
   </script>
-  <link rel="stylesheet" href="styles/tokens.css?v=3">
+  <link rel="stylesheet" href="styles/tokens.css?v=4">
 </head>
 <body class="bg-warm-white text-on-warm-white font-body antialiased selection:bg-petrol-blue selection:text-white">
   <div class="min-h-screen flex flex-col">
 
-    <!-- 1. SOLID READABLE FROSTED STICKY HEADER (Zero Text Collision!) -->
+    <!-- 1. SOLID FROSTED STICKY HEADER -->
     <header id="site-header" class="site-header sticky top-0 z-[100] bg-warm-white/95 backdrop-blur-md border-b border-greige">
       <div class="max-w-6xl mx-auto px-5 sm:px-8 h-16 sm:h-20 flex items-center justify-between gap-4">
         <a href="index.html" class="inline-flex items-center gap-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-petrol-blue rounded-sm shrink-0">
+          <!-- Interlocking C (Create) & C (Connect) Monogram -->
           <svg width="34" height="34" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-            <path d="M22 9.5C19.8 7.5 16.8 6.5 13.5 7C8.2 7.8 4.5 12.6 5.3 18C6.1 23.4 10.9 27.2 16.3 26.5C18.9 26.2 21.1 24.9 22.7 23" stroke="#22252A" stroke-width="2.75" stroke-linecap="round"/>
-            <path d="M25.5 12.5C23.8 10.9 21.5 10 19 10.3C14.8 10.8 11.8 14.6 12.3 18.8C12.8 23 16.6 26 20.8 25.5C23.2 25.2 25.2 24 26.5 22.2" stroke="#22252A" stroke-width="2.75" stroke-linecap="round"/>
+            <path d="M22 9.5C19.8 7.5 16.8 6.5 13.5 7C8.2 7.8 4.5 12.6 5.3 18C6.1 23.4 10.9 27.2 16.3 26.5C18.9 26.2 21.1 24.9 22.7 23" stroke="#181B1F" stroke-width="2.75" stroke-linecap="round"/>
+            <path d="M25.5 12.5C23.8 10.9 21.5 10 19 10.3C14.8 10.8 11.8 14.6 12.3 18.8C12.8 23 16.6 26 20.8 25.5C23.2 25.2 25.2 24 26.5 22.2" stroke="#181B1F" stroke-width="2.75" stroke-linecap="round"/>
             <path d="M27.5 15.2C28.8 16.8 28.8 19.2 27.5 20.8" stroke="#1B5E73" stroke-width="2.25" stroke-linecap="round"/>
             <circle cx="24" cy="18" r="2.75" fill="#1B5E73"/>
           </svg>
-          <span class="font-headline font-bold text-base sm:text-lg tracking-wider uppercase text-charcoal-grey">C&amp;C MAKERS</span>
+          <span class="flex items-baseline gap-2">
+            <span class="font-headline font-bold text-base sm:text-lg tracking-tight uppercase text-charcoal-grey">C&amp;C MAKERS</span>
+            <span class="hidden lg:inline text-xs font-medium text-muted-ink">Create &amp; Connect</span>
+          </span>
         </a>
 
         <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-8">
-          <a href="#experiences" class="text-sm font-semibold text-charcoal-grey hover:text-petrol-blue transition-colors duration-150">Experiences</a>
-          <a href="#products" class="text-sm font-semibold text-charcoal-grey hover:text-petrol-blue transition-colors duration-150">Products</a>
-          <a href="#smart-solutions" class="text-sm font-semibold text-charcoal-grey hover:text-petrol-blue transition-colors duration-150">Smart Solutions</a>
-          <a href="#custom-projects" class="text-sm font-semibold text-charcoal-grey hover:text-petrol-blue transition-colors duration-150">Custom Projects</a>
+          <a href="#create-connect" class="text-sm font-medium text-charcoal-grey hover:text-petrol-blue transition-colors duration-150">Create &amp; Connect</a>
+          <a href="#experiences" class="text-sm font-medium text-charcoal-grey hover:text-petrol-blue transition-colors duration-150">Experiences</a>
+          <a href="#smart-lab" class="text-sm font-medium text-charcoal-grey hover:text-petrol-blue transition-colors duration-150">Smart Lab</a>
+          <a href="#products" class="text-sm font-medium text-charcoal-grey hover:text-petrol-blue transition-colors duration-150">Products</a>
         </nav>
 
         <div class="flex items-center gap-2.5 shrink-0">
-          <a href="quote-estimator.html" class="hidden sm:inline-flex items-center justify-center px-5 py-2.5 rounded-md bg-petrol-blue text-on-petrol-blue text-sm font-semibold hover:bg-petrol-blue-hover transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-petrol-blue focus-visible:ring-offset-2 focus-visible:ring-offset-warm-white">
+          <a href="quote-estimator.html" class="hidden sm:inline-flex items-center justify-center px-5 py-2.5 rounded-md bg-charcoal-grey text-on-charcoal-grey text-sm font-semibold hover:bg-petrol-blue transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-petrol-blue">
             Get a Quote
           </a>
           <button id="mobile-menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav" class="md:hidden inline-flex items-center justify-center w-11 h-11 rounded-md bg-light-beige border border-greige text-charcoal-grey">
@@ -85,12 +90,12 @@
         </div>
       </div>
 
-      <!-- Mobile Navigation Drawer (Opaque solid background) -->
-      <nav id="mobile-nav" aria-label="Mobile Navigation" hidden class="md:hidden bg-warm-white border-t border-greige px-5 py-5 flex flex-col gap-2 shadow-lg">
+      <!-- Mobile Navigation Drawer -->
+      <nav id="mobile-nav" aria-label="Mobile Navigation" hidden class="md:hidden bg-warm-white border-t border-greige px-5 py-5 flex flex-col gap-1.5 shadow-lg">
+        <a href="#create-connect" class="py-3 px-3 rounded-md text-base font-semibold text-charcoal-grey hover:bg-light-beige">Create &amp; Connect</a>
         <a href="#experiences" class="py-3 px-3 rounded-md text-base font-semibold text-charcoal-grey hover:bg-light-beige">Real-World Experiences</a>
+        <a href="#smart-lab" class="py-3 px-3 rounded-md text-base font-semibold text-charcoal-grey hover:bg-light-beige">Interactive Smart Lab</a>
         <a href="#products" class="py-3 px-3 rounded-md text-base font-semibold text-charcoal-grey hover:bg-light-beige">Products &amp; Packages</a>
-        <a href="#smart-solutions" class="py-3 px-3 rounded-md text-base font-semibold text-charcoal-grey hover:bg-light-beige">Smart Solutions (NFC &amp; QR)</a>
-        <a href="#loyalty-demo" class="py-3 px-3 rounded-md text-base font-semibold text-charcoal-grey hover:bg-light-beige">No-App Loyalty Demo</a>
         <a href="#custom-projects" class="py-3 px-3 rounded-md text-base font-semibold text-charcoal-grey hover:bg-light-beige">Custom Projects</a>
         <a href="quote-estimator.html" class="mt-2 py-3.5 px-5 rounded-md bg-petrol-blue text-on-petrol-blue text-base font-semibold text-center">Get a Quote</a>
       </nav>
@@ -98,112 +103,107 @@
 
     <main class="flex-1">
 
-      <!-- 2. HERO: MONUMENTAL OPENING + REAL-PEOPLE LIVING EXPERIENCE REEL -->
-      <section class="hero-ambient-stage pt-10 pb-16 sm:pt-14 sm:pb-24">
-        <div class="max-w-6xl mx-auto px-5 sm:px-8 flex flex-col gap-10 sm:gap-12">
+      <!-- 2. HERO: CREATE THE PHYSICAL. CONNECT THE DIGITAL. -->
+      <section class="hero-ambient-stage pt-10 pb-16 sm:pt-16 sm:pb-24">
+        <div class="max-w-6xl mx-auto px-5 sm:px-8 flex flex-col gap-10 sm:gap-14">
 
-          <!-- Monumental Centered Headline -->
           <div class="max-w-4xl mx-auto text-center flex flex-col items-center gap-6">
-            <h1 class="font-display font-bold text-[42px] sm:text-6xl lg:text-[74px] leading-[0.99] tracking-[-0.035em] text-charcoal-grey text-balance">
-              <span class="block hero-stagger-1">Custom products.</span>
-              <span class="block hero-stagger-2 text-petrol-blue mt-1">Smarter connections.</span>
+            <h1 class="font-display font-bold text-[42px] sm:text-6xl lg:text-[78px] leading-[0.97] tracking-[-0.04em] text-charcoal-grey text-balance">
+              <span class="block hero-stagger-1">Create the physical.</span>
+              <span class="block hero-stagger-2 text-petrol-blue mt-1">Connect the digital.</span>
             </h1>
 
-            <p class="hero-stagger-3 text-base sm:text-lg text-muted-ink max-w-xl leading-relaxed">
-              Personalised physical products with built-in NFC and QR technology that turn everyday visits into reviews, bookings, and repeat customers.
+            <p class="hero-stagger-3 text-base sm:text-lg text-muted-ink max-w-2xl leading-relaxed">
+              Bespoke branded products engineered in Adelaide with built-in NFC and QR technology to grow reviews, bookings, and repeat visits in one tap.
             </p>
 
             <div class="hero-stagger-3 flex flex-col sm:flex-row items-center gap-4 pt-1 w-full sm:w-auto">
-              <a href="#products" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-4 rounded-md bg-petrol-blue text-on-petrol-blue text-base font-semibold hover:bg-petrol-blue-hover transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-petrol-blue focus-visible:ring-offset-2 focus-visible:ring-offset-warm-white">
-                Explore Products
-                <span class="material-symbols-outlined text-lg" aria-hidden="true">arrow_downward</span>
+              <a href="#smart-lab" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-4 rounded-md bg-petrol-blue text-on-petrol-blue text-base font-semibold hover:bg-petrol-blue-hover transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-petrol-blue focus-visible:ring-offset-2 focus-visible:ring-offset-warm-white">
+                Try the Interactive Tap Lab
+                <span class="material-symbols-outlined text-lg" aria-hidden="true">contactless</span>
               </a>
-              <a href="quote-estimator.html" class="inline-flex items-center gap-1.5 px-4 py-3 text-base font-semibold text-charcoal-grey hover:text-petrol-blue transition-colors duration-150">
-                Get a Quote
-                <span class="material-symbols-outlined text-lg" aria-hidden="true">arrow_forward</span>
+              <a href="#products" class="inline-flex items-center gap-1.5 px-4 py-3 text-base font-semibold text-charcoal-grey hover:text-petrol-blue transition-colors duration-150">
+                Browse Products
+                <span class="material-symbols-outlined text-lg" aria-hidden="true">arrow_downward</span>
               </a>
             </div>
           </div>
 
-          <!-- LIVING REAL-PEOPLE EXPERIENCE REEL (4 Candid Adelaide Campaign Scenes) -->
-          <div id="hero-reel" class="hero-stagger-4 reel-stage rounded-xl overflow-hidden border border-greige bg-charcoal-grey shadow-[0_24px_54px_-20px_rgba(34,37,42,0.22)]" data-paused="false">
-            <div class="relative aspect-[16/11] sm:aspect-[16/9] overflow-hidden bg-charcoal-grey">
+          <!-- LIVING REAL-WORLD EXPERIENCE REEL -->
+          <div id="hero-reel" class="hero-stagger-4 reel-stage rounded-xl overflow-hidden border border-charcoal-grey/15 bg-obsidian shadow-[0_28px_60px_-24px_rgba(17,20,24,0.34)]" data-paused="false">
+            <div class="relative aspect-[16/11] sm:aspect-[16/9] overflow-hidden bg-obsidian">
 
-              <!-- Scene 1: Brewery Taproom Coaster Tap -->
               <div class="reel-slide is-active" data-slide="0">
-                <img src="assets/images/lifestyle-brewery.jpg" alt="Friends enjoying cold craft beers at an Australian taproom while tapping a smartphone on a custom matte charcoal NFC coaster" width="1200" height="675" fetchpriority="high">
+                <img src="assets/images/lifestyle-brewery.jpg" alt="Friends enjoying craft beer at an Adelaide taproom while tapping a smartphone on a matte charcoal NFC coaster" width="1200" height="675" fetchpriority="high">
               </div>
-
-              <!-- Scene 2: Studio Reception Smart Stand Tap -->
               <div class="reel-slide" data-slide="1">
-                <img src="assets/images/lifestyle-reception.jpg" alt="Smiling customer tapping her smartphone against a matte charcoal NFC and QR counter stand at a sunlit boutique reception" width="1200" height="675" loading="lazy">
+                <img src="assets/images/lifestyle-reception.jpg" alt="Smiling studio client tapping her phone against a matte charcoal NFC and QR reception stand" width="1200" height="675" loading="lazy">
               </div>
-
-              <!-- Scene 3: Staff Validating No-App Loyalty Keychain -->
               <div class="reel-slide" data-slide="2">
-                <img src="assets/images/lifestyle-loyalty.jpg" alt="Smiling customer holding a custom geometric NFC keychain while friendly staff taps it with a phone to add a loyalty check" width="1200" height="675" loading="lazy">
+                <img src="assets/images/lifestyle-loyalty.jpg" alt="Customer holding a geometric NFC keychain while reception staff taps it with a phone to log a loyalty check" width="1200" height="675" loading="lazy">
               </div>
-
-              <!-- Scene 4: Courtyard Smart Business Card Tap -->
               <div class="reel-slide" data-slide="3">
-                <img src="assets/images/lifestyle-card.jpg" alt="Two founders smiling in a sunlit Adelaide sandstone courtyard while tapping a matte charcoal smart NFC business card to a smartphone" width="1200" height="675" loading="lazy">
+                <img src="assets/images/lifestyle-card.jpg" alt="Two founders in a sunlit Adelaide courtyard tapping a matte charcoal smart NFC business card against a smartphone" width="1200" height="675" loading="lazy">
               </div>
 
-              <!-- Subtle Bottom Vignette for Clean Legibility -->
-              <div class="absolute inset-0 bg-gradient-to-t from-charcoal-grey/80 via-transparent to-charcoal-grey/20 pointer-events-none z-10" aria-hidden="true"></div>
+              <div class="absolute inset-0 bg-gradient-to-t from-obsidian/85 via-transparent to-obsidian/20 pointer-events-none z-10" aria-hidden="true"></div>
 
-              <!-- Animated NFC Radar Hotspot Beacon -->
+              <!-- Animated NFC Radar Hotspot -->
               <div id="reel-beacon-pos" class="hidden sm:flex items-center justify-center absolute left-[49%] top-[79%] z-20 pointer-events-none transition-transform duration-500">
                 <span class="nfc-beacon" aria-hidden="true"></span>
               </div>
 
-              <!-- Accessible Pause / Play Control (WCAG 2.2.2) -->
-              <div class="absolute top-4 right-4 z-30">
-                <button id="reel-toggle-btn" type="button" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-charcoal-grey/80 text-warm-white border border-warm-white/25 text-xs font-semibold backdrop-blur-sm hover:bg-charcoal-grey transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-warm-white">
+              <!-- Top Bar: Subtle Hardware Spec & Pause Control -->
+              <div class="absolute top-4 left-4 right-4 z-30 flex items-center justify-between gap-3">
+                <span class="hidden sm:inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-obsidian/70 text-warm-white/90 border border-warm-white/15 text-xs font-medium backdrop-blur-sm tabular-nums">
+                  <span class="w-1.5 h-1.5 rounded-full bg-petrol-cyan" aria-hidden="true"></span>
+                  13.56 MHz NFC + QR · Zero App
+                </span>
+                <button id="reel-toggle-btn" type="button" class="ml-auto inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-obsidian/75 text-warm-white border border-warm-white/20 text-xs font-semibold backdrop-blur-sm hover:bg-obsidian transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-warm-white">
                   <span id="reel-toggle-icon" class="material-symbols-outlined text-sm" aria-hidden="true">pause</span>
                   <span id="reel-toggle-label">Pause reel</span>
                 </button>
               </div>
 
-              <!-- Live Animated Phone Tap Response Card -->
-              <div id="reel-toast" class="reel-toast absolute left-4 right-4 sm:left-6 sm:right-auto bottom-4 sm:bottom-6 z-20 sm:max-w-sm rounded-lg bg-warm-white/95 text-charcoal-grey border border-greige p-3.5 sm:p-4 shadow-xl backdrop-blur-sm flex items-center gap-3.5">
+              <!-- Sleek Dark Glass Live Tap Toast -->
+              <div id="reel-toast" class="reel-toast absolute left-4 right-4 sm:left-6 sm:right-auto bottom-4 sm:bottom-6 z-20 sm:max-w-sm rounded-lg bg-obsidian/90 text-warm-white border border-warm-white/15 p-3.5 sm:p-4 shadow-2xl backdrop-blur-md flex items-center gap-3.5">
                 <div class="w-10 h-10 rounded-md bg-petrol-blue text-on-petrol-blue flex items-center justify-center shrink-0">
                   <span id="reel-toast-icon" class="material-symbols-outlined text-xl" aria-hidden="true">sports_bar</span>
                 </div>
                 <div class="min-w-0 flex-1">
-                  <p id="reel-toast-kicker" class="text-xs font-semibold text-petrol-blue truncate">NFC Tap · Craft Brewery Table</p>
-                  <p id="reel-toast-title" class="font-headline font-bold text-sm sm:text-base text-charcoal-grey truncate">Tap List &amp; Tasting Menu Opened</p>
-                  <p id="reel-toast-sub" class="text-xs text-muted-ink truncate">One tap on the coaster · No app required</p>
+                  <p id="reel-toast-kicker" class="text-xs font-semibold text-petrol-cyan truncate">NFC Tap · Craft Brewery Table</p>
+                  <p id="reel-toast-title" class="font-headline font-semibold text-sm sm:text-base text-warm-white truncate">Tap List &amp; Tasting Menu Opened</p>
+                  <p id="reel-toast-sub" class="text-xs text-muted-on-dark truncate">One tap on the coaster · No app required</p>
                 </div>
               </div>
             </div>
 
-            <!-- Interactive 4-Chapter Video-Style Scrubber Bar -->
-            <div class="bg-charcoal-grey text-on-charcoal-grey px-4 py-3.5 sm:px-6 sm:py-4 grid grid-cols-2 lg:grid-cols-4 gap-3 border-t border-warm-white/10">
-              <button type="button" data-reel-jump="0" aria-current="true" class="reel-chapter-btn text-left flex flex-col gap-2 group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-petrol-blue-soft rounded-sm">
-                <span class="h-1 w-full rounded-full bg-warm-white/15 overflow-hidden block">
-                  <span class="reel-progress-fill block h-full bg-petrol-blue-soft"></span>
+            <!-- Interactive 4-Chapter Progress Scrubber -->
+            <div class="bg-obsidian text-on-charcoal-grey px-4 py-3.5 sm:px-6 sm:py-4 grid grid-cols-2 lg:grid-cols-4 gap-3 border-t border-warm-white/10">
+              <button type="button" data-reel-jump="0" aria-current="true" class="reel-chapter-btn text-left flex flex-col gap-2 group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-petrol-cyan rounded-sm">
+                <span class="h-0.5 w-full rounded-full bg-warm-white/15 overflow-hidden block">
+                  <span class="reel-progress-fill block h-full bg-petrol-cyan"></span>
                 </span>
-                <span class="text-xs font-semibold text-warm-white group-hover:text-petrol-blue-soft transition-colors duration-150">Brewery Coasters</span>
+                <span class="text-xs font-semibold text-warm-white group-hover:text-petrol-cyan transition-colors duration-150">Brewery Coasters</span>
               </button>
 
-              <button type="button" data-reel-jump="1" aria-current="false" class="reel-chapter-btn text-left flex flex-col gap-2 group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-petrol-blue-soft rounded-sm">
-                <span class="h-1 w-full rounded-full bg-warm-white/15 overflow-hidden block">
-                  <span class="reel-progress-fill block h-full bg-petrol-blue-soft"></span>
+              <button type="button" data-reel-jump="1" aria-current="false" class="reel-chapter-btn text-left flex flex-col gap-2 group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-petrol-cyan rounded-sm">
+                <span class="h-0.5 w-full rounded-full bg-warm-white/15 overflow-hidden block">
+                  <span class="reel-progress-fill block h-full bg-petrol-cyan"></span>
                 </span>
                 <span class="text-xs font-semibold text-muted-on-dark group-hover:text-warm-white transition-colors duration-150">Studio Reception</span>
               </button>
 
-              <button type="button" data-reel-jump="2" aria-current="false" class="reel-chapter-btn text-left flex flex-col gap-2 group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-petrol-blue-soft rounded-sm">
-                <span class="h-1 w-full rounded-full bg-warm-white/15 overflow-hidden block">
-                  <span class="reel-progress-fill block h-full bg-petrol-blue-soft"></span>
+              <button type="button" data-reel-jump="2" aria-current="false" class="reel-chapter-btn text-left flex flex-col gap-2 group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-petrol-cyan rounded-sm">
+                <span class="h-0.5 w-full rounded-full bg-warm-white/15 overflow-hidden block">
+                  <span class="reel-progress-fill block h-full bg-petrol-cyan"></span>
                 </span>
                 <span class="text-xs font-semibold text-muted-on-dark group-hover:text-warm-white transition-colors duration-150">Loyalty Check-In</span>
               </button>
 
-              <button type="button" data-reel-jump="3" aria-current="false" class="reel-chapter-btn text-left flex flex-col gap-2 group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-petrol-blue-soft rounded-sm">
-                <span class="h-1 w-full rounded-full bg-warm-white/15 overflow-hidden block">
-                  <span class="reel-progress-fill block h-full bg-petrol-blue-soft"></span>
+              <button type="button" data-reel-jump="3" aria-current="false" class="reel-chapter-btn text-left flex flex-col gap-2 group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-petrol-cyan rounded-sm">
+                <span class="h-0.5 w-full rounded-full bg-warm-white/15 overflow-hidden block">
+                  <span class="reel-progress-fill block h-full bg-petrol-cyan"></span>
                 </span>
                 <span class="text-xs font-semibold text-muted-on-dark group-hover:text-warm-white transition-colors duration-150">Smart Business Cards</span>
               </button>
@@ -212,203 +212,483 @@
         </div>
       </section>
 
-      <!-- 3. HOW IT WORKS IN 5 SECONDS (Animated Optical Signal Flow) -->
-      <section class="py-16 sm:py-22 bg-light-beige border-y border-greige">
-        <div class="max-w-6xl mx-auto px-5 sm:px-8 flex flex-col gap-10">
-          <div class="scroll-reveal max-w-2xl flex flex-col gap-3">
-            <h2 class="font-headline font-bold text-3xl sm:text-4xl tracking-tight text-charcoal-grey text-balance">
-              Simple for your customers. Powerful for your business.
-            </h2>
-            <p class="text-base text-muted-ink leading-relaxed">
-              Every smart item pairs physical design with an instant digital action. No apps to download and no accounts required.
-            </p>
+      <!-- 3. CREATE & CONNECT ENGINEERING BAND (Apple/Braun Dark Macro Hardware Showcase) -->
+      <section id="create-connect" class="obsidian-lab-surface text-on-charcoal-grey py-16 sm:py-24 border-y border-warm-white/10">
+        <div class="max-w-6xl mx-auto px-5 sm:px-8 flex flex-col gap-12">
+
+          <div class="scroll-reveal grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+            <!-- Left: Precision Dark Industrial Hardware Macro -->
+            <div class="lg:col-span-6 flex flex-col gap-3">
+              <div class="rounded-xl overflow-hidden border border-warm-white/12 bg-obsidian shadow-2xl">
+                <img src="assets/images/tech-macro-nfc.jpg" alt="Macro industrial shot of chamfered matte black smart stand, circular coaster, and precision copper-and-petrol-blue NFC antenna inlay" loading="lazy" width="1200" height="675" class="w-full aspect-[16/10] object-cover">
+              </div>
+              <div class="flex items-center justify-between text-xs text-muted-on-dark px-1 tabular-nums">
+                <span>Passive NFC Antenna Inlay + Matte Housing</span>
+                <span class="text-petrol-cyan">Zero Battery · Tap or Scan</span>
+              </div>
+            </div>
+
+            <!-- Right: The True Brand Spine — CREATE & CONNECT -->
+            <div class="lg:col-span-6 flex flex-col gap-8">
+              <div class="flex flex-col gap-3">
+                <h2 class="font-display font-bold text-3xl sm:text-5xl tracking-[-0.03em] text-warm-white leading-[1.05]">
+                  Why we are called <span class="text-petrol-cyan">Create &amp; Connect.</span>
+                </h2>
+                <p class="text-base text-muted-on-dark leading-relaxed">
+                  Every product combines two disciplines into one seamless object your customers actually enjoy touching and using.
+                </p>
+              </div>
+
+              <!-- Hairline 2-Pillar Architecture (No generic boxed cards!) -->
+              <div class="flex flex-col divide-y divide-warm-white/12 border-y border-warm-white/12">
+                <div class="py-5 flex items-start gap-5">
+                  <span class="font-display font-bold text-2xl text-petrol-cyan tabular-nums shrink-0">C1</span>
+                  <div class="flex flex-col gap-1">
+                    <h3 class="font-headline font-bold text-lg text-warm-white">Create: Precision Physical Craft</h3>
+                    <p class="text-sm text-muted-on-dark leading-relaxed">
+                      Custom silhouettes, tactile matte finishes, multi-colour relief, and clean weighted geometry designed locally in Adelaide.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="py-5 flex items-start gap-5">
+                  <span class="font-display font-bold text-2xl text-petrol-cyan tabular-nums shrink-0">C2</span>
+                  <div class="flex flex-col gap-1">
+                    <h3 class="font-headline font-bold text-lg text-warm-white">Connect: Instant Digital Action</h3>
+                    <p class="text-sm text-muted-on-dark leading-relaxed">
+                      Sealed contactless NFC paired with universal QR backup. One tap opens reviews, menus, bookings, contacts, or no-app loyalty cards.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Animated Optical Signal Beam (Product -> Tap -> Action) -->
+              <div class="flex flex-col gap-3">
+                <div class="signal-track h-0.5 rounded-full bg-warm-white/15" aria-hidden="true"></div>
+                <div class="grid grid-cols-4 gap-2 text-xs text-muted-on-dark">
+                  <span>1. Custom Object</span>
+                  <span>2. Tap or Scan</span>
+                  <span>3. Instant Open</span>
+                  <span class="text-petrol-cyan font-semibold">4. Action Logged</span>
+                </div>
+              </div>
+            </div>
           </div>
 
-          <div class="hidden lg:block signal-track h-1 rounded-full bg-greige/70 -mb-5" aria-hidden="true"></div>
-
-          <ol class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-            <li class="scroll-reveal rounded-lg bg-warm-white border border-greige p-6 flex flex-col gap-4">
-              <div class="flex items-center justify-between">
-                <span class="w-9 h-9 rounded-md bg-charcoal-grey text-on-charcoal-grey text-sm font-bold inline-flex items-center justify-center tabular-nums">01</span>
-                <span class="material-symbols-outlined text-2xl text-petrol-blue" aria-hidden="true">category</span>
-              </div>
-              <div class="flex flex-col gap-1.5">
-                <h3 class="font-headline font-semibold text-lg text-charcoal-grey">Custom Product</h3>
-                <p class="text-sm text-muted-ink leading-relaxed">Stand, keychain, coaster, card, or plaque customised with your brand.</p>
-              </div>
-            </li>
-
-            <li class="scroll-reveal rounded-lg bg-warm-white border border-greige p-6 flex flex-col gap-4">
-              <div class="flex items-center justify-between">
-                <span class="w-9 h-9 rounded-md bg-charcoal-grey text-on-charcoal-grey text-sm font-bold inline-flex items-center justify-center tabular-nums">02</span>
-                <span class="material-symbols-outlined text-2xl text-petrol-blue" aria-hidden="true">contactless</span>
-              </div>
-              <div class="flex flex-col gap-1.5">
-                <h3 class="font-headline font-semibold text-lg text-charcoal-grey">Tap or Scan</h3>
-                <p class="text-sm text-muted-ink leading-relaxed">Customers tap their phone via NFC or scan the backup QR code.</p>
-              </div>
-            </li>
-
-            <li class="scroll-reveal rounded-lg bg-warm-white border border-greige p-6 flex flex-col gap-4">
-              <div class="flex items-center justify-between">
-                <span class="w-9 h-9 rounded-md bg-charcoal-grey text-on-charcoal-grey text-sm font-bold inline-flex items-center justify-center tabular-nums">03</span>
-                <span class="material-symbols-outlined text-2xl text-petrol-blue" aria-hidden="true">open_in_new</span>
-              </div>
-              <div class="flex flex-col gap-1.5">
-                <h3 class="font-headline font-semibold text-lg text-charcoal-grey">Instant Destination</h3>
-                <p class="text-sm text-muted-ink leading-relaxed">Opens your Google review page, menu, booking link, or loyalty card.</p>
-              </div>
-            </li>
-
-            <li class="scroll-reveal rounded-lg bg-warm-white border border-greige p-6 flex flex-col gap-4">
-              <div class="flex items-center justify-between">
-                <span class="w-9 h-9 rounded-md bg-petrol-blue text-on-petrol-blue text-sm font-bold inline-flex items-center justify-center tabular-nums">04</span>
-                <span class="material-symbols-outlined text-2xl text-petrol-blue" aria-hidden="true">handshake</span>
-              </div>
-              <div class="flex flex-col gap-1.5">
-                <h3 class="font-headline font-semibold text-lg text-charcoal-grey">Customer Connects</h3>
-                <p class="text-sm text-muted-ink leading-relaxed">Faster interactions at reception, on tables, or in their pocket.</p>
-              </div>
-            </li>
-          </ol>
         </div>
       </section>
 
-      <!-- 4. NEW SECTION: REAL-WORLD EXPERIENCES (Real People Across Multiple Industries) -->
-      <section id="experiences" class="py-16 sm:py-24">
+      <!-- 4. ASYMMETRIC EDITORIAL MAGAZINE SHOWCASE ("In Real Spaces") -->
+      <section id="experiences" class="py-16 sm:py-24 bg-warm-white">
         <div class="max-w-6xl mx-auto px-5 sm:px-8 flex flex-col gap-10">
-          <div class="scroll-reveal max-w-2xl flex flex-col gap-3">
-            <h2 class="font-headline font-bold text-3xl sm:text-4xl tracking-tight text-charcoal-grey text-balance">
-              Made to be tapped, shared, and enjoyed in real spaces
-            </h2>
-            <p class="text-base text-muted-ink leading-relaxed">
-              See how different local businesses turn ordinary touchpoints into memorable moments with their customers.
-            </p>
+          <div class="scroll-reveal flex flex-col md:flex-row md:items-end justify-between gap-4">
+            <div class="max-w-2xl flex flex-col gap-3">
+              <h2 class="font-display font-bold text-3xl sm:text-5xl tracking-[-0.03em] text-charcoal-grey leading-[1.06]">
+                Built for real venues, teams, and everyday moments
+              </h2>
+              <p class="text-base text-muted-ink leading-relaxed">
+                From craft taprooms and wellness studios to founders on the move, each piece fits naturally into the way people already interact.
+              </p>
+            </div>
+            <a href="quote-estimator.html" class="inline-flex items-center gap-1.5 text-sm font-semibold text-petrol-blue hover:text-petrol-blue-hover shrink-0">
+              Plan your setup
+              <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span>
+            </a>
           </div>
 
-          <div class="grid grid-cols-1 md:grid-cols-2 gap-7">
-            <!-- Story 1: Craft Breweries & Bars -->
-            <article class="scroll-reveal story-card rounded-xl bg-light-beige border border-greige overflow-hidden flex flex-col">
-              <div class="aspect-[16/10] overflow-hidden bg-charcoal-grey">
-                <img src="assets/images/lifestyle-brewery.jpg" alt="Friends enjoying craft beer while tapping a phone on a branded charcoal coaster" loading="lazy" width="1200" height="675" class="story-card__img w-full h-full object-cover">
+          <!-- Asymmetric 12-Col Editorial Grid (Zero Generic Bordered Card Grids!) -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-5">
+            <!-- Editorial Tile 1 (7 cols) -->
+            <a href="quote-estimator.html?pack=venue" class="scroll-reveal editorial-tile lg:col-span-7 group relative rounded-xl overflow-hidden min-h-[340px] sm:min-h-[400px] flex flex-col justify-end p-6 sm:p-8 bg-obsidian">
+              <img src="assets/images/lifestyle-brewery.jpg" alt="Friends enjoying craft beer while tapping a phone on a custom matte NFC coaster" loading="lazy" width="1200" height="675" class="editorial-tile__img absolute inset-0 w-full h-full object-cover">
+              <div class="absolute inset-0 bg-gradient-to-t from-obsidian/90 via-obsidian/35 to-transparent" aria-hidden="true"></div>
+              <div class="relative z-10 flex flex-col gap-2 max-w-lg">
+                <span class="text-xs font-semibold text-petrol-cyan">Breweries, Bars &amp; Venues</span>
+                <h3 class="font-display font-bold text-2xl sm:text-3xl text-warm-white leading-tight">Coasters that open your live tap list &amp; menu</h3>
+                <p class="text-sm text-warm-white/85 leading-relaxed">Guests tap right at the table between drinks. Zero paper reprints when menus change.</p>
               </div>
-              <div class="p-6 sm:p-7 flex flex-col justify-between flex-1 gap-4">
-                <div class="flex flex-col gap-2">
-                  <h3 class="font-headline font-bold text-xl text-charcoal-grey">Breweries, Bars &amp; Venues</h3>
-                  <p class="text-sm sm:text-base text-muted-ink leading-relaxed">
-                    Guests tap their coaster between drinks to browse seasonal tap lists, order food, or follow upcoming live events.
-                  </p>
-                </div>
-                <a href="quote-estimator.html?pack=venue" class="inline-flex items-center gap-1.5 text-sm font-semibold text-petrol-blue hover:text-petrol-blue-hover w-fit">
-                  Configure Venue Pack
-                  <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span>
-                </a>
-              </div>
-            </article>
+            </a>
 
-            <!-- Story 2: Studios, Salons & Wellness -->
-            <article class="scroll-reveal story-card rounded-xl bg-light-beige border border-greige overflow-hidden flex flex-col">
-              <div class="aspect-[16/10] overflow-hidden bg-charcoal-grey">
-                <img src="assets/images/lifestyle-reception.jpg" alt="Happy studio client tapping a phone against a smart counter stand at reception" loading="lazy" width="1200" height="675" class="story-card__img w-full h-full object-cover">
+            <!-- Editorial Tile 2 (5 cols) -->
+            <a href="quote-estimator.html?pack=starter" class="scroll-reveal editorial-tile lg:col-span-5 group relative rounded-xl overflow-hidden min-h-[340px] sm:min-h-[400px] flex flex-col justify-end p-6 sm:p-8 bg-obsidian">
+              <img src="assets/images/lifestyle-reception.jpg" alt="Happy studio client tapping a phone on a matte charcoal smart NFC and QR reception stand" loading="lazy" width="1200" height="675" class="editorial-tile__img absolute inset-0 w-full h-full object-cover">
+              <div class="absolute inset-0 bg-gradient-to-t from-obsidian/90 via-obsidian/35 to-transparent" aria-hidden="true"></div>
+              <div class="relative z-10 flex flex-col gap-2">
+                <span class="text-xs font-semibold text-petrol-cyan">Studios, Salons &amp; Clinics</span>
+                <h3 class="font-display font-bold text-2xl text-warm-white leading-tight">One-tap checkout reviews &amp; rebooking</h3>
+                <p class="text-sm text-warm-white/85 leading-relaxed">Weighted NFC + QR stands built to match modern reception counters.</p>
               </div>
-              <div class="p-6 sm:p-7 flex flex-col justify-between flex-1 gap-4">
-                <div class="flex flex-col gap-2">
-                  <h3 class="font-headline font-bold text-xl text-charcoal-grey">Studios, Salons &amp; Reception Desks</h3>
-                  <p class="text-sm sm:text-base text-muted-ink leading-relaxed">
-                    Place a sleek NFC + QR stand right at checkout so clients can rebook their next visit or share an honest Google review effortlessly.
-                  </p>
-                </div>
-                <a href="quote-estimator.html?pack=starter" class="inline-flex items-center gap-1.5 text-sm font-semibold text-petrol-blue hover:text-petrol-blue-hover w-fit">
-                  Configure Smart Starter
-                  <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span>
-                </a>
-              </div>
-            </article>
+            </a>
 
-            <!-- Story 3: No-App Keychain Loyalty -->
-            <article class="scroll-reveal story-card rounded-xl bg-light-beige border border-greige overflow-hidden flex flex-col">
-              <div class="aspect-[16/10] overflow-hidden bg-charcoal-grey">
-                <img src="assets/images/lifestyle-loyalty.jpg" alt="Customer presenting custom NFC keychain while staff member taps it with a phone" loading="lazy" width="1200" height="675" class="story-card__img w-full h-full object-cover">
+            <!-- Editorial Tile 3 (5 cols) -->
+            <a href="#smart-lab" class="scroll-reveal editorial-tile lg:col-span-5 group relative rounded-xl overflow-hidden min-h-[340px] sm:min-h-[400px] flex flex-col justify-end p-6 sm:p-8 bg-obsidian">
+              <img src="assets/images/lifestyle-loyalty.jpg" alt="Customer holding a geometric NFC keychain while staff taps it with a phone" loading="lazy" width="1200" height="675" class="editorial-tile__img absolute inset-0 w-full h-full object-cover">
+              <div class="absolute inset-0 bg-gradient-to-t from-obsidian/90 via-obsidian/35 to-transparent" aria-hidden="true"></div>
+              <div class="relative z-10 flex flex-col gap-2">
+                <span class="text-xs font-semibold text-petrol-cyan">No-App Keychain Loyalty</span>
+                <h3 class="font-display font-bold text-2xl text-warm-white leading-tight">Reward regulars without collecting private data</h3>
+                <p class="text-sm text-warm-white/85 leading-relaxed">Staff tap the customer’s keychain in one second. Zero apps, zero email forms.</p>
               </div>
-              <div class="p-6 sm:p-7 flex flex-col justify-between flex-1 gap-4">
-                <div class="flex flex-col gap-2">
-                  <h3 class="font-headline font-bold text-xl text-charcoal-grey">Repeat Visits Without Paper Cards or Apps</h3>
-                  <p class="text-sm sm:text-base text-muted-ink leading-relaxed">
-                    Hand regular customers a branded keychain they carry every day. Your team taps it in one second to log a check without collecting personal data.
-                  </p>
-                </div>
-                <a href="#loyalty-demo" class="inline-flex items-center gap-1.5 text-sm font-semibold text-petrol-blue hover:text-petrol-blue-hover w-fit">
-                  Try Live Loyalty Demo
-                  <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span>
-                </a>
-              </div>
-            </article>
+            </a>
 
-            <!-- Story 4: Founders & Local Teams -->
-            <article class="scroll-reveal story-card rounded-xl bg-light-beige border border-greige overflow-hidden flex flex-col">
-              <div class="aspect-[16/10] overflow-hidden bg-charcoal-grey">
-                <img src="assets/images/lifestyle-card.jpg" alt="Two founders smiling outdoors while sharing contact details with a matte charcoal smart NFC card" loading="lazy" width="1200" height="675" class="story-card__img w-full h-full object-cover">
+            <!-- Editorial Tile 4 (7 cols) -->
+            <a href="quote-estimator.html?product=card" class="scroll-reveal editorial-tile lg:col-span-7 group relative rounded-xl overflow-hidden min-h-[340px] sm:min-h-[400px] flex flex-col justify-end p-6 sm:p-8 bg-obsidian">
+              <img src="assets/images/lifestyle-card.jpg" alt="Two Adelaide founders tapping a matte charcoal NFC business card to a smartphone" loading="lazy" width="1200" height="675" class="editorial-tile__img absolute inset-0 w-full h-full object-cover">
+              <div class="absolute inset-0 bg-gradient-to-t from-obsidian/90 via-obsidian/35 to-transparent" aria-hidden="true"></div>
+              <div class="relative z-10 flex flex-col gap-2 max-w-lg">
+                <span class="text-xs font-semibold text-petrol-cyan">Founders, Teams &amp; Events</span>
+                <h3 class="font-display font-bold text-2xl sm:text-3xl text-warm-white leading-tight">One reusable card that shares your entire brand</h3>
+                <p class="text-sm text-warm-white/85 leading-relaxed">Tap to save phone, portfolio, and booking link with a crisp QR code on the reverse.</p>
               </div>
-              <div class="p-6 sm:p-7 flex flex-col justify-between flex-1 gap-4">
-                <div class="flex flex-col gap-2">
-                  <h3 class="font-headline font-bold text-xl text-charcoal-grey">Founders, Trades &amp; Networking</h3>
-                  <p class="text-sm sm:text-base text-muted-ink leading-relaxed">
-                    Leave a lasting impression at client meetings and local events. One tap saves your phone, website, and booking link straight to their contacts.
-                  </p>
-                </div>
-                <a href="quote-estimator.html?product=card" class="inline-flex items-center gap-1.5 text-sm font-semibold text-petrol-blue hover:text-petrol-blue-hover w-fit">
-                  Order Smart Business Cards
-                  <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span>
-                </a>
-              </div>
-            </article>
+            </a>
           </div>
         </div>
       </section>
 
-      <!-- 5. PRODUCTS & PACKAGES (Studio Detail Photos + Smooth Filter Morphing) -->
-      <section id="products" class="py-16 sm:py-24 bg-light-beige/55 border-t border-greige">
+      <!-- 5. BESPOKE INTERACTIVE HARDWARE LAB (Rebuilt From Scratch — Zero AI Template Look!) -->
+      <section id="smart-lab" class="obsidian-lab-surface text-on-charcoal-grey py-16 sm:py-24 border-y border-warm-white/10">
+        <div class="max-w-6xl mx-auto px-5 sm:px-8 flex flex-col gap-16">
+
+          <!-- Lab Header + Clean Segmented Mode Switch (NO colliding underlines!) -->
+          <div id="loyalty-demo" class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 border-b border-warm-white/12 pb-8">
+            <div class="max-w-2xl flex flex-col gap-3">
+              <h2 class="font-display font-bold text-3xl sm:text-5xl tracking-[-0.03em] text-warm-white leading-[1.05]">
+                Experience the connection live
+              </h2>
+              <p class="text-base text-muted-on-dark leading-relaxed">
+                Click the physical keychain on the right to physically tap it against the phone and test our privacy-first No-App Loyalty system.
+              </p>
+            </div>
+
+            <div id="demo-tablist" role="tablist" aria-label="Interactive lab mode" class="inline-flex self-start p-1 rounded-lg bg-obsidian-panel border border-warm-white/12 gap-1">
+              <button type="button" role="tab" id="demo-tab-loyalty" aria-selected="true" tabindex="0" data-demo="loyalty" class="lab-seg-btn px-4 py-2.5 rounded-md text-sm font-semibold text-warm-white">
+                No-App Loyalty Lab
+              </button>
+              <button type="button" role="tab" id="demo-tab-tap" aria-selected="false" tabindex="-1" data-demo="tap" class="lab-seg-btn px-4 py-2.5 rounded-md text-sm font-semibold text-muted-on-dark hover:text-warm-white">
+                Tap &amp; Scan Actions
+              </button>
+            </div>
+          </div>
+
+          <!-- LAB PANEL A: PHYSICAL KEYCHAIN + MACHINED TITANIUM SMARTPHONE -->
+          <div id="demo-panel-loyalty" role="tabpanel" aria-labelledby="demo-tab-loyalty" class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
+
+            <!-- Left Controls (Clean Editorial Layout, No Cluttered Sub-Boxes) -->
+            <div class="lg:col-span-5 flex flex-col gap-8">
+              <div class="flex flex-col gap-3">
+                <h3 class="font-display font-bold text-2xl sm:text-3xl text-warm-white leading-tight">
+                  Tap the keychain.<br>Zero apps. Zero private data.
+                </h3>
+                <p class="text-sm sm:text-base text-muted-on-dark leading-relaxed">
+                  Each keychain holds a unique private ID linked to your business. At most it displays a customer’s first name. No email, no password, and only signed-in staff can validate checks or redeem rewards.
+                </p>
+              </div>
+
+              <!-- Brand Theme Selector (Changes BOTH Physical Keychain & Phone UI!) -->
+              <div class="flex flex-col gap-3">
+                <span class="text-xs font-semibold text-petrol-cyan">Choose business profile (updates keychain + card)</span>
+                <div class="flex flex-wrap gap-2">
+                  <button type="button" data-brand-preset="studio" class="brand-preset-btn px-4 py-2.5 rounded-md text-xs font-semibold bg-warm-white text-charcoal-grey transition-colors duration-150">
+                    Kora Wellness
+                  </button>
+                  <button type="button" data-brand-preset="brewery" class="brand-preset-btn px-4 py-2.5 rounded-md text-xs font-semibold bg-obsidian-panel text-muted-on-dark border border-warm-white/12 hover:text-warm-white transition-colors duration-150">
+                    Port Craft Brewery
+                  </button>
+                  <button type="button" data-brand-preset="barber" class="brand-preset-btn px-4 py-2.5 rounded-md text-xs font-semibold bg-obsidian-panel text-muted-on-dark border border-warm-white/12 hover:text-warm-white transition-colors duration-150">
+                    Northside Barbers
+                  </button>
+                </div>
+              </div>
+
+              <!-- Device Permission Mode -->
+              <div class="flex flex-col gap-3">
+                <span class="text-xs font-semibold text-petrol-cyan">Switch device permission</span>
+                <div class="inline-flex self-start p-1 rounded-lg bg-obsidian-panel border border-warm-white/12 gap-1">
+                  <button type="button" id="role-customer-btn" aria-pressed="true" class="px-4 py-2 rounded-md text-xs font-semibold bg-warm-white text-charcoal-grey transition-colors duration-150">
+                    Customer Phone (Read-Only)
+                  </button>
+                  <button type="button" id="role-staff-btn" aria-pressed="false" class="px-4 py-2 rounded-md text-xs font-semibold text-muted-on-dark hover:text-warm-white transition-colors duration-150">
+                    Staff Device (+Check)
+                  </button>
+                </div>
+                <p id="role-helper-text" class="text-xs text-muted-on-dark leading-relaxed">
+                  In Customer mode, tapping opens progress in read-only view. Switch to Staff Device to validate checks securely.
+                </p>
+              </div>
+
+              <!-- Primary Interactive Physical Tap Trigger -->
+              <div class="flex flex-wrap items-center gap-3 pt-1">
+                <button type="button" id="simulate-tap-btn" class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-md bg-petrol-blue text-on-petrol-blue text-sm font-semibold hover:bg-petrol-blue-hover transition-colors duration-150 shadow-[0_12px_28px_-10px_rgba(27,94,115,0.85)]">
+                  <span class="material-symbols-outlined text-lg" aria-hidden="true">contactless</span>
+                  Tap Keychain to Phone
+                </button>
+              </div>
+            </div>
+
+            <!-- Right: BESPOKE HARDWARE STAGE (Interactive Matte Keychain + Machined Titanium Smartphone) -->
+            <div class="lg:col-span-7 flex flex-col sm:flex-row items-center justify-center gap-6 sm:gap-8">
+
+              <!-- Interactive Physical Matte 3D-Printed Keychain (Click to physically tap phone!) -->
+              <button type="button" id="physical-keychain-btn" aria-label="Tap physical NFC keychain to smartphone" class="physical-tag-btn flex flex-col items-center gap-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-petrol-cyan rounded-2xl p-2">
+                <!-- Brushed Titanium Split Keyring SVG -->
+                <svg width="46" height="34" viewBox="0 0 46 34" fill="none" xmlns="http://www.w3.org/2000/svg" class="-mb-5 z-10" aria-hidden="true">
+                  <circle cx="23" cy="15" r="13" stroke="#9AA3AE" stroke-width="3.2"/>
+                  <circle cx="23" cy="15" r="10.2" stroke="#535B66" stroke-width="1.2"/>
+                </svg>
+
+                <!-- Matte Chamfered 3D-Printed Keychain Body -->
+                <div id="physical-keychain-body" class="physical-tag-body">
+                  <!-- Keyhole Grommet -->
+                  <span class="w-4 h-4 rounded-full bg-obsidian border border-warm-white/20 block" aria-hidden="true"></span>
+
+                  <!-- Brand Geometric Emblem (Updates per preset!) -->
+                  <div id="keychain-emblem" class="flex flex-col items-center gap-1.5">
+                    <svg width="44" height="44" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                      <polygon points="22,6 37,34 7,34" stroke="#67C3DE" stroke-width="3" fill="none" stroke-linejoin="round"/>
+                      <polygon points="22,16 30,30 14,30" stroke="#67C3DE" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+                    </svg>
+                  </div>
+
+                  <!-- Subtle NFC Wave & ID -->
+                  <div class="w-full flex items-center justify-between text-[10px] font-semibold tracking-wider text-petrol-cyan tabular-nums">
+                    <span id="keychain-code">#K8M4</span>
+                    <span class="material-symbols-outlined text-sm" aria-hidden="true">contactless</span>
+                  </div>
+                </div>
+
+                <span class="text-xs font-medium text-muted-on-dark">Click to tap phone</span>
+              </button>
+
+              <!-- Machined Titanium Smartphone Hardware Mockup -->
+              <div class="titanium-phone">
+                <div class="titanium-phone__screen">
+                  <!-- Electromagnetic NFC Antenna Wave Burst -->
+                  <span id="em-wave-ring" class="em-wave-ring" aria-hidden="true"></span>
+
+                  <!-- Native iOS/Android NFC System Banner Drop -->
+                  <div id="nfc-system-pill" class="nfc-system-pill" aria-live="polite">
+                    <span class="w-7 h-7 rounded-full bg-petrol-blue flex items-center justify-center shrink-0">
+                      <span class="material-symbols-outlined text-sm text-white" aria-hidden="true">contactless</span>
+                    </span>
+                    <div class="min-w-0 flex-1">
+                      <p class="text-[11px] font-semibold text-petrol-cyan truncate">ccmakers.com.au</p>
+                      <p id="nfc-banner-msg" class="text-[11px] text-warm-white truncate">NFC Keychain Detected · Verified</p>
+                    </div>
+                  </div>
+
+                  <!-- Realistic Phone Top Status Bar & Dynamic Island -->
+                  <div class="px-5 pt-3 pb-2 flex items-center justify-between text-[11px] font-semibold text-charcoal-grey tabular-nums">
+                    <span>9:41</span>
+                    <div class="dynamic-island" aria-hidden="true"></div>
+                    <span class="inline-flex items-center gap-1">
+                      <span class="material-symbols-outlined text-xs" aria-hidden="true">signal_cellular_alt</span>
+                      <span class="material-symbols-outlined text-xs" aria-hidden="true">wifi</span>
+                    </span>
+                  </div>
+
+                  <!-- Phone Screen Content: Bespoke Virtual Loyalty Pass -->
+                  <div class="px-5 pt-3 pb-5 flex-1 flex flex-col justify-between gap-4">
+                    <div class="flex items-center justify-between gap-2">
+                      <div>
+                        <p id="loyalty-brand-name" class="font-display font-bold text-base text-charcoal-grey leading-tight">Kora Wellness Studio</p>
+                        <p id="loyalty-card-member" class="text-xs text-muted-ink mt-0.5 tabular-nums">Alex · Tag #K8M4</p>
+                      </div>
+                      <span id="loyalty-mode-pill" class="px-2.5 py-1 rounded-full bg-light-beige text-[11px] font-semibold text-charcoal-grey">
+                        Read-Only
+                      </span>
+                    </div>
+
+                    <!-- Bespoke Branded Pass Card -->
+                    <div id="loyalty-card-banner" class="rounded-xl bg-petrol-blue text-on-petrol-blue p-4 flex flex-col gap-3 shadow-md transition-colors duration-200">
+                      <div class="flex items-center justify-between">
+                        <span class="text-[11px] font-semibold opacity-80">Digital Loyalty Pass</span>
+                        <span class="material-symbols-outlined text-base opacity-85" aria-hidden="true">contactless</span>
+                      </div>
+                      <p id="loyalty-reward-text" class="font-display font-bold text-lg leading-snug">5 sessions → 6th visit 50% off</p>
+                      <div class="flex items-center justify-between text-xs pt-1 border-t border-white/15 tabular-nums">
+                        <span id="loyalty-count-label" class="font-semibold">4 of 5 checks</span>
+                        <span class="opacity-80">No app · No login</span>
+                      </div>
+                    </div>
+
+                    <!-- Tactile Stamp Slots -->
+                    <div id="loyalty-stamps-grid" class="grid grid-cols-5 gap-2"></div>
+
+                    <!-- Customer Privacy Footer OR Authorised Staff Controls -->
+                    <div id="loyalty-customer-footer" class="rounded-lg bg-light-beige px-3.5 py-3 text-[11px] text-muted-ink flex items-center gap-2 leading-snug">
+                      <span class="material-symbols-outlined text-base text-petrol-blue shrink-0" aria-hidden="true">verified_user</span>
+                      <span>Privacy-first: zero email or password stored. Present keychain at reception for staff validation.</span>
+                    </div>
+
+                    <div id="loyalty-staff-controls" hidden class="flex flex-col gap-2 pt-2 border-t border-greige">
+                      <div class="flex items-center justify-between text-[11px] font-semibold">
+                        <span class="text-petrol-blue">Staff Session Verified</span>
+                        <span id="loyalty-audit-log" class="text-muted-ink tabular-nums">Ready to tap</span>
+                      </div>
+                      <div class="grid grid-cols-2 gap-2">
+                        <button type="button" id="staff-add-check-btn" class="py-2.5 px-3 rounded-md bg-charcoal-grey text-warm-white text-xs font-semibold hover:bg-petrol-blue transition-colors duration-150">
+                          +1 Check
+                        </button>
+                        <button type="button" id="staff-redeem-btn" class="py-2.5 px-3 rounded-md bg-light-beige text-charcoal-grey text-xs font-semibold hover:bg-greige/60 transition-colors duration-150">
+                          Redeem
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Home Indicator Bar -->
+                  <div class="pb-2 flex justify-center" aria-hidden="true">
+                    <span class="w-28 h-1 rounded-full bg-charcoal-grey/25 block"></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- LAB PANEL B: MULTI-INDUSTRY TAP & SCAN DESTINATIONS -->
+          <div id="demo-panel-tap" role="tabpanel" aria-labelledby="demo-tab-tap" hidden class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+            <div class="lg:col-span-6 flex flex-col gap-6">
+              <h3 class="font-display font-bold text-2xl sm:text-3xl text-warm-white leading-tight">
+                One physical tap. Any digital destination.
+              </h3>
+              <p class="text-sm sm:text-base text-muted-on-dark leading-relaxed">
+                Select a real business action below to see how your stand, coaster, card, or plaque opens instantly on any iPhone or Android:
+              </p>
+              <div class="flex flex-wrap gap-2.5">
+                <button type="button" data-tap-case="reviews" class="tap-case-btn px-4 py-2.5 rounded-md text-sm font-semibold bg-warm-white text-charcoal-grey transition-colors duration-150">
+                  Google Reviews
+                </button>
+                <button type="button" data-tap-case="booking" class="tap-case-btn px-4 py-2.5 rounded-md text-sm font-semibold bg-obsidian-panel text-muted-on-dark border border-warm-white/12 hover:text-warm-white transition-colors duration-150">
+                  Bookings &amp; Services
+                </button>
+                <button type="button" data-tap-case="menu" class="tap-case-btn px-4 py-2.5 rounded-md text-sm font-semibold bg-obsidian-panel text-muted-on-dark border border-warm-white/12 hover:text-warm-white transition-colors duration-150">
+                  Taproom Menu
+                </button>
+                <button type="button" data-tap-case="contact" class="tap-case-btn px-4 py-2.5 rounded-md text-sm font-semibold bg-obsidian-panel text-muted-on-dark border border-warm-white/12 hover:text-warm-white transition-colors duration-150">
+                  Smart Contact Card
+                </button>
+              </div>
+            </div>
+
+            <div class="lg:col-span-6 flex justify-center">
+              <div class="titanium-phone">
+                <div class="titanium-phone__screen">
+                  <div class="px-5 pt-3 pb-2 flex items-center justify-between text-[11px] font-semibold text-charcoal-grey tabular-nums">
+                    <span>9:41</span>
+                    <div class="dynamic-island" aria-hidden="true"></div>
+                    <span class="material-symbols-outlined text-xs" aria-hidden="true">wifi</span>
+                  </div>
+                  <div id="tap-card-body" class="px-5 pt-4 pb-6 flex-1 flex flex-col justify-between gap-5">
+                    <div class="flex flex-col gap-2">
+                      <span id="tap-eyebrow" class="text-xs font-semibold text-petrol-blue">Google Review</span>
+                      <h4 id="tap-title" class="font-display font-bold text-2xl text-charcoal-grey">Adelaide Local Business</h4>
+                      <p id="tap-desc" class="text-sm text-muted-ink leading-relaxed">Thank you for visiting. Share your honest experience on Google Maps in seconds.</p>
+                    </div>
+                    <div id="tap-box" class="rounded-lg bg-light-beige p-4 text-xs font-semibold text-charcoal-grey">
+                      Direct link to your official Google Review form
+                    </div>
+                    <a href="quote-estimator.html?product=stand" id="tap-cta" class="w-full py-3 px-4 rounded-md bg-petrol-blue text-on-petrol-blue text-sm font-semibold text-center hover:bg-petrol-blue-hover transition-colors duration-150">
+                      Leave a Google Review
+                    </a>
+                  </div>
+                  <div class="pb-2 flex justify-center" aria-hidden="true">
+                    <span class="w-28 h-1 rounded-full bg-charcoal-grey/25 block"></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Architectural 6-Solution Spec Index + Static vs Dynamic (Hairline Grid, Not Boxy Cards!) -->
+          <div class="scroll-reveal pt-10 border-t border-warm-white/12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-8">
+            <div class="flex flex-col gap-1.5">
+              <h4 class="font-headline font-semibold text-base text-warm-white flex items-center gap-2">
+                <span class="material-symbols-outlined text-lg text-petrol-cyan" aria-hidden="true">rate_review</span>
+                Smart Reviews
+              </h4>
+              <p class="text-sm text-muted-on-dark leading-relaxed">Invite genuine Google reviews with one tap or scan at reception or checkout.</p>
+            </div>
+            <div class="flex flex-col gap-1.5">
+              <h4 class="font-headline font-semibold text-base text-warm-white flex items-center gap-2">
+                <span class="material-symbols-outlined text-lg text-petrol-cyan" aria-hidden="true">calendar_month</span>
+                Smart Menus &amp; Bookings
+              </h4>
+              <p class="text-sm text-muted-on-dark leading-relaxed">Open digital menus, service lists, or live appointment pages without paper clutter.</p>
+            </div>
+            <div class="flex flex-col gap-1.5">
+              <h4 class="font-headline font-semibold text-base text-warm-white flex items-center gap-2">
+                <span class="material-symbols-outlined text-lg text-petrol-cyan" aria-hidden="true">loyalty</span>
+                Smart Loyalty (No App)
+              </h4>
+              <p class="text-sm text-muted-on-dark leading-relaxed">Privacy-first keychain punch cards validated by authorised staff devices.</p>
+            </div>
+            <div class="flex flex-col gap-1.5">
+              <h4 class="font-headline font-semibold text-base text-warm-white flex items-center gap-2">
+                <span class="material-symbols-outlined text-lg text-petrol-cyan" aria-hidden="true">local_offer</span>
+                Smart Promotions
+              </h4>
+              <p class="text-sm text-muted-on-dark leading-relaxed">Launch seasonal offers and clear campaigns directly from counters or merch.</p>
+            </div>
+            <div class="flex flex-col gap-1.5">
+              <h4 class="font-headline font-semibold text-base text-warm-white flex items-center gap-2">
+                <span class="material-symbols-outlined text-lg text-petrol-cyan" aria-hidden="true">wifi</span>
+                Smart Links &amp; Wi-Fi
+              </h4>
+              <p class="text-sm text-muted-on-dark leading-relaxed">Instant social profiles, guest Wi-Fi join, or branded link hubs.</p>
+            </div>
+            <div class="flex flex-col gap-1.5">
+              <h4 class="font-headline font-semibold text-base text-warm-white flex items-center gap-2">
+                <span class="material-symbols-outlined text-lg text-petrol-cyan" aria-hidden="true">sync_alt</span>
+                Static or Dynamic Links
+              </h4>
+              <p class="text-sm text-muted-on-dark leading-relaxed">One-off static links with zero ongoing fees, or dynamic updatable routing &amp; loyalty pilot.</p>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- 6. PRODUCTS & PACKAGES (Studio Detail Photos + Smooth Filter Morphing) -->
+      <section id="products" class="py-16 sm:py-24 bg-warm-white">
         <div class="max-w-6xl mx-auto px-5 sm:px-8 flex flex-col gap-12">
 
           <div class="scroll-reveal flex flex-col md:flex-row md:items-end justify-between gap-6">
             <div class="max-w-xl flex flex-col gap-3">
-              <h2 class="font-headline font-bold text-3xl sm:text-4xl tracking-tight text-charcoal-grey text-balance">
-                Products made for your brand
+              <h2 class="font-display font-bold text-3xl sm:text-5xl tracking-[-0.03em] text-charcoal-grey leading-[1.05]">
+                Precision-crafted catalogue
               </h2>
               <p class="text-base text-muted-ink leading-relaxed">
-                Start with a single counter stand or order branded runs for your team and customers. Tap any detail row to expand specs.
+                Start with a single smart stand or order branded runs for your business. Expand any row to inspect specs.
               </p>
             </div>
 
-            <div id="catalog-filter" role="tablist" aria-label="Filter products by audience" class="inline-flex self-start md:self-auto p-1 rounded-md bg-warm-white border border-greige">
-              <button type="button" role="tab" aria-selected="true" tabindex="0" data-filter="all" class="filter-tab accessible-tab px-4 py-2 rounded-sm text-sm font-semibold bg-charcoal-grey text-on-charcoal-grey transition-colors duration-150">
+            <div id="catalog-filter" role="tablist" aria-label="Filter products by audience" class="inline-flex self-start md:self-auto p-1 rounded-lg bg-light-beige border border-greige gap-1">
+              <button type="button" role="tab" aria-selected="true" tabindex="0" data-filter="all" class="filter-tab px-4 py-2 rounded-md text-sm font-semibold bg-charcoal-grey text-on-charcoal-grey transition-colors duration-150">
                 All
               </button>
-              <button type="button" role="tab" aria-selected="false" tabindex="-1" data-filter="business" class="filter-tab accessible-tab px-4 py-2 rounded-sm text-sm font-semibold text-charcoal-grey transition-colors duration-150">
+              <button type="button" role="tab" aria-selected="false" tabindex="-1" data-filter="business" class="filter-tab px-4 py-2 rounded-md text-sm font-semibold text-charcoal-grey hover:text-petrol-blue transition-colors duration-150">
                 Business
               </button>
-              <button type="button" role="tab" aria-selected="false" tabindex="-1" data-filter="home" class="filter-tab accessible-tab px-4 py-2 rounded-sm text-sm font-semibold text-charcoal-grey transition-colors duration-150">
+              <button type="button" role="tab" aria-selected="false" tabindex="-1" data-filter="home" class="filter-tab px-4 py-2 rounded-md text-sm font-semibold text-charcoal-grey hover:text-petrol-blue transition-colors duration-150">
                 Home
               </button>
             </div>
           </div>
 
-          <!-- 6-Product Grid (view-transition-name added only dynamically during filter click to protect header stacking!) -->
           <div id="product-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
-
-            <!-- Product 1: Smart Stands -->
-            <article data-category="business" data-vt-name="card-stand" class="product-card rounded-lg bg-warm-white border border-greige overflow-hidden flex flex-col justify-between">
+            <!-- Product 1 -->
+            <article data-category="business" data-vt-name="card-stand" class="product-card rounded-xl bg-light-beige/55 border border-greige overflow-hidden flex flex-col justify-between">
               <div>
-                <div class="aspect-[4/3] bg-light-beige overflow-hidden border-b border-greige">
+                <div class="aspect-[4/3] bg-light-beige overflow-hidden">
                   <img src="assets/images/product-stand.jpg" alt="Matte charcoal smart NFC and QR countertop stand" loading="lazy" width="800" height="600" class="product-card__img w-full h-full object-cover">
                 </div>
                 <div class="p-6 flex flex-col gap-3">
                   <div class="flex items-baseline justify-between gap-2">
-                    <h3 class="font-headline font-semibold text-xl text-charcoal-grey">Smart Stands</h3>
+                    <h3 class="font-display font-bold text-xl text-charcoal-grey">Smart Stands</h3>
                     <span class="text-sm font-semibold text-petrol-blue tabular-nums">From AUD $14*</span>
                   </div>
                   <p class="text-sm text-muted-ink leading-relaxed">
-                    Countertop displays for reception desks, checkout counters, and tables. Invite reviews, bookings, or menus in one tap.
+                    Weighted countertop displays for reception desks, checkout counters, and tables. Tap or scan in one second.
                   </p>
                   <div class="spec-accordion pt-2">
                     <details>
@@ -417,28 +697,27 @@
                     </details>
                     <details>
                       <summary>NFC, QR &amp; ordering</summary>
-                      <p class="text-sm text-muted-ink pb-3 leading-relaxed">Includes built-in NFC chip plus optional backup QR code. Available from 1 unit; final quote confirms delivery timeline.</p>
+                      <p class="text-sm text-muted-ink pb-3 leading-relaxed">Includes built-in NFC chip plus optional backup QR code. Order from 1 unit; turnaround confirmed on quote.</p>
                     </details>
                   </div>
                 </div>
               </div>
               <div class="px-6 pb-6">
-                <a href="quote-estimator.html?product=stand" class="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-md bg-light-beige border border-greige text-sm font-semibold text-charcoal-grey hover:border-petrol-blue hover:text-petrol-blue transition-colors duration-150">
-                  Customise &amp; Quote
-                  <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span>
+                <a href="quote-estimator.html?product=stand" class="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-md bg-warm-white border border-greige text-sm font-semibold text-charcoal-grey hover:border-petrol-blue hover:text-petrol-blue transition-colors duration-150">
+                  Customise &amp; Quote →
                 </a>
               </div>
             </article>
 
-            <!-- Product 2: Keychains -->
-            <article data-category="business home" data-vt-name="card-keychain" class="product-card rounded-lg bg-warm-white border border-greige overflow-hidden flex flex-col justify-between">
+            <!-- Product 2 -->
+            <article data-category="business home" data-vt-name="card-keychain" class="product-card rounded-xl bg-light-beige/55 border border-greige overflow-hidden flex flex-col justify-between">
               <div>
-                <div class="aspect-[4/3] bg-light-beige overflow-hidden border-b border-greige">
+                <div class="aspect-[4/3] bg-light-beige overflow-hidden">
                   <img src="assets/images/product-keychain.jpg" alt="Matte charcoal and warm greige geometric custom keychains with NFC emblem" loading="lazy" width="800" height="600" class="product-card__img w-full h-full object-cover">
                 </div>
                 <div class="p-6 flex flex-col gap-3">
                   <div class="flex items-baseline justify-between gap-2">
-                    <h3 class="font-headline font-semibold text-xl text-charcoal-grey">Custom Keychains</h3>
+                    <h3 class="font-display font-bold text-xl text-charcoal-grey">Custom Keychains</h3>
                     <span class="text-sm font-semibold text-petrol-blue tabular-nums">From AUD $4.50*</span>
                   </div>
                   <p class="text-sm text-muted-ink leading-relaxed">
@@ -447,36 +726,35 @@
                   <div class="spec-accordion pt-2">
                     <details>
                       <summary>Sizes &amp; materials</summary>
-                      <p class="text-sm text-muted-ink pb-3 leading-relaxed">Flat-relief multi-colour front with smooth back, typically 45mm to 65mm, paired with brushed dark metal hardware.</p>
+                      <p class="text-sm text-muted-ink pb-3 leading-relaxed">Flat-relief multi-colour front with smooth back, typically 45mm to 65mm, paired with dark brushed metal rings.</p>
                     </details>
                     <details>
                       <summary>NFC, QR &amp; ordering</summary>
-                      <p class="text-sm text-muted-ink pb-3 leading-relaxed">Optional embedded NFC tag for loyalty or quick brand links. Suggested business runs from 25 units (flexible quantities on request).</p>
+                      <p class="text-sm text-muted-ink pb-3 leading-relaxed">Optional embedded NFC tag for loyalty or quick links. Suggested business runs from 25 units (flexible quantities on request).</p>
                     </details>
                   </div>
                 </div>
               </div>
               <div class="px-6 pb-6">
-                <a href="quote-estimator.html?product=keychain" class="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-md bg-light-beige border border-greige text-sm font-semibold text-charcoal-grey hover:border-petrol-blue hover:text-petrol-blue transition-colors duration-150">
-                  Customise &amp; Quote
-                  <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span>
+                <a href="quote-estimator.html?product=keychain" class="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-md bg-warm-white border border-greige text-sm font-semibold text-charcoal-grey hover:border-petrol-blue hover:text-petrol-blue transition-colors duration-150">
+                  Customise &amp; Quote →
                 </a>
               </div>
             </article>
 
-            <!-- Product 3: Coasters -->
-            <article data-category="business home" data-vt-name="card-coaster" class="product-card rounded-lg bg-warm-white border border-greige overflow-hidden flex flex-col justify-between">
+            <!-- Product 3 -->
+            <article data-category="business home" data-vt-name="card-coaster" class="product-card rounded-xl bg-light-beige/55 border border-greige overflow-hidden flex flex-col justify-between">
               <div>
-                <div class="aspect-[4/3] bg-light-beige overflow-hidden border-b border-greige">
+                <div class="aspect-[4/3] bg-light-beige overflow-hidden">
                   <img src="assets/images/product-coaster.jpg" alt="Matte charcoal and warm stone custom circular coasters with petrol blue geometric relief and NFC icon" loading="lazy" width="800" height="600" class="product-card__img w-full h-full object-cover">
                 </div>
                 <div class="p-6 flex flex-col gap-3">
                   <div class="flex items-baseline justify-between gap-2">
-                    <h3 class="font-headline font-semibold text-xl text-charcoal-grey">Branded Coasters</h3>
+                    <h3 class="font-display font-bold text-xl text-charcoal-grey">Branded Coasters</h3>
                     <span class="text-sm font-semibold text-petrol-blue tabular-nums">From AUD $7.50*</span>
                   </div>
                   <p class="text-sm text-muted-ink leading-relaxed">
-                    Tactile branded coasters for bars, breweries, hospitality venues, offices, and personalised home sets.
+                    Tactile branded coasters for breweries, bars, hospitality venues, offices, and personalised home sets.
                   </p>
                   <div class="spec-accordion pt-2">
                     <details>
@@ -485,32 +763,31 @@
                     </details>
                     <details>
                       <summary>NFC, QR &amp; ordering</summary>
-                      <p class="text-sm text-muted-ink pb-3 leading-relaxed">Optional sealed NFC chip for menus, promos, or links. Order venue packs from 10 to 25+ units, or smaller sets for home.</p>
+                      <p class="text-sm text-muted-ink pb-3 leading-relaxed">Optional sealed NFC chip for menus, promos, or links. Order venue packs from 10 to 25+ units, or small home sets.</p>
                     </details>
                   </div>
                 </div>
               </div>
               <div class="px-6 pb-6">
-                <a href="quote-estimator.html?product=coaster" class="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-md bg-light-beige border border-greige text-sm font-semibold text-charcoal-grey hover:border-petrol-blue hover:text-petrol-blue transition-colors duration-150">
-                  Customise &amp; Quote
-                  <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span>
+                <a href="quote-estimator.html?product=coaster" class="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-md bg-warm-white border border-greige text-sm font-semibold text-charcoal-grey hover:border-petrol-blue hover:text-petrol-blue transition-colors duration-150">
+                  Customise &amp; Quote →
                 </a>
               </div>
             </article>
 
-            <!-- Product 4: Smart Business Cards -->
-            <article data-category="business" data-vt-name="card-business" class="product-card rounded-lg bg-warm-white border border-greige overflow-hidden flex flex-col justify-between">
+            <!-- Product 4 -->
+            <article data-category="business" data-vt-name="card-business" class="product-card rounded-xl bg-light-beige/55 border border-greige overflow-hidden flex flex-col justify-between">
               <div>
-                <div class="aspect-[4/3] bg-light-beige overflow-hidden border-b border-greige">
+                <div class="aspect-[4/3] bg-light-beige overflow-hidden">
                   <img src="assets/images/product-cards.jpg" alt="Matte charcoal smart NFC business card and warm white QR card on stone" loading="lazy" width="800" height="600" class="product-card__img w-full h-full object-cover">
                 </div>
                 <div class="p-6 flex flex-col gap-3">
                   <div class="flex items-baseline justify-between gap-2">
-                    <h3 class="font-headline font-semibold text-xl text-charcoal-grey">Smart Business Cards</h3>
+                    <h3 class="font-display font-bold text-xl text-charcoal-grey">Smart Business Cards</h3>
                     <span class="text-sm font-semibold text-petrol-blue">Quote on request</span>
                   </div>
                   <p class="text-sm text-muted-ink leading-relaxed">
-                    Reusable digital contact cards. Share your phone, portfolio, website, or booking link in a single tap or scan.
+                    Reusable digital contact cards. Share phone, portfolio, website, or booking link in a single tap or scan.
                   </p>
                   <div class="spec-accordion pt-2">
                     <details>
@@ -525,26 +802,25 @@
                 </div>
               </div>
               <div class="px-6 pb-6">
-                <a href="quote-estimator.html?product=card" class="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-md bg-light-beige border border-greige text-sm font-semibold text-charcoal-grey hover:border-petrol-blue hover:text-petrol-blue transition-colors duration-150">
-                  Customise &amp; Quote
-                  <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span>
+                <a href="quote-estimator.html?product=card" class="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-md bg-warm-white border border-greige text-sm font-semibold text-charcoal-grey hover:border-petrol-blue hover:text-petrol-blue transition-colors duration-150">
+                  Customise &amp; Quote →
                 </a>
               </div>
             </article>
 
-            <!-- Product 5: Tags & Plaques -->
-            <article data-category="business home" data-vt-name="card-plaque" class="product-card rounded-lg bg-warm-white border border-greige overflow-hidden flex flex-col justify-between">
+            <!-- Product 5 -->
+            <article data-category="business home" data-vt-name="card-plaque" class="product-card rounded-xl bg-light-beige/55 border border-greige overflow-hidden flex flex-col justify-between">
               <div>
-                <div class="aspect-[4/3] bg-light-beige overflow-hidden border-b border-greige">
+                <div class="aspect-[4/3] bg-light-beige overflow-hidden">
                   <img src="assets/images/product-plaques.jpg" alt="Minimalist matte charcoal NFC and QR counter plaque beside a warm white smart reception tag" loading="lazy" width="800" height="600" class="product-card__img w-full h-full object-cover">
                 </div>
                 <div class="p-6 flex flex-col gap-3">
                   <div class="flex items-baseline justify-between gap-2">
-                    <h3 class="font-headline font-semibold text-xl text-charcoal-grey">Tags &amp; Plaques</h3>
+                    <h3 class="font-display font-bold text-xl text-charcoal-grey">Tags &amp; Plaques</h3>
                     <span class="text-sm font-semibold text-petrol-blue">Quote on request</span>
                   </div>
                   <p class="text-sm text-muted-ink leading-relaxed">
-                    Clean wall, desk, room, and register plaques for guest Wi-Fi, feedback, bookings, or service info.
+                    Clean wall, desk, room, and register plaques for guest Wi-Fi, feedback, bookings, or service details.
                   </p>
                   <div class="spec-accordion pt-2">
                     <details>
@@ -553,28 +829,27 @@
                     </details>
                     <details>
                       <summary>NFC, QR &amp; ordering</summary>
-                      <p class="text-sm text-muted-ink pb-3 leading-relaxed">Designed for zero metal interference with optional QR backup. Order from 1 unit.</p>
+                      <p class="text-sm text-muted-ink pb-3 leading-relaxed">Designed for reliable read range with optional QR backup. Order from 1 unit.</p>
                     </details>
                   </div>
                 </div>
               </div>
               <div class="px-6 pb-6">
-                <a href="quote-estimator.html?product=plaque" class="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-md bg-light-beige border border-greige text-sm font-semibold text-charcoal-grey hover:border-petrol-blue hover:text-petrol-blue transition-colors duration-150">
-                  Customise &amp; Quote
-                  <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span>
+                <a href="quote-estimator.html?product=plaque" class="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-md bg-warm-white border border-greige text-sm font-semibold text-charcoal-grey hover:border-petrol-blue hover:text-petrol-blue transition-colors duration-150">
+                  Customise &amp; Quote →
                 </a>
               </div>
             </article>
 
-            <!-- Product 6: Magnets -->
-            <article data-category="business home" data-vt-name="card-magnet" class="product-card rounded-lg bg-warm-white border border-greige overflow-hidden flex flex-col justify-between">
+            <!-- Product 6 -->
+            <article data-category="business home" data-vt-name="card-magnet" class="product-card rounded-xl bg-light-beige/55 border border-greige overflow-hidden flex flex-col justify-between">
               <div>
-                <div class="aspect-[4/3] bg-light-beige overflow-hidden border-b border-greige">
+                <div class="aspect-[4/3] bg-light-beige overflow-hidden">
                   <img src="assets/images/product-magnet.jpg" alt="Multi-colour custom matte geometric magnet" loading="lazy" width="800" height="600" class="product-card__img w-full h-full object-cover">
                 </div>
                 <div class="p-6 flex flex-col gap-3">
                   <div class="flex items-baseline justify-between gap-2">
-                    <h3 class="font-headline font-semibold text-xl text-charcoal-grey">Custom Magnets</h3>
+                    <h3 class="font-display font-bold text-xl text-charcoal-grey">Custom Magnets</h3>
                     <span class="text-sm font-semibold text-petrol-blue tabular-nums">From AUD $3.80*</span>
                   </div>
                   <p class="text-sm text-muted-ink leading-relaxed">
@@ -587,355 +862,95 @@
                     </details>
                     <details>
                       <summary>NFC, QR &amp; ordering</summary>
-                      <p class="text-sm text-muted-ink pb-3 leading-relaxed">Available with or without smart link options (tested for magnet placement). Suggested runs from 25 units or small home packs.</p>
+                      <p class="text-sm text-muted-ink pb-3 leading-relaxed">Available with or without smart link options (tested for magnet placement). Suggested runs from 25 units or home packs.</p>
                     </details>
                   </div>
                 </div>
               </div>
               <div class="px-6 pb-6">
-                <a href="quote-estimator.html?product=magnet" class="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-md bg-light-beige border border-greige text-sm font-semibold text-charcoal-grey hover:border-petrol-blue hover:text-petrol-blue transition-colors duration-150">
-                  Customise &amp; Quote
-                  <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span>
+                <a href="quote-estimator.html?product=magnet" class="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-md bg-warm-white border border-greige text-sm font-semibold text-charcoal-grey hover:border-petrol-blue hover:text-petrol-blue transition-colors duration-150">
+                  Customise &amp; Quote →
                 </a>
               </div>
             </article>
-
           </div>
 
           <p class="text-xs text-muted-ink">
             *Indicative starting estimates in Australian Dollars (AUD). Exact unit pricing, minimum quantities, applicable GST, and turnaround are confirmed with your personalised quote.
           </p>
 
-          <!-- 4 READY-TO-SELL PACKAGES -->
-          <div class="scroll-reveal pt-6 border-t border-greige flex flex-col gap-7">
-            <div class="max-w-xl flex flex-col gap-2">
-              <h3 class="font-headline font-bold text-2xl sm:text-3xl tracking-tight text-charcoal-grey">
-                Ready-to-start packages
-              </h3>
-              <p class="text-base text-muted-ink">
-                Not sure where to begin? Pick a proven bundle and tailor quantities to your space.
-              </p>
-            </div>
-
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-              <a href="quote-estimator.html?pack=starter" class="group rounded-lg bg-warm-white border border-greige p-6 flex flex-col justify-between gap-5 hover:border-petrol-blue hover:-translate-y-1 transition-transform duration-200">
-                <div class="flex flex-col gap-2">
-                  <h4 class="font-headline font-semibold text-lg text-charcoal-grey group-hover:text-petrol-blue transition-colors duration-150">Smart Starter</h4>
-                  <p class="text-sm text-muted-ink leading-relaxed">2 Smart Stands + custom NFC/QR review or booking link setup.</p>
+          <!-- 4 READY-TO-SELL PACKAGES (Clean Hairline Row — Zero Boxy Clutter!) -->
+          <div class="scroll-reveal pt-10 border-t border-greige flex flex-col gap-6">
+            <h3 class="font-display font-bold text-2xl sm:text-3xl tracking-tight text-charcoal-grey">
+              Ready-to-start business bundles
+            </h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 divide-y sm:divide-y-0 sm:divide-x divide-greige border-y border-greige">
+              <a href="quote-estimator.html?pack=starter" class="group py-6 sm:pr-6 flex flex-col justify-between gap-4">
+                <div>
+                  <h4 class="font-display font-bold text-lg text-charcoal-grey group-hover:text-petrol-blue transition-colors duration-150">Smart Starter</h4>
+                  <p class="text-sm text-muted-ink mt-1.5 leading-relaxed">2 Smart Stands + custom NFC/QR review or booking setup.</p>
                 </div>
-                <span class="text-sm font-semibold text-petrol-blue inline-flex items-center gap-1">Configure pack →</span>
+                <span class="text-sm font-semibold text-petrol-blue">Configure pack →</span>
               </a>
-
-              <a href="quote-estimator.html?pack=venue" class="group rounded-lg bg-warm-white border border-greige p-6 flex flex-col justify-between gap-5 hover:border-petrol-blue hover:-translate-y-1 transition-transform duration-200">
-                <div class="flex flex-col gap-2">
-                  <h4 class="font-headline font-semibold text-lg text-charcoal-grey group-hover:text-petrol-blue transition-colors duration-150">Venue &amp; Hospitality</h4>
-                  <p class="text-sm text-muted-ink leading-relaxed">25 Branded Coasters + 2 Smart Stands for menus, orders, and reviews.</p>
+              <a href="quote-estimator.html?pack=venue" class="group py-6 sm:px-6 flex flex-col justify-between gap-4">
+                <div>
+                  <h4 class="font-display font-bold text-lg text-charcoal-grey group-hover:text-petrol-blue transition-colors duration-150">Venue &amp; Hospitality</h4>
+                  <p class="text-sm text-muted-ink mt-1.5 leading-relaxed">25 Branded Coasters + 2 Smart Stands for menus &amp; reviews.</p>
                 </div>
-                <span class="text-sm font-semibold text-petrol-blue inline-flex items-center gap-1">Configure pack →</span>
+                <span class="text-sm font-semibold text-petrol-blue">Configure pack →</span>
               </a>
-
-              <a href="quote-estimator.html?pack=loyalty" class="group rounded-lg bg-warm-white border border-greige p-6 flex flex-col justify-between gap-5 hover:border-petrol-blue hover:-translate-y-1 transition-transform duration-200">
-                <div class="flex flex-col gap-2">
-                  <h4 class="font-headline font-semibold text-lg text-charcoal-grey group-hover:text-petrol-blue transition-colors duration-150">Customer Loyalty Pilot</h4>
-                  <p class="text-sm text-muted-ink leading-relaxed">50 Smart Keychains + no-app loyalty card setup for repeat visits.</p>
+              <a href="quote-estimator.html?pack=loyalty" class="group py-6 sm:px-6 flex flex-col justify-between gap-4">
+                <div>
+                  <h4 class="font-display font-bold text-lg text-charcoal-grey group-hover:text-petrol-blue transition-colors duration-150">Customer Loyalty Pilot</h4>
+                  <p class="text-sm text-muted-ink mt-1.5 leading-relaxed">50 Smart Keychains + no-app loyalty card setup.</p>
                 </div>
-                <span class="text-sm font-semibold text-petrol-blue inline-flex items-center gap-1">Configure pack →</span>
+                <span class="text-sm font-semibold text-petrol-blue">Configure pack →</span>
               </a>
-
-              <a href="quote-estimator.html?pack=merch" class="group rounded-lg bg-warm-white border border-greige p-6 flex flex-col justify-between gap-5 hover:border-petrol-blue hover:-translate-y-1 transition-transform duration-200">
-                <div class="flex flex-col gap-2">
-                  <h4 class="font-headline font-semibold text-lg text-charcoal-grey group-hover:text-petrol-blue transition-colors duration-150">Brand Merchandise</h4>
-                  <p class="text-sm text-muted-ink leading-relaxed">Flexible mix of custom keychains, magnets, and coasters for events.</p>
+              <a href="quote-estimator.html?pack=merch" class="group py-6 sm:pl-6 flex flex-col justify-between gap-4">
+                <div>
+                  <h4 class="font-display font-bold text-lg text-charcoal-grey group-hover:text-petrol-blue transition-colors duration-150">Brand Merchandise</h4>
+                  <p class="text-sm text-muted-ink mt-1.5 leading-relaxed">Flexible mix of keychains, magnets, and coasters for events.</p>
                 </div>
-                <span class="text-sm font-semibold text-petrol-blue inline-flex items-center gap-1">Configure pack →</span>
+                <span class="text-sm font-semibold text-petrol-blue">Configure pack →</span>
               </a>
             </div>
           </div>
 
-          <!-- 20% FOR HOME LIFESTYLE SPOTLIGHT (With Real Smiling Couple!) -->
-          <div class="scroll-reveal rounded-xl bg-warm-white border border-greige overflow-hidden grid grid-cols-1 md:grid-cols-12 items-center">
-            <div class="md:col-span-5 h-64 md:h-full bg-light-beige overflow-hidden">
+          <!-- 20% FOR HOME LIFESTYLE FEATURE -->
+          <div class="scroll-reveal rounded-xl bg-light-beige border border-greige overflow-hidden grid grid-cols-1 md:grid-cols-12 items-center">
+            <div class="md:col-span-5 h-64 md:h-full overflow-hidden">
               <img src="assets/images/lifestyle-home.jpg" alt="Smiling couple relaxing in a sunlit Australian living room with personalised geometric coasters and a smart guest Wi-Fi stand" loading="lazy" width="1000" height="750" class="w-full h-full object-cover">
             </div>
             <div class="md:col-span-7 p-7 sm:p-10 flex flex-col gap-4">
-              <h3 class="font-headline font-bold text-2xl text-charcoal-grey">Designed for warm everyday living, too</h3>
+              <h3 class="font-display font-bold text-2xl sm:text-3xl text-charcoal-grey">Designed for warm everyday living, too</h3>
               <p class="text-base text-muted-ink leading-relaxed">
-                Alongside our business range, we craft small-batch personalised coasters, minimalist catch-all trays, smart guest Wi-Fi plaques, and thoughtful gifts for modern homes.
+                Alongside our business range, we craft small-batch personalised coasters, minimalist trays, smart guest Wi-Fi plaques, and custom gifts for modern homes.
               </p>
-              <div>
-                <a href="quote-estimator.html?product=coaster&audience=home" class="inline-flex items-center gap-2 text-sm font-semibold text-petrol-blue hover:text-petrol-blue-hover">
-                  Request a personal or gift order
-                  <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span>
-                </a>
-              </div>
-            </div>
-          </div>
-
-        </div>
-      </section>
-
-      <!-- 6. SMART SOLUTIONS (LIVING INTERACTIVE NFC TAP & NO-APP LOYALTY CARD) -->
-      <section id="smart-solutions" class="tech-dark-surface text-on-charcoal-grey py-16 sm:py-24">
-        <div class="max-w-6xl mx-auto px-5 sm:px-8 flex flex-col gap-14">
-
-          <div class="scroll-reveal max-w-2xl flex flex-col gap-3">
-            <h2 class="font-headline font-bold text-3xl sm:text-4xl tracking-tight text-warm-white text-balance">
-              Smart Solutions: NFC &amp; QR built for real business results
-            </h2>
-            <p class="text-base text-muted-on-dark leading-relaxed">
-              Separate the physical piece from the digital experience. Choose what happens when a customer taps or scans.
-            </p>
-          </div>
-
-          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
-            <div class="scroll-reveal rounded-lg bg-charcoal-surface/90 border border-warm-white/10 p-6 flex flex-col gap-2.5">
-              <span class="material-symbols-outlined text-2xl text-petrol-blue-soft" aria-hidden="true">rate_review</span>
-              <h3 class="font-headline font-semibold text-lg text-warm-white">Smart Reviews</h3>
-              <p class="text-sm text-muted-on-dark leading-relaxed">Make it effortless for happy clients to leave a genuine Google review at reception or checkout.</p>
-            </div>
-
-            <div class="scroll-reveal rounded-lg bg-charcoal-surface/90 border border-warm-white/10 p-6 flex flex-col gap-2.5">
-              <span class="material-symbols-outlined text-2xl text-petrol-blue-soft" aria-hidden="true">calendar_month</span>
-              <h3 class="font-headline font-semibold text-lg text-warm-white">Smart Menus &amp; Bookings</h3>
-              <p class="text-sm text-muted-on-dark leading-relaxed">Open digital menus, treatment lists, class timetables, or instant appointment booking pages.</p>
-            </div>
-
-            <div class="scroll-reveal rounded-lg bg-charcoal-surface/90 border border-warm-white/10 p-6 flex flex-col gap-2.5">
-              <span class="material-symbols-outlined text-2xl text-petrol-blue-soft" aria-hidden="true">loyalty</span>
-              <h3 class="font-headline font-semibold text-lg text-warm-white">Smart Loyalty (No App)</h3>
-              <p class="text-sm text-muted-on-dark leading-relaxed">Keychain stamp cards with zero app downloads and zero personal data forms. Privacy-first by design.</p>
-            </div>
-
-            <div class="scroll-reveal rounded-lg bg-charcoal-surface/90 border border-warm-white/10 p-6 flex flex-col gap-2.5">
-              <span class="material-symbols-outlined text-2xl text-petrol-blue-soft" aria-hidden="true">local_offer</span>
-              <h3 class="font-headline font-semibold text-lg text-warm-white">Smart Promotions</h3>
-              <p class="text-sm text-muted-on-dark leading-relaxed">Share seasonal offers, member discounts, or event sign-ups straight from counters and merch.</p>
-            </div>
-
-            <div class="scroll-reveal rounded-lg bg-charcoal-surface/90 border border-warm-white/10 p-6 flex flex-col gap-2.5">
-              <span class="material-symbols-outlined text-2xl text-petrol-blue-soft" aria-hidden="true">wifi</span>
-              <h3 class="font-headline font-semibold text-lg text-warm-white">Smart Links &amp; Wi-Fi</h3>
-              <p class="text-sm text-muted-on-dark leading-relaxed">Route taps to social profiles, guest Wi-Fi access, or a branded link hub.</p>
-            </div>
-
-            <div class="scroll-reveal rounded-lg bg-charcoal-surface/90 border border-warm-white/10 p-6 flex flex-col gap-2.5">
-              <span class="material-symbols-outlined text-2xl text-petrol-blue-soft" aria-hidden="true">badge</span>
-              <h3 class="font-headline font-semibold text-lg text-warm-white">Smart Connect</h3>
-              <p class="text-sm text-muted-on-dark leading-relaxed">Professional tap-to-save contact cards for founders, studios, trades, and teams.</p>
-            </div>
-          </div>
-
-          <!-- INTERACTIVE DEMO WORKSPACE -->
-          <div id="loyalty-demo" class="scroll-reveal rounded-xl bg-charcoal-surface border border-warm-white/15 p-6 sm:p-10 flex flex-col gap-8">
-            <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-5 border-b border-warm-white/10 pb-6">
-              <div class="flex flex-col gap-1.5">
-                <h3 class="font-headline font-bold text-2xl text-warm-white">Interactive Smart Preview</h3>
-                <p class="text-sm text-muted-on-dark">Simulate a live NFC tap and test how our privacy-first No-App Loyalty pilot works.</p>
-              </div>
-
-              <div id="demo-tablist" role="tablist" aria-label="Choose interactive demo" class="inline-flex self-start p-1 rounded-md bg-charcoal-grey border border-warm-white/15">
-                <button type="button" role="tab" id="demo-tab-loyalty" aria-selected="true" tabindex="0" data-demo="loyalty" class="demo-tab accessible-tab px-4 py-2.5 rounded-sm text-sm font-semibold bg-petrol-blue text-on-petrol-blue transition-colors duration-150">
-                  No-App Loyalty Card
-                </button>
-                <button type="button" role="tab" id="demo-tab-tap" aria-selected="false" tabindex="-1" data-demo="tap" class="demo-tab accessible-tab px-4 py-2.5 rounded-sm text-sm font-semibold text-muted-on-dark hover:text-warm-white transition-colors duration-150">
-                  Tap &amp; Scan Actions
-                </button>
-              </div>
-            </div>
-
-            <!-- DEMO PANEL A: NO-APP LOYALTY CARD -->
-            <div id="demo-panel-loyalty" role="tabpanel" aria-labelledby="demo-tab-loyalty" class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-              <div class="lg:col-span-6 flex flex-col gap-6">
-                <div class="flex flex-col gap-2">
-                  <h4 class="font-headline font-semibold text-xl text-warm-white">
-                    Loyalty powered by a keychain. Zero apps. Zero private data.
-                  </h4>
-                  <p class="text-sm text-muted-on-dark leading-relaxed">
-                    Each customer receives a branded keychain with a unique private link. At most, it shows their first name. No email, no password, and no app download. Only authorised staff can add a check or redeem a reward.
-                  </p>
-                </div>
-
-                <div class="flex flex-col gap-2.5">
-                  <span class="text-xs font-semibold uppercase tracking-wider text-muted-on-dark">1. Customisable per business</span>
-                  <div class="flex flex-wrap gap-2">
-                    <button type="button" data-brand-preset="studio" class="brand-preset-btn px-3.5 py-2 rounded-md text-xs font-semibold bg-petrol-blue text-on-petrol-blue border border-petrol-blue transition-colors duration-150">
-                      Kora Wellness Studio
-                    </button>
-                    <button type="button" data-brand-preset="brewery" class="brand-preset-btn px-3.5 py-2 rounded-md text-xs font-semibold bg-charcoal-grey text-muted-on-dark border border-warm-white/15 hover:text-warm-white transition-colors duration-150">
-                      Port Craft Brewery
-                    </button>
-                    <button type="button" data-brand-preset="barber" class="brand-preset-btn px-3.5 py-2 rounded-md text-xs font-semibold bg-charcoal-grey text-muted-on-dark border border-warm-white/15 hover:text-warm-white transition-colors duration-150">
-                      Northside Barbers
-                    </button>
-                  </div>
-                </div>
-
-                <div class="flex flex-col gap-2.5">
-                  <span class="text-xs font-semibold uppercase tracking-wider text-muted-on-dark">2. Try Customer View vs Authorised Staff Mode</span>
-                  <div class="flex flex-wrap items-center gap-3">
-                    <div class="inline-flex p-1 rounded-md bg-charcoal-grey border border-warm-white/15">
-                      <button type="button" id="role-customer-btn" aria-pressed="true" class="px-3.5 py-2 rounded-sm text-xs font-semibold bg-warm-white text-charcoal-grey transition-colors duration-150">
-                        Customer View
-                      </button>
-                      <button type="button" id="role-staff-btn" aria-pressed="false" class="px-3.5 py-2 rounded-sm text-xs font-semibold text-muted-on-dark hover:text-warm-white transition-colors duration-150">
-                        Staff Device
-                      </button>
-                    </div>
-                    <button type="button" id="simulate-tap-btn" class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-md bg-petrol-blue/25 border border-petrol-blue-soft/40 text-petrol-blue-soft text-xs font-semibold hover:bg-petrol-blue hover:text-white transition-colors duration-150">
-                      <span class="material-symbols-outlined text-base" aria-hidden="true">contactless</span>
-                      Simulate NFC Tap
-                    </button>
-                  </div>
-                  <p id="role-helper-text" class="text-xs text-muted-on-dark">
-                    Customer taps their keychain to check progress. Scanning alone never adds a stamp.
-                  </p>
-                </div>
-              </div>
-
-              <div class="lg:col-span-6 flex justify-center">
-                <div class="w-full max-w-sm rounded-xl bg-charcoal-grey border border-warm-white/15 p-3.5 shadow-2xl">
-                  <div class="loyalty-card-shell rounded-lg bg-warm-white text-charcoal-grey p-5 flex flex-col gap-5">
-                    <span id="loyalty-tap-wave" class="loyalty-tap-wave" aria-hidden="true"></span>
-
-                    <div class="flex items-center justify-between gap-2 border-b border-greige pb-3.5">
-                      <div>
-                        <p id="loyalty-brand-name" class="font-headline font-bold text-base text-charcoal-grey">Kora Wellness Studio</p>
-                        <p id="loyalty-card-member" class="text-xs text-muted-ink">Member: Alex · Keychain #K8M4</p>
-                      </div>
-                      <span id="loyalty-mode-pill" class="px-2.5 py-1 rounded-full bg-light-beige border border-greige text-[11px] font-semibold text-charcoal-grey">
-                        Read-Only
-                      </span>
-                    </div>
-
-                    <div id="loyalty-card-banner" class="rounded-md bg-petrol-blue text-on-petrol-blue p-4 flex flex-col gap-1 transition-colors duration-200">
-                      <span class="text-[11px] font-semibold uppercase tracking-wider opacity-85">Active Reward</span>
-                      <p id="loyalty-reward-text" class="font-headline font-bold text-lg">5 sessions → 6th visit 50% off</p>
-                    </div>
-
-                    <div class="flex flex-col gap-2.5">
-                      <div class="flex items-center justify-between text-xs font-semibold">
-                        <span class="text-muted-ink">Progress</span>
-                        <span id="loyalty-count-label" class="text-petrol-blue tabular-nums">4 of 5 checks</span>
-                      </div>
-                      <div id="loyalty-stamps-grid" class="grid grid-cols-5 gap-2.5"></div>
-                    </div>
-
-                    <div id="loyalty-customer-footer" class="rounded-md bg-light-beige border border-greige p-3 text-xs text-muted-ink flex items-center gap-2">
-                      <span class="material-symbols-outlined text-base text-petrol-blue shrink-0" aria-hidden="true">shield</span>
-                      <span>No email or password stored. Present your keychain at reception to collect a check.</span>
-                    </div>
-
-                    <div id="loyalty-staff-controls" hidden class="flex flex-col gap-2.5 pt-1 border-t border-greige">
-                      <div class="flex items-center justify-between text-[11px] font-semibold text-petrol-blue">
-                        <span>Authorised Staff Session Active</span>
-                        <span id="loyalty-audit-log" class="text-muted-ink tabular-nums">Ready to validate</span>
-                      </div>
-                      <div class="grid grid-cols-2 gap-2.5">
-                        <button type="button" id="staff-add-check-btn" class="py-2.5 px-3 rounded-md bg-petrol-blue text-on-petrol-blue text-xs font-semibold hover:bg-petrol-blue-hover transition-colors duration-150">
-                          +1 Check
-                        </button>
-                        <button type="button" id="staff-redeem-btn" class="py-2.5 px-3 rounded-md bg-light-beige border border-greige text-charcoal-grey text-xs font-semibold hover:border-petrol-blue transition-colors duration-150">
-                          Redeem Reward
-                        </button>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <!-- DEMO PANEL B: TAP & SCAN DESTINATIONS -->
-            <div id="demo-panel-tap" role="tabpanel" aria-labelledby="demo-tab-tap" hidden class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-              <div class="lg:col-span-6 flex flex-col gap-5">
-                <h4 class="font-headline font-semibold text-xl text-warm-white">
-                  Choose any destination for your stands, cards, or coasters
-                </h4>
-                <p class="text-sm text-muted-on-dark leading-relaxed">
-                  Select an industry scenario to preview what opens instantly on your customer's screen:
-                </p>
-                <div class="flex flex-wrap gap-2.5">
-                  <button type="button" data-tap-case="reviews" class="tap-case-btn px-4 py-2.5 rounded-md text-sm font-semibold bg-petrol-blue text-on-petrol-blue border border-petrol-blue transition-colors duration-150">
-                    Google Reviews
-                  </button>
-                  <button type="button" data-tap-case="booking" class="tap-case-btn px-4 py-2.5 rounded-md text-sm font-semibold bg-charcoal-grey text-muted-on-dark border border-warm-white/15 hover:text-warm-white transition-colors duration-150">
-                    Bookings &amp; Services
-                  </button>
-                  <button type="button" data-tap-case="menu" class="tap-case-btn px-4 py-2.5 rounded-md text-sm font-semibold bg-charcoal-grey text-muted-on-dark border border-warm-white/15 hover:text-warm-white transition-colors duration-150">
-                    Venue Menu
-                  </button>
-                  <button type="button" data-tap-case="contact" class="tap-case-btn px-4 py-2.5 rounded-md text-sm font-semibold bg-charcoal-grey text-muted-on-dark border border-warm-white/15 hover:text-warm-white transition-colors duration-150">
-                    Smart Business Card
-                  </button>
-                </div>
-              </div>
-
-              <div class="lg:col-span-6 flex justify-center">
-                <div class="w-full max-w-sm rounded-xl bg-charcoal-grey border border-warm-white/15 p-3.5 shadow-2xl">
-                  <div id="tap-card-body" class="rounded-lg bg-warm-white text-charcoal-grey p-5 flex flex-col gap-5 min-h-[290px] justify-between">
-                    <div class="flex items-center justify-between border-b border-greige pb-3">
-                      <span class="text-xs font-semibold text-muted-ink tabular-nums">9:41 AM</span>
-                      <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-petrol-blue-soft text-on-petrol-blue-soft text-xs font-semibold">
-                        <span class="material-symbols-outlined text-sm" aria-hidden="true">contactless</span>
-                        Tap / QR Ready
-                      </span>
-                    </div>
-
-                    <div class="flex flex-col gap-2">
-                      <span id="tap-eyebrow" class="text-xs font-semibold uppercase tracking-wider text-petrol-blue">Google Review</span>
-                      <h5 id="tap-title" class="font-headline font-bold text-xl text-charcoal-grey">Adelaide Local Business</h5>
-                      <p id="tap-desc" class="text-sm text-muted-ink leading-relaxed">Thank you for visiting. Share your honest experience on Google Maps in seconds.</p>
-                    </div>
-
-                    <div id="tap-box" class="rounded-md bg-light-beige border border-greige p-4 text-center text-xs font-semibold text-charcoal-grey">
-                      Direct link to your official Google Review form
-                    </div>
-
-                    <a href="quote-estimator.html?product=stand" id="tap-cta" class="w-full py-2.5 px-4 rounded-md bg-petrol-blue text-on-petrol-blue text-sm font-semibold text-center hover:bg-petrol-blue-hover transition-colors duration-150">
-                      Leave a Google Review
-                    </a>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- STATIC VS DYNAMIC NFC -->
-          <div class="scroll-reveal grid grid-cols-1 md:grid-cols-2 gap-6">
-            <div class="rounded-lg bg-charcoal-surface/80 border border-warm-white/15 p-6 flex flex-col gap-2.5">
-              <h3 class="font-headline font-semibold text-lg text-warm-white">Static NFC + QR</h3>
-              <p class="text-sm text-muted-on-dark leading-relaxed">
-                Points straight to your fixed URL (website, review link, or social profile). One-off setup with zero ongoing service fees.
-              </p>
-            </div>
-            <div class="rounded-lg bg-charcoal-surface/80 border border-petrol-blue p-6 flex flex-col gap-2.5">
-              <h3 class="font-headline font-semibold text-lg text-warm-white">Dynamic NFC &amp; Loyalty Pilot</h3>
-              <p class="text-sm text-muted-on-dark leading-relaxed">
-                Update menus, promotions, or destinations anytime without reprinting products, or pilot our no-app staff-validated loyalty system.
-              </p>
-            </div>
-          </div>
-
-        </div>
-      </section>
-
-      <!-- 7. CUSTOM PROJECTS -->
-      <section id="custom-projects" class="py-16 sm:py-24">
-        <div class="max-w-6xl mx-auto px-5 sm:px-8">
-          <div class="scroll-reveal rounded-xl bg-light-beige border border-greige p-8 sm:p-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-            <div class="lg:col-span-8 flex flex-col gap-4">
-              <h2 class="font-headline font-bold text-3xl sm:text-4xl tracking-tight text-charcoal-grey text-balance">
-                Have a custom shape or special event in mind?
-              </h2>
-              <p class="text-base text-muted-ink max-w-2xl leading-relaxed">
-                From bespoke silhouettes and branded launch giveaways to unique smart displays outside our standard catalogue, share your logo or idea and we will confirm feasibility and pricing.
-              </p>
-            </div>
-            <div class="lg:col-span-4 flex lg:justify-end">
-              <a href="quote-estimator.html?product=custom" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-4 rounded-md bg-petrol-blue text-on-petrol-blue text-base font-semibold hover:bg-petrol-blue-hover transition-colors duration-150">
-                Start a Custom Project
-                <span class="material-symbols-outlined text-lg" aria-hidden="true">arrow_forward</span>
+              <a href="quote-estimator.html?product=coaster&audience=home" class="inline-flex items-center gap-2 text-sm font-semibold text-petrol-blue hover:text-petrol-blue-hover w-fit">
+                Request a personal or gift order →
               </a>
             </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- 7. CUSTOM PROJECTS CTA -->
+      <section id="custom-projects" class="py-16 sm:py-20 bg-light-beige border-t border-greige">
+        <div class="max-w-6xl mx-auto px-5 sm:px-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-8 flex flex-col gap-3">
+            <h2 class="font-display font-bold text-3xl sm:text-4xl tracking-[-0.025em] text-charcoal-grey text-balance">
+              Have a custom shape or special event in mind?
+            </h2>
+            <p class="text-base text-muted-ink max-w-2xl leading-relaxed">
+              Share your logo, sketch, or idea for pieces outside our standard catalogue. We confirm feasibility, pricing, and digital proof before printing.
+            </p>
+          </div>
+          <div class="lg:col-span-4 flex lg:justify-end">
+            <a href="quote-estimator.html?product=custom" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-4 rounded-md bg-charcoal-grey text-warm-white text-base font-semibold hover:bg-petrol-blue transition-colors duration-150">
+              Start a Custom Project
+              <span class="material-symbols-outlined text-lg" aria-hidden="true">arrow_forward</span>
+            </a>
           </div>
         </div>
       </section>
@@ -943,7 +958,7 @@
     </main>
 
     <!-- 8. CLEAN AUSTRALIAN B2B FOOTER -->
-    <footer id="contact" class="bg-charcoal-grey text-on-charcoal-grey border-t border-warm-white/10 py-14 sm:py-16">
+    <footer id="contact" class="bg-obsidian text-on-charcoal-grey border-t border-warm-white/10 py-14 sm:py-16">
       <div class="max-w-6xl mx-auto px-5 sm:px-8 flex flex-col gap-10">
         <div class="grid grid-cols-1 md:grid-cols-12 gap-10">
           <div class="md:col-span-5 flex flex-col gap-4">
@@ -951,16 +966,16 @@
               <svg width="34" height="34" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
                 <path d="M22 9.5C19.8 7.5 16.8 6.5 13.5 7C8.2 7.8 4.5 12.6 5.3 18C6.1 23.4 10.9 27.2 16.3 26.5C18.9 26.2 21.1 24.9 22.7 23" stroke="#FAF8F5" stroke-width="2.75" stroke-linecap="round"/>
                 <path d="M25.5 12.5C23.8 10.9 21.5 10 19 10.3C14.8 10.8 11.8 14.6 12.3 18.8C12.8 23 16.6 26 20.8 25.5C23.2 25.2 25.2 24 26.5 22.2" stroke="#FAF8F5" stroke-width="2.75" stroke-linecap="round"/>
-                <path d="M27.5 15.2C28.8 16.8 28.8 19.2 27.5 20.8" stroke="#DEF4FF" stroke-width="2.25" stroke-linecap="round"/>
+                <path d="M27.5 15.2C28.8 16.8 28.8 19.2 27.5 20.8" stroke="#67C3DE" stroke-width="2.25" stroke-linecap="round"/>
                 <circle cx="24" cy="18" r="2.75" fill="#1B5E73"/>
               </svg>
-              <span class="font-headline font-bold text-base tracking-wider uppercase text-warm-white">C&amp;C MAKERS</span>
+              <span class="font-headline font-bold text-base tracking-tight uppercase text-warm-white">C&amp;C MAKERS · Create &amp; Connect</span>
             </a>
             <p class="text-sm text-muted-on-dark max-w-sm leading-relaxed">
-              Custom products and smart NFC/QR experiences crafted in Adelaide, South Australia.
+              Bespoke physical products and smart NFC/QR experiences crafted in Adelaide, South Australia.
             </p>
             <div class="flex items-center gap-2 text-sm text-muted-on-dark">
-              <span class="material-symbols-outlined text-lg text-petrol-blue-soft" aria-hidden="true">location_on</span>
+              <span class="material-symbols-outlined text-lg text-petrol-cyan" aria-hidden="true">location_on</span>
               <span>Adelaide, South Australia · Local Pickup &amp; Australia Post</span>
             </div>
           </div>
@@ -968,22 +983,22 @@
           <div class="md:col-span-3 flex flex-col gap-3">
             <h4 class="text-xs font-semibold uppercase tracking-wider text-muted-on-dark">Navigate</h4>
             <ul class="flex flex-col gap-2.5 text-sm">
-              <li><a href="#experiences" class="text-on-charcoal-grey hover:text-petrol-blue-soft transition-colors duration-150">Real-World Experiences</a></li>
-              <li><a href="#products" class="text-on-charcoal-grey hover:text-petrol-blue-soft transition-colors duration-150">Products &amp; Packages</a></li>
-              <li><a href="#smart-solutions" class="text-on-charcoal-grey hover:text-petrol-blue-soft transition-colors duration-150">Smart Solutions</a></li>
-              <li><a href="#loyalty-demo" class="text-on-charcoal-grey hover:text-petrol-blue-soft transition-colors duration-150">No-App Loyalty Demo</a></li>
-              <li><a href="quote-estimator.html" class="text-on-charcoal-grey hover:text-petrol-blue-soft transition-colors duration-150">Get a Quote</a></li>
+              <li><a href="#create-connect" class="text-on-charcoal-grey hover:text-petrol-cyan transition-colors duration-150">Create &amp; Connect</a></li>
+              <li><a href="#experiences" class="text-on-charcoal-grey hover:text-petrol-cyan transition-colors duration-150">Real-World Experiences</a></li>
+              <li><a href="#smart-lab" class="text-on-charcoal-grey hover:text-petrol-cyan transition-colors duration-150">Interactive Smart Lab</a></li>
+              <li><a href="#products" class="text-on-charcoal-grey hover:text-petrol-cyan transition-colors duration-150">Products &amp; Bundles</a></li>
+              <li><a href="quote-estimator.html" class="text-on-charcoal-grey hover:text-petrol-cyan transition-colors duration-150">Get a Quote</a></li>
             </ul>
           </div>
 
           <div class="md:col-span-4 flex flex-col gap-3">
             <h4 class="text-xs font-semibold uppercase tracking-wider text-muted-on-dark">Direct Contact</h4>
-            <a href="mailto:hello@ccmakers.com.au" class="inline-flex items-center gap-2 text-sm font-semibold text-warm-white hover:text-petrol-blue-soft transition-colors duration-150">
-              <span class="material-symbols-outlined text-base text-petrol-blue-soft" aria-hidden="true">mail</span>
+            <a href="mailto:hello@ccmakers.com.au" class="inline-flex items-center gap-2 text-sm font-semibold text-warm-white hover:text-petrol-cyan transition-colors duration-150">
+              <span class="material-symbols-outlined text-base text-petrol-cyan" aria-hidden="true">mail</span>
               hello@ccmakers.com.au
             </a>
-            <a href="tel:+61412345678" class="inline-flex items-center gap-2 text-sm font-semibold text-warm-white hover:text-petrol-blue-soft transition-colors duration-150 tabular-nums">
-              <span class="material-symbols-outlined text-base text-petrol-blue-soft" aria-hidden="true">call</span>
+            <a href="tel:+61412345678" class="inline-flex items-center gap-2 text-sm font-semibold text-warm-white hover:text-petrol-cyan transition-colors duration-150 tabular-nums">
+              <span class="material-symbols-outlined text-base text-petrol-cyan" aria-hidden="true">call</span>
               Phone / SMS: 0412 345 678
             </a>
             <a href="#contact" class="inline-flex items-center gap-2 text-sm text-muted-on-dark hover:text-warm-white transition-colors duration-150">
@@ -991,7 +1006,7 @@
               Instagram: @ccmakers.adelaide
             </a>
             <div class="pt-2">
-              <a href="quote-estimator.html" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-md bg-charcoal-surface border border-warm-white/20 text-warm-white text-sm font-semibold hover:border-petrol-blue-soft hover:text-petrol-blue-soft transition-colors duration-150">
+              <a href="quote-estimator.html" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-md bg-obsidian-panel border border-warm-white/15 text-warm-white text-sm font-semibold hover:border-petrol-cyan hover:text-petrol-cyan transition-colors duration-150">
                 <span class="material-symbols-outlined text-base" aria-hidden="true">chat</span>
                 Quick Chat on WhatsApp Business
               </a>
@@ -1000,7 +1015,7 @@
         </div>
 
         <div class="pt-6 border-t border-warm-white/10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-muted-on-dark">
-          <span class="tabular-nums">© 2026 C&amp;C Makers · Adelaide, SA · ABN pending · Indicative AUD pricing</span>
+          <span class="tabular-nums">© 2026 C&amp;C Makers (Create &amp; Connect) · Adelaide, SA · ABN pending · Indicative AUD pricing</span>
           <div class="flex items-center gap-6">
             <a href="#contact" class="hover:text-warm-white transition-colors duration-150">Privacy Policy</a>
             <a href="#contact" class="hover:text-warm-white transition-colors duration-150">Custom Order Terms</a>
@@ -1040,7 +1055,7 @@
         });
       });
 
-      // 2. Scroll Reveal Fallback (only when CSS scroll-driven view() unsupported)
+      // 2. Scroll Reveal Fallback
       if (!CSS.supports('(animation-timeline: view()) and (animation-range: entry)') && !reducedMotion) {
         const revealEls = document.querySelectorAll('.scroll-reveal');
         revealEls.forEach((el) => el.classList.add('js-reveal-pending'));
@@ -1056,40 +1071,12 @@
         revealEls.forEach((el) => observer.observe(el));
       }
 
-      // 3. LIVING REAL-PEOPLE EXPERIENCE REEL
+      // 3. HERO LIVING REAL-PEOPLE REEL
       const REEL_CHAPTERS = [
-        {
-          icon: 'sports_bar',
-          kicker: 'NFC Tap · Craft Brewery Table',
-          title: 'Tap List & Tasting Menu Opened',
-          sub: 'One tap on the coaster · No app required',
-          beaconLeft: '49%',
-          beaconTop: '79%'
-        },
-        {
-          icon: 'rate_review',
-          kicker: 'Tap or Scan · Studio Reception',
-          title: 'Google Review Form Opened',
-          sub: 'Invite genuine feedback right at checkout',
-          beaconLeft: '61%',
-          beaconTop: '52%'
-        },
-        {
-          icon: 'loyalty',
-          kicker: 'Staff Tap · Keychain Loyalty',
-          title: '4 of 5 Checks Verified',
-          sub: 'Privacy-first · Zero apps, zero email forms',
-          beaconLeft: '52%',
-          beaconTop: '71%'
-        },
-        {
-          icon: 'badge',
-          kicker: 'NFC Tap · Smart Business Card',
-          title: 'Contact & Portfolio Saved',
-          sub: 'Reusable matte card with backup QR code',
-          beaconLeft: '56%',
-          beaconTop: '60%'
-        }
+        { icon: 'sports_bar', kicker: 'NFC Tap · Craft Brewery Table', title: 'Tap List & Tasting Menu Opened', sub: 'One tap on the coaster · No app required', beaconLeft: '49%', beaconTop: '79%' },
+        { icon: 'rate_review', kicker: 'Tap or Scan · Studio Reception', title: 'Google Review Form Opened', sub: 'Invite genuine feedback right at checkout', beaconLeft: '61%', beaconTop: '52%' },
+        { icon: 'loyalty', kicker: 'Staff Tap · Keychain Loyalty', title: '4 of 5 Checks Verified', sub: 'Privacy-first · Zero apps, zero email forms', beaconLeft: '52%', beaconTop: '71%' },
+        { icon: 'badge', kicker: 'NFC Tap · Smart Business Card', title: 'Contact & Portfolio Saved', sub: 'Reusable matte card with backup QR code', beaconLeft: '56%', beaconTop: '60%' }
       ];
 
       const reelEl = document.getElementById('hero-reel');
@@ -1109,10 +1096,7 @@
         reelIndex = nextIdx;
         const ch = REEL_CHAPTERS[reelIndex];
 
-        reelSlides.forEach((slide, i) => {
-          slide.classList.toggle('is-active', i === reelIndex);
-        });
-
+        reelSlides.forEach((slide, i) => slide.classList.toggle('is-active', i === reelIndex));
         reelBtns.forEach((btn, i) => {
           const active = i === reelIndex;
           btn.setAttribute('aria-current', String(active));
@@ -1149,9 +1133,7 @@
       function scheduleReel() {
         clearInterval(reelTimer);
         if (reelPaused) return;
-        reelTimer = setInterval(() => {
-          renderReelChapter((reelIndex + 1) % REEL_CHAPTERS.length);
-        }, 5000);
+        reelTimer = setInterval(() => renderReelChapter((reelIndex + 1) % REEL_CHAPTERS.length), 5000);
       }
 
       function syncPauseUI() {
@@ -1166,17 +1148,271 @@
         scheduleReel();
       });
 
-      reelBtns.forEach((btn) => {
-        btn.addEventListener('click', () => {
-          renderReelChapter(Number(btn.dataset.reelJump));
-          scheduleReel();
-        });
-      });
+      reelBtns.forEach((btn) => btn.addEventListener('click', () => {
+        renderReelChapter(Number(btn.dataset.reelJump));
+        scheduleReel();
+      }));
 
       syncPauseUI();
       scheduleReel();
 
-      // 4. Catalog Filter (Applies view-transition-name ONLY during active transition & cleans up!)
+      // 4. BESPOKE HARDWARE LAB (Physical Keychain Tap + Titanium Smartphone!)
+      const demoTabs = Array.from(document.querySelectorAll('.lab-seg-btn'));
+      const demoPanels = {
+        loyalty: document.getElementById('demo-panel-loyalty'),
+        tap: document.getElementById('demo-panel-tap')
+      };
+
+      function activateDemoTab(tab) {
+        const key = tab.dataset.demo;
+        demoTabs.forEach((t) => {
+          const active = t === tab;
+          t.setAttribute('aria-selected', String(active));
+          t.tabIndex = active ? 0 : -1;
+          t.classList.toggle('text-warm-white', active);
+          t.classList.toggle('text-muted-on-dark', !active);
+        });
+        Object.entries(demoPanels).forEach(([k, panel]) => {
+          panel.hidden = k !== key;
+        });
+      }
+
+      demoTabs.forEach((tab, idx) => {
+        tab.addEventListener('click', () => activateDemoTab(tab));
+        tab.addEventListener('keydown', (e) => {
+          if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+            e.preventDefault();
+            const next = (idx + 1) % demoTabs.length;
+            demoTabs[next].focus();
+            activateDemoTab(demoTabs[next]);
+          }
+        });
+      });
+
+      const BRAND_PRESETS = {
+        studio: {
+          name: 'Kora Wellness Studio',
+          member: 'Alex · Tag #K8M4',
+          code: '#K8M4',
+          reward: '5 sessions → 6th visit 50% off',
+          goal: 5,
+          count: 4,
+          bannerBg: '#1B5E73',
+          warmStone: false,
+          emblemSvg: '<svg width="44" height="44" viewBox="0 0 44 44" fill="none"><polygon points="22,6 37,34 7,34" stroke="#67C3DE" stroke-width="3" stroke-linejoin="round"/><polygon points="22,16 30,30 14,30" stroke="#67C3DE" stroke-width="2.2" stroke-linejoin="round"/></svg>'
+        },
+        brewery: {
+          name: 'Port Craft Brewery',
+          member: 'Sam · Tag #P3R9',
+          code: '#P3R9',
+          reward: '6 tastings → Free paddle or pint',
+          goal: 6,
+          count: 4,
+          bannerBg: '#181B1F',
+          warmStone: true,
+          emblemSvg: '<svg width="44" height="44" viewBox="0 0 44 44" fill="none"><circle cx="22" cy="22" r="15" stroke="#181B1F" stroke-width="3"/><circle cx="22" cy="22" r="8" stroke="#1B5E73" stroke-width="2.6"/><circle cx="22" cy="22" r="2.5" fill="#1B5E73"/></svg>'
+        },
+        barber: {
+          name: 'Northside Barbers',
+          member: 'Jordan · Tag #N5T2',
+          code: '#N5T2',
+          reward: '5 cuts → Complimentary grooming kit',
+          goal: 5,
+          count: 3,
+          bannerBg: '#1B5E73',
+          warmStone: false,
+          emblemSvg: '<svg width="44" height="44" viewBox="0 0 44 44" fill="none"><rect x="9" y="9" width="26" height="26" rx="4" stroke="#67C3DE" stroke-width="2.8" transform="rotate(45 22 22)"/><rect x="15" y="15" width="14" height="14" rx="2" stroke="#FAF8F5" stroke-width="2.2" transform="rotate(45 22 22)"/></svg>'
+        }
+      };
+
+      let activePresetKey = 'studio';
+      let currentChecks = BRAND_PRESETS.studio.count;
+      let staffMode = false;
+
+      const elBrandName = document.getElementById('loyalty-brand-name');
+      const elMember = document.getElementById('loyalty-card-member');
+      const elReward = document.getElementById('loyalty-reward-text');
+      const elBanner = document.getElementById('loyalty-card-banner');
+      const elCountLabel = document.getElementById('loyalty-count-label');
+      const elStampsGrid = document.getElementById('loyalty-stamps-grid');
+      const elModePill = document.getElementById('loyalty-mode-pill');
+      const elCustomerFooter = document.getElementById('loyalty-customer-footer');
+      const elStaffControls = document.getElementById('loyalty-staff-controls');
+      const elRoleHelper = document.getElementById('role-helper-text');
+      const elAuditLog = document.getElementById('loyalty-audit-log');
+      const elEmWave = document.getElementById('em-wave-ring');
+      const elNfcPill = document.getElementById('nfc-system-pill');
+      const elNfcBannerMsg = document.getElementById('nfc-banner-msg');
+      const elKeychainBtn = document.getElementById('physical-keychain-btn');
+      const elKeychainBody = document.getElementById('physical-keychain-body');
+      const elKeychainEmblem = document.getElementById('keychain-emblem');
+      const elKeychainCode = document.getElementById('keychain-code');
+
+      function runPhysicalTapFeedback(bannerText) {
+        if (!reducedMotion) {
+          elKeychainBtn?.classList.remove('is-tapping');
+          void elKeychainBtn?.offsetWidth;
+          elKeychainBtn?.classList.add('is-tapping');
+
+          setTimeout(() => {
+            elEmWave?.classList.remove('is-bursting');
+            void elEmWave?.offsetWidth;
+            elEmWave?.classList.add('is-bursting');
+
+            if (elNfcPill) {
+              elNfcBannerMsg.textContent = bannerText;
+              elNfcPill.classList.remove('is-showing');
+              void elNfcPill.offsetWidth;
+              elNfcPill.classList.add('is-showing');
+            }
+          }, 260);
+        }
+      }
+
+      function renderLoyaltyCard(popIndex = -1) {
+        const preset = BRAND_PRESETS[activePresetKey];
+        elBrandName.textContent = preset.name;
+        elMember.textContent = preset.member;
+        elReward.textContent = preset.reward;
+        elBanner.style.backgroundColor = preset.bannerBg;
+        elKeychainCode.textContent = preset.code;
+        elKeychainEmblem.innerHTML = preset.emblemSvg;
+        elKeychainBody.classList.toggle('is-warm-stone', preset.warmStone);
+        elKeychainCode.parentElement.className = preset.warmStone
+          ? 'w-full flex items-center justify-between text-[10px] font-semibold tracking-wider text-charcoal-grey tabular-nums'
+          : 'w-full flex items-center justify-between text-[10px] font-semibold tracking-wider text-petrol-cyan tabular-nums';
+
+        const isComplete = currentChecks >= preset.goal;
+        elCountLabel.textContent = isComplete
+          ? `${preset.goal} of ${preset.goal} checks · Unlocked`
+          : `${currentChecks} of ${preset.goal} checks`;
+
+        elStampsGrid.style.gridTemplateColumns = `repeat(${preset.goal}, minmax(0, 1fr))`;
+        elStampsGrid.innerHTML = '';
+        for (let i = 1; i <= preset.goal; i++) {
+          const filled = i <= currentChecks;
+          const slot = document.createElement('div');
+          slot.className = filled
+            ? `h-10 rounded-lg bg-charcoal-grey text-petrol-cyan flex items-center justify-center font-bold text-sm shadow-sm${i === popIndex ? ' stamp-pop' : ''}`
+            : 'h-10 rounded-lg bg-light-beige border border-greige text-muted-ink flex items-center justify-center text-xs font-semibold tabular-nums';
+          slot.textContent = filled ? '✓' : String(i);
+          elStampsGrid.appendChild(slot);
+        }
+
+        elModePill.textContent = staffMode ? 'Staff Mode' : 'Read-Only';
+        elModePill.className = staffMode
+          ? 'px-2.5 py-1 rounded-full bg-petrol-blue text-on-petrol-blue text-[11px] font-semibold'
+          : 'px-2.5 py-1 rounded-full bg-light-beige text-[11px] font-semibold text-charcoal-grey';
+
+        elCustomerFooter.hidden = staffMode;
+        elStaffControls.hidden = !staffMode;
+      }
+
+      document.querySelectorAll('.brand-preset-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          activePresetKey = btn.dataset.brandPreset;
+          currentChecks = BRAND_PRESETS[activePresetKey].count;
+          document.querySelectorAll('.brand-preset-btn').forEach((b) => {
+            const active = b === btn;
+            b.className = active
+              ? 'brand-preset-btn px-4 py-2.5 rounded-md text-xs font-semibold bg-warm-white text-charcoal-grey transition-colors duration-150'
+              : 'brand-preset-btn px-4 py-2.5 rounded-md text-xs font-semibold bg-obsidian-panel text-muted-on-dark border border-warm-white/12 hover:text-warm-white transition-colors duration-150';
+          });
+          elAuditLog.textContent = 'Ready to tap';
+          renderLoyaltyCard();
+        });
+      });
+
+      const roleCustBtn = document.getElementById('role-customer-btn');
+      const roleStaffBtn = document.getElementById('role-staff-btn');
+
+      function setRoleMode(isStaff) {
+        staffMode = isStaff;
+        roleCustBtn.setAttribute('aria-pressed', String(!isStaff));
+        roleStaffBtn.setAttribute('aria-pressed', String(isStaff));
+        roleCustBtn.className = !isStaff
+          ? 'px-4 py-2 rounded-md text-xs font-semibold bg-warm-white text-charcoal-grey transition-colors duration-150'
+          : 'px-4 py-2 rounded-md text-xs font-semibold text-muted-on-dark hover:text-warm-white transition-colors duration-150';
+        roleStaffBtn.className = isStaff
+          ? 'px-4 py-2 rounded-md text-xs font-semibold bg-petrol-blue text-on-petrol-blue transition-colors duration-150'
+          : 'px-4 py-2 rounded-md text-xs font-semibold text-muted-on-dark hover:text-warm-white transition-colors duration-150';
+        elRoleHelper.textContent = isStaff
+          ? 'Staff device active: tap the keychain to log a verified check or confirm reward redemption.'
+          : 'In Customer mode, tapping opens progress in read-only view. Switch to Staff Device to validate checks securely.';
+        renderLoyaltyCard();
+      }
+
+      roleCustBtn?.addEventListener('click', () => setRoleMode(false));
+      roleStaffBtn?.addEventListener('click', () => setRoleMode(true));
+
+      function handleKeychainTap() {
+        const preset = BRAND_PRESETS[activePresetKey];
+        if (staffMode) {
+          if (currentChecks < preset.goal) {
+            currentChecks += 1;
+            const now = new Date();
+            const ts = `${String(now.getHours()).padStart(2, '0')}:${String(now.getMinutes()).padStart(2, '0')}`;
+            elAuditLog.textContent = `Verified ${preset.code} · ${ts}`;
+            runPhysicalTapFeedback(`Staff Verified · Check ${currentChecks} of ${preset.goal}`);
+            setTimeout(() => renderLoyaltyCard(currentChecks), reducedMotion ? 0 : 320);
+          } else {
+            elAuditLog.textContent = 'Reward ready to redeem';
+            runPhysicalTapFeedback('Reward Unlocked · Ready to Redeem');
+          }
+        } else {
+          runPhysicalTapFeedback(`Read-Only · ${currentChecks} of ${preset.goal} Checks`);
+        }
+      }
+
+      document.getElementById('simulate-tap-btn')?.addEventListener('click', handleKeychainTap);
+      elKeychainBtn?.addEventListener('click', handleKeychainTap);
+      document.getElementById('staff-add-check-btn')?.addEventListener('click', handleKeychainTap);
+
+      document.getElementById('staff-redeem-btn')?.addEventListener('click', () => {
+        const goal = BRAND_PRESETS[activePresetKey].goal;
+        if (currentChecks >= goal) {
+          currentChecks = 0;
+          elAuditLog.textContent = 'Redeemed · Pass reset';
+          runPhysicalTapFeedback('Reward Redeemed · New Cycle Started');
+          setTimeout(() => renderLoyaltyCard(), reducedMotion ? 0 : 300);
+        } else {
+          elAuditLog.textContent = `Needs ${goal - currentChecks} more check(s)`;
+        }
+      });
+
+      renderLoyaltyCard();
+
+      // 5. Tap & Scan Destinations Panel
+      const TAP_CASES = {
+        reviews: { eyebrow: 'Google Review', title: 'Adelaide Local Business', desc: 'Thank you for visiting. Share your honest experience on Google Maps in seconds.', box: 'Direct link to your official Google Review form', cta: 'Leave a Google Review' },
+        booking: { eyebrow: 'Instant Booking', title: 'Kora Wellness Studio', desc: 'View available sessions, services, and book your next appointment straight from reception.', box: 'Next available: Tomorrow · 10:30 AM & 2:15 PM', cta: 'Book Next Session' },
+        menu:    { eyebrow: 'Digital Menu', title: 'Port Craft Brewery', desc: 'Browse today’s tap list, tasting paddles, and kitchen specials without waiting.', box: '12 Taps Pouring · Updated Daily', cta: 'Open Tap List & Menu' },
+        contact: { eyebrow: 'Smart Business Card', title: 'Jordan Reid · Studio Director', desc: 'Save contact details, portfolio, and direct booking link to your phone in one tap.', box: 'Phone · Email · Website · LinkedIn (vCard Ready)', cta: 'Save Contact Details' }
+      };
+
+      document.querySelectorAll('.tap-case-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const data = TAP_CASES[btn.dataset.tapCase];
+          if (!data) return;
+          document.querySelectorAll('.tap-case-btn').forEach((b) => {
+            const active = b === btn;
+            b.className = active
+              ? 'tap-case-btn px-4 py-2.5 rounded-md text-sm font-semibold bg-warm-white text-charcoal-grey transition-colors duration-150'
+              : 'tap-case-btn px-4 py-2.5 rounded-md text-sm font-semibold bg-obsidian-panel text-muted-on-dark border border-warm-white/12 hover:text-warm-white transition-colors duration-150';
+          });
+          const body = document.getElementById('tap-card-body');
+          body.classList.remove('step-fade-in');
+          void body.offsetWidth;
+          body.classList.add('step-fade-in');
+          document.getElementById('tap-eyebrow').textContent = data.eyebrow;
+          document.getElementById('tap-title').textContent = data.title;
+          document.getElementById('tap-desc').textContent = data.desc;
+          document.getElementById('tap-box').textContent = data.box;
+          document.getElementById('tap-cta').textContent = data.cta;
+        });
+      });
+
+      // 6. Catalog Filter (Dynamic view-transition-name cleanup to protect sticky header)
       const filterTabs = Array.from(document.querySelectorAll('.filter-tab'));
       const productCards = Array.from(document.querySelectorAll('.product-card'));
 
@@ -1187,9 +1423,9 @@
             const active = t === tab;
             t.setAttribute('aria-selected', String(active));
             t.tabIndex = active ? 0 : -1;
-            t.classList.toggle('bg-charcoal-grey', active);
-            t.classList.toggle('text-on-charcoal-grey', active);
-            t.classList.toggle('text-charcoal-grey', !active);
+            t.className = active
+              ? 'filter-tab px-4 py-2 rounded-md text-sm font-semibold bg-charcoal-grey text-on-charcoal-grey transition-colors duration-150'
+              : 'filter-tab px-4 py-2 rounded-md text-sm font-semibold text-charcoal-grey hover:text-petrol-blue transition-colors duration-150';
           });
           productCards.forEach((card) => {
             const cats = (card.dataset.category || '').split(' ');
@@ -1225,267 +1461,6 @@
             filterTabs[next].focus();
             applyCatalogFilter(filterTabs[next]);
           }
-        });
-      });
-
-      // 5. Smart Preview Demo Switcher
-      const demoTabs = Array.from(document.querySelectorAll('.demo-tab'));
-      const demoPanels = {
-        loyalty: document.getElementById('demo-panel-loyalty'),
-        tap: document.getElementById('demo-panel-tap')
-      };
-
-      function activateDemoTab(tab) {
-        const key = tab.dataset.demo;
-        demoTabs.forEach((t) => {
-          const active = t === tab;
-          t.setAttribute('aria-selected', String(active));
-          t.tabIndex = active ? 0 : -1;
-          t.classList.toggle('bg-petrol-blue', active);
-          t.classList.toggle('text-on-petrol-blue', active);
-          t.classList.toggle('text-muted-on-dark', !active);
-        });
-        Object.entries(demoPanels).forEach(([k, panel]) => {
-          panel.hidden = k !== key;
-        });
-      }
-
-      demoTabs.forEach((tab, idx) => {
-        tab.addEventListener('click', () => activateDemoTab(tab));
-        tab.addEventListener('keydown', (e) => {
-          if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
-            e.preventDefault();
-            const next = (idx + 1) % demoTabs.length;
-            demoTabs[next].focus();
-            activateDemoTab(demoTabs[next]);
-          }
-        });
-      });
-
-      // 6. Interactive No-App Loyalty Card Pilot
-      const BRAND_PRESETS = {
-        studio: {
-          name: 'Kora Wellness Studio',
-          member: 'Member: Alex · Keychain #K8M4',
-          reward: '5 sessions → 6th visit 50% off',
-          goal: 5,
-          count: 4,
-          bannerBg: '#1B5E73'
-        },
-        brewery: {
-          name: 'Port Craft Brewery',
-          member: 'Member: Sam · Keychain #P3R9',
-          reward: '6 tastings → Free paddle or pint',
-          goal: 6,
-          count: 4,
-          bannerBg: '#22252A'
-        },
-        barber: {
-          name: 'Northside Barbers',
-          member: 'Member: Jordan · Keychain #N5T2',
-          reward: '5 cuts → Complimentary grooming kit',
-          goal: 5,
-          count: 3,
-          bannerBg: '#1B5E73'
-        }
-      };
-
-      let activePresetKey = 'studio';
-      let currentChecks = BRAND_PRESETS.studio.count;
-      let staffMode = false;
-
-      const elBrandName = document.getElementById('loyalty-brand-name');
-      const elMember = document.getElementById('loyalty-card-member');
-      const elReward = document.getElementById('loyalty-reward-text');
-      const elBanner = document.getElementById('loyalty-card-banner');
-      const elCountLabel = document.getElementById('loyalty-count-label');
-      const elStampsGrid = document.getElementById('loyalty-stamps-grid');
-      const elModePill = document.getElementById('loyalty-mode-pill');
-      const elCustomerFooter = document.getElementById('loyalty-customer-footer');
-      const elStaffControls = document.getElementById('loyalty-staff-controls');
-      const elRoleHelper = document.getElementById('role-helper-text');
-      const elAuditLog = document.getElementById('loyalty-audit-log');
-      const elTapWave = document.getElementById('loyalty-tap-wave');
-
-      function triggerTapRipple() {
-        if (!elTapWave || reducedMotion) return;
-        elTapWave.classList.remove('is-bursting');
-        void elTapWave.offsetWidth;
-        elTapWave.classList.add('is-bursting');
-      }
-
-      function renderLoyaltyCard(popIndex = -1) {
-        const preset = BRAND_PRESETS[activePresetKey];
-        elBrandName.textContent = preset.name;
-        elMember.textContent = preset.member;
-        elReward.textContent = preset.reward;
-        elBanner.style.backgroundColor = preset.bannerBg;
-
-        const isComplete = currentChecks >= preset.goal;
-        elCountLabel.textContent = isComplete
-          ? `${preset.goal} of ${preset.goal} checks · Reward unlocked`
-          : `${currentChecks} of ${preset.goal} checks`;
-
-        elStampsGrid.style.gridTemplateColumns = `repeat(${preset.goal}, minmax(0, 1fr))`;
-        elStampsGrid.innerHTML = '';
-        for (let i = 1; i <= preset.goal; i++) {
-          const filled = i <= currentChecks;
-          const slot = document.createElement('div');
-          slot.className = filled
-            ? `h-10 rounded-md bg-petrol-blue text-on-petrol-blue flex items-center justify-center font-bold text-sm${i === popIndex ? ' stamp-pop' : ''}`
-            : 'h-10 rounded-md bg-light-beige border border-greige text-muted-ink flex items-center justify-center text-xs font-semibold tabular-nums';
-          slot.textContent = filled ? '✓' : String(i);
-          elStampsGrid.appendChild(slot);
-        }
-
-        elModePill.textContent = staffMode ? 'Staff Mode' : 'Read-Only';
-        elModePill.className = staffMode
-          ? 'px-2.5 py-1 rounded-full bg-petrol-blue text-on-petrol-blue text-[11px] font-semibold'
-          : 'px-2.5 py-1 rounded-full bg-light-beige border border-greige text-[11px] font-semibold text-charcoal-grey';
-
-        elCustomerFooter.hidden = staffMode;
-        elStaffControls.hidden = !staffMode;
-      }
-
-      document.querySelectorAll('.brand-preset-btn').forEach((btn) => {
-        btn.addEventListener('click', () => {
-          activePresetKey = btn.dataset.brandPreset;
-          currentChecks = BRAND_PRESETS[activePresetKey].count;
-          document.querySelectorAll('.brand-preset-btn').forEach((b) => {
-            const active = b === btn;
-            b.classList.toggle('bg-petrol-blue', active);
-            b.classList.toggle('text-on-petrol-blue', active);
-            b.classList.toggle('border-petrol-blue', active);
-            b.classList.toggle('bg-charcoal-grey', !active);
-            b.classList.toggle('text-muted-on-dark', !active);
-            b.classList.toggle('border-warm-white/15', !active);
-          });
-          elAuditLog.textContent = 'Ready to validate';
-          triggerTapRipple();
-          renderLoyaltyCard();
-        });
-      });
-
-      const roleCustBtn = document.getElementById('role-customer-btn');
-      const roleStaffBtn = document.getElementById('role-staff-btn');
-
-      function setRoleMode(isStaff) {
-        staffMode = isStaff;
-        roleCustBtn.setAttribute('aria-pressed', String(!isStaff));
-        roleStaffBtn.setAttribute('aria-pressed', String(isStaff));
-        roleCustBtn.className = !isStaff
-          ? 'px-3.5 py-2 rounded-sm text-xs font-semibold bg-warm-white text-charcoal-grey transition-colors duration-150'
-          : 'px-3.5 py-2 rounded-sm text-xs font-semibold text-muted-on-dark hover:text-warm-white transition-colors duration-150';
-        roleStaffBtn.className = isStaff
-          ? 'px-3.5 py-2 rounded-sm text-xs font-semibold bg-petrol-blue text-on-petrol-blue transition-colors duration-150'
-          : 'px-3.5 py-2 rounded-sm text-xs font-semibold text-muted-on-dark hover:text-warm-white transition-colors duration-150';
-        elRoleHelper.textContent = isStaff
-          ? 'Staff device signed in: tap customer keychain to log a verified check or confirm reward redemption.'
-          : 'Customer taps their keychain to check progress. Scanning alone never adds a stamp.';
-        renderLoyaltyCard();
-      }
-
-      roleCustBtn?.addEventListener('click', () => setRoleMode(false));
-      roleStaffBtn?.addEventListener('click', () => setRoleMode(true));
-
-      document.getElementById('simulate-tap-btn')?.addEventListener('click', () => {
-        triggerTapRipple();
-        if (staffMode) {
-          const goal = BRAND_PRESETS[activePresetKey].goal;
-          if (currentChecks < goal) {
-            currentChecks += 1;
-            const now = new Date();
-            elAuditLog.textContent = `NFC Tap verified at ${String(now.getHours()).padStart(2, '0')}:${String(now.getMinutes()).padStart(2, '0')}`;
-            renderLoyaltyCard(currentChecks);
-          } else {
-            elAuditLog.textContent = 'Goal reached · Ready to redeem';
-            renderLoyaltyCard();
-          }
-        }
-      });
-
-      document.getElementById('staff-add-check-btn')?.addEventListener('click', () => {
-        const goal = BRAND_PRESETS[activePresetKey].goal;
-        triggerTapRipple();
-        if (currentChecks < goal) {
-          currentChecks += 1;
-          const now = new Date();
-          elAuditLog.textContent = `Check logged at ${String(now.getHours()).padStart(2, '0')}:${String(now.getMinutes()).padStart(2, '0')}`;
-          renderLoyaltyCard(currentChecks);
-        } else {
-          elAuditLog.textContent = 'Goal reached · Ready to redeem';
-          renderLoyaltyCard();
-        }
-      });
-
-      document.getElementById('staff-redeem-btn')?.addEventListener('click', () => {
-        const goal = BRAND_PRESETS[activePresetKey].goal;
-        triggerTapRipple();
-        if (currentChecks >= goal) {
-          currentChecks = 0;
-          elAuditLog.textContent = 'Reward redeemed · Card reset';
-        } else {
-          elAuditLog.textContent = `Needs ${goal - currentChecks} more check(s)`;
-        }
-        renderLoyaltyCard();
-      });
-
-      renderLoyaltyCard();
-
-      // 7. Interactive Tap & Scan Destinations Demo
-      const TAP_CASES = {
-        reviews: {
-          eyebrow: 'Google Review',
-          title: 'Adelaide Local Business',
-          desc: 'Thank you for visiting. Share your honest experience on Google Maps in seconds.',
-          box: 'Direct link to your official Google Review form',
-          cta: 'Leave a Google Review'
-        },
-        booking: {
-          eyebrow: 'Instant Booking',
-          title: 'Kora Wellness Studio',
-          desc: 'View available sessions, services, and book your next appointment straight from reception.',
-          box: 'Next available: Tomorrow · 10:30 AM & 2:15 PM',
-          cta: 'Book Next Session'
-        },
-        menu: {
-          eyebrow: 'Digital Menu',
-          title: 'Port Craft Brewery',
-          desc: 'Browse today’s tap list, tasting paddles, and kitchen specials without waiting.',
-          box: '12 Taps Pouring · Updated Daily',
-          cta: 'Open Tap List & Menu'
-        },
-        contact: {
-          eyebrow: 'Smart Business Card',
-          title: 'Jordan Reid · Studio Director',
-          desc: 'Save contact details, portfolio, and direct booking link to your phone in one tap.',
-          box: 'Phone · Email · Website · LinkedIn (vCard Ready)',
-          cta: 'Save Contact Details'
-        }
-      };
-
-      document.querySelectorAll('.tap-case-btn').forEach((btn) => {
-        btn.addEventListener('click', () => {
-          const data = TAP_CASES[btn.dataset.tapCase];
-          if (!data) return;
-          document.querySelectorAll('.tap-case-btn').forEach((b) => {
-            const active = b === btn;
-            b.classList.toggle('bg-petrol-blue', active);
-            b.classList.toggle('text-on-petrol-blue', active);
-            b.classList.toggle('border-petrol-blue', active);
-            b.classList.toggle('bg-charcoal-grey', !active);
-            b.classList.toggle('text-muted-on-dark', !active);
-            b.classList.toggle('border-warm-white/15', !active);
-          });
-          const body = document.getElementById('tap-card-body');
-          body.classList.remove('step-fade-in');
-          void body.offsetWidth;
-          body.classList.add('step-fade-in');
-          document.getElementById('tap-eyebrow').textContent = data.eyebrow;
-          document.getElementById('tap-title').textContent = data.title;
-          document.getElementById('tap-desc').textContent = data.desc;
-          document.getElementById('tap-box').textContent = data.box;
-          document.getElementById('tap-cta').textContent = data.cta;
         });
       });
     })();

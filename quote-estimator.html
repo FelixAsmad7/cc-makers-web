@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex, nofollow">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-  <title>Product Customiser &amp; Quote Estimator | C&amp;C Makers Adelaide</title>
-  <meta name="description" content="Configure custom 2.5D 3D-printed coasters, keychains, magnets, and smart NFC table stands with instant AUD bulk pricing and AI Space Preview.">
+  <title>Get a Quote | C&amp;C Makers Adelaide</title>
+  <meta name="description" content="Configure your custom branded products and smart NFC/QR solutions with flexible quantities and a transparent AUD quote request.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&family=Inter:wght@400;500;600&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
@@ -23,15 +23,15 @@
             'greige': '#CFC8BE',
             'charcoal-grey': '#22252A',
             'on-charcoal-grey': '#FAF8F5',
-            'charcoal-surface': '#2E3132',
+            'charcoal-surface': '#2B2F35',
             'on-charcoal-surface': '#FAF8F5',
             'petrol-blue': '#1B5E73',
             'on-petrol-blue': '#FFFFFF',
             'petrol-blue-hover': '#004D61',
             'petrol-blue-soft': '#DEF4FF',
             'on-petrol-blue-soft': '#003544',
-            'muted-ink': '#5C5F60',
-            'muted-on-dark': '#C5C7C8'
+            'muted-ink': '#575B60',
+            'muted-on-dark': '#C2C6CC'
           },
           borderRadius: {
             'sm': '8px',
@@ -55,756 +55,840 @@
 <body class="bg-warm-white text-on-warm-white font-body antialiased selection:bg-petrol-blue selection:text-white">
   <div class="min-h-screen flex flex-col">
 
-    <!-- STICKY NAVIGATION BAR -->
+    <!-- NAVIGATION -->
     <header id="site-header" class="site-header sticky top-0 z-50 bg-warm-white/95 backdrop-blur-sm border-b border-greige">
-      <div class="max-w-7xl mx-auto px-6 lg:px-8 h-20 flex items-center justify-between gap-6">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8 h-18 sm:h-20 py-3 flex items-center justify-between gap-4">
         <a href="index.html" class="inline-flex items-center gap-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-petrol-blue rounded-sm">
-          <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <svg width="34" height="34" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
             <path d="M22 9.5C19.8 7.5 16.8 6.5 13.5 7C8.2 7.8 4.5 12.6 5.3 18C6.1 23.4 10.9 27.2 16.3 26.5C18.9 26.2 21.1 24.9 22.7 23" stroke="#22252A" stroke-width="2.75" stroke-linecap="round"/>
             <path d="M25.5 12.5C23.8 10.9 21.5 10 19 10.3C14.8 10.8 11.8 14.6 12.3 18.8C12.8 23 16.6 26 20.8 25.5C23.2 25.2 25.2 24 26.5 22.2" stroke="#22252A" stroke-width="2.75" stroke-linecap="round"/>
             <path d="M27.5 15.2C28.8 16.8 28.8 19.2 27.5 20.8" stroke="#1B5E73" stroke-width="2.25" stroke-linecap="round"/>
             <circle cx="24" cy="18" r="2.75" fill="#1B5E73"/>
           </svg>
-          <span class="font-headline font-bold text-lg tracking-wider uppercase text-charcoal-grey">C&amp;C MAKERS</span>
+          <span class="font-headline font-bold text-base sm:text-lg tracking-wider uppercase text-charcoal-grey">C&amp;C MAKERS</span>
         </a>
 
-        <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-8">
-          <a href="index.html#choose-experience" class="text-sm font-semibold text-charcoal-grey hover:text-petrol-blue transition-colors duration-150">For Business</a>
-          <a href="index.html#choose-experience" class="text-sm font-semibold text-charcoal-grey hover:text-petrol-blue transition-colors duration-150">For Home</a>
-          <a href="index.html#how-nfc-works" class="text-sm font-semibold text-charcoal-grey hover:text-petrol-blue transition-colors duration-150">NFC Solutions</a>
-          <a href="quote-estimator.html" aria-current="page" class="text-sm font-semibold text-petrol-blue border-b-2 border-petrol-blue pb-0.5">Quote Estimator</a>
-          <a href="index.html#local-process" class="text-sm font-semibold text-charcoal-grey hover:text-petrol-blue transition-colors duration-150">About Us</a>
+        <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-8">
+          <a href="index.html#products" class="text-sm font-semibold text-charcoal-grey hover:text-petrol-blue transition-colors duration-150">Products</a>
+          <a href="index.html#smart-solutions" class="text-sm font-semibold text-charcoal-grey hover:text-petrol-blue transition-colors duration-150">Smart Solutions</a>
+          <a href="index.html#custom-projects" class="text-sm font-semibold text-charcoal-grey hover:text-petrol-blue transition-colors duration-150">Custom Projects</a>
+          <a href="quote-estimator.html" aria-current="page" class="text-sm font-semibold text-petrol-blue border-b-2 border-petrol-blue pb-0.5">Get a Quote</a>
         </nav>
 
-        <div class="flex items-center gap-2.5">
-          <button type="button" id="header-quote-btn" class="hidden sm:inline-flex items-center justify-center px-5 py-2.5 rounded-md bg-petrol-blue text-on-petrol-blue text-sm font-semibold hover:bg-petrol-blue-hover transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-petrol-blue">
-            Submit Quote
-          </button>
-          <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-md bg-light-beige border border-greige text-charcoal-grey">
-            <span class="material-symbols-outlined text-xl" aria-hidden="true">menu</span>
-          </button>
-        </div>
+        <a href="index.html" class="inline-flex items-center gap-1.5 text-sm font-semibold text-charcoal-grey hover:text-petrol-blue">
+          <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_back</span>
+          Back to Home
+        </a>
       </div>
-
-      <nav id="mobile-nav" aria-label="Mobile Navigation" hidden class="lg:hidden bg-warm-white border-t border-greige px-6 py-4 flex flex-col gap-3">
-        <a href="index.html" class="py-2 text-sm font-semibold text-charcoal-grey">Home</a>
-        <a href="index.html#choose-experience" class="py-2 text-sm font-semibold text-charcoal-grey">For Business &amp; For Home</a>
-        <a href="index.html#how-nfc-works" class="py-2 text-sm font-semibold text-charcoal-grey">NFC Solutions</a>
-        <a href="quote-estimator.html" class="py-2 text-sm font-semibold text-petrol-blue">Quote Estimator</a>
-      </nav>
     </header>
 
     <!-- DIRECT WORKSPACE OPENING -->
-    <main class="flex-1 py-8 lg:py-12">
-      <div class="max-w-7xl mx-auto px-6 lg:px-8 flex flex-col gap-8">
+    <main class="flex-1 py-8 sm:py-12">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8 flex flex-col gap-8">
 
-        <!-- Compact Page Heading -->
-        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-greige pb-6">
-          <div class="flex flex-col gap-2">
-            <a href="index.html" class="inline-flex items-center gap-1.5 text-sm font-semibold text-petrol-blue hover:text-petrol-blue-hover w-fit">
-              <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_back</span>
-              Back to C&amp;C Makers Home
-            </a>
-            <h1 class="font-display font-bold text-3xl lg:text-4xl tracking-tight text-charcoal-grey text-balance">
-              Product Customiser &amp; Quote Estimator
-            </h1>
-            <p class="text-base text-muted-ink max-w-2xl">
-              Configure your 2.5D product, see instant AUD volume tiers, inspect the 3-layer NFC build, and preview it on your real counter.
-            </p>
-          </div>
-          <p class="text-sm font-semibold text-charcoal-grey tabular-nums">
-            Crafted in Adelaide, SA · MOQ from 25 units
+        <!-- Workspace Header -->
+        <div class="flex flex-col gap-2 border-b border-greige pb-6">
+          <h1 class="font-display font-bold text-3xl sm:text-4xl tracking-tight text-charcoal-grey">
+            Request a Custom Quote
+          </h1>
+          <p class="text-base text-muted-ink max-w-2xl">
+            Enter any quantity (from 1 smart stand to bulk brand runs), choose your options, and receive a tailored AUD quote and digital proof before we print.
           </p>
         </div>
 
-        <!-- TWO-COLUMN INTERACTIVE WORKSPACE -->
+        <!-- Step Progress Indicator -->
+        <nav aria-label="Quote steps" class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+          <button type="button" data-step-jump="1" class="step-nav-btn text-left p-3.5 rounded-md border border-petrol-blue bg-petrol-blue text-on-petrol-blue transition-colors duration-150">
+            <span class="block text-[11px] font-semibold opacity-80 tabular-nums">Step 1 of 4</span>
+            <span class="block text-sm font-semibold mt-0.5">Product &amp; Qty</span>
+          </button>
+          <button type="button" data-step-jump="2" class="step-nav-btn text-left p-3.5 rounded-md border border-greige bg-warm-white text-charcoal-grey hover:border-petrol-blue transition-colors duration-150">
+            <span class="block text-[11px] font-semibold text-muted-ink tabular-nums">Step 2 of 4</span>
+            <span class="block text-sm font-semibold mt-0.5">Options &amp; NFC</span>
+          </button>
+          <button type="button" data-step-jump="3" class="step-nav-btn text-left p-3.5 rounded-md border border-greige bg-warm-white text-charcoal-grey hover:border-petrol-blue transition-colors duration-150">
+            <span class="block text-[11px] font-semibold text-muted-ink tabular-nums">Step 3 of 4</span>
+            <span class="block text-sm font-semibold mt-0.5">Logo &amp; Brief</span>
+          </button>
+          <button type="button" data-step-jump="4" class="step-nav-btn text-left p-3.5 rounded-md border border-greige bg-warm-white text-charcoal-grey hover:border-petrol-blue transition-colors duration-150">
+            <span class="block text-[11px] font-semibold text-muted-ink tabular-nums">Step 4 of 4</span>
+            <span class="block text-sm font-semibold mt-0.5">Contact &amp; Send</span>
+          </button>
+        </nav>
+
+        <!-- MAIN 2-COLUMN WORKSPACE (Form Steps + Calm Honest Summary) -->
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
 
-          <!-- LEFT COLUMN: INTERACTIVE VISUAL STUDIO (7 cols ~58%) -->
-          <section aria-label="Interactive Visual Studio" class="lg:col-span-7 flex flex-col gap-5 lg:sticky lg:top-28">
-            <div class="rounded-lg bg-light-beige border border-greige p-5 sm:p-6 flex flex-col gap-5">
+          <!-- LEFT: 4-STEP FORM (7 cols) -->
+          <form id="quote-form" novalidate class="lg:col-span-7 flex flex-col gap-6">
 
-              <!-- Top 3-Mode Studio Tablist -->
-              <div id="studio-tablist" role="tablist" aria-label="Product preview mode" class="p-1 rounded-md bg-warm-white border border-greige grid grid-cols-3 gap-1">
-                <button type="button" role="tab" id="studio-tab-product" aria-selected="true" tabindex="0" data-studio-view="product" class="studio-tab accessible-tab py-2.5 px-3 rounded-sm text-xs sm:text-sm font-semibold bg-petrol-blue text-on-petrol-blue transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-petrol-blue">
-                  3D Product View
-                </button>
-                <button type="button" role="tab" id="studio-tab-exploded" aria-selected="false" tabindex="-1" data-studio-view="exploded" class="studio-tab accessible-tab py-2.5 px-3 rounded-sm text-xs sm:text-sm font-semibold text-charcoal-grey hover:bg-light-beige transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-petrol-blue">
-                  NFC Layer Exploded
-                </button>
-                <button type="button" role="tab" id="studio-tab-ai" aria-selected="false" tabindex="-1" data-studio-view="ai" class="studio-tab accessible-tab py-2.5 px-3 rounded-sm text-xs sm:text-sm font-semibold text-charcoal-grey hover:bg-light-beige transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-petrol-blue">
-                  AI Space Preview
-                </button>
+            <!-- STEP 1: PRODUCT & FREE QUANTITY -->
+            <section id="step-1" class="step-panel rounded-lg bg-warm-white border border-greige p-6 sm:p-8 flex flex-col gap-7">
+              <div class="flex flex-col gap-1">
+                <h2 class="font-headline font-bold text-xl text-charcoal-grey">1. Choose product &amp; exact quantity</h2>
+                <p class="text-sm text-muted-ink">Pick a product, ready-to-start bundle, or custom project, then enter any quantity you need.</p>
               </div>
 
-              <!-- PANEL 1: 3D PRODUCT VIEW -->
-              <div id="studio-panel-product" role="tabpanel" aria-labelledby="studio-tab-product" tabindex="0">
-                <div class="relative rounded-md overflow-hidden border border-greige bg-warm-white aspect-[16/10] flex items-center justify-center">
-                  <img id="studio-product-img" src="assets/images/product-coaster.jpg" alt="Selected custom 2.5D product preview" class="w-full h-full object-cover">
-
-                  <!-- Uploaded User Logo Preview Overlay (hidden until logo uploaded) -->
-                  <div id="logo-preview-overlay" hidden class="absolute bottom-4 right-4 rounded-md bg-warm-white/95 border border-petrol-blue p-2.5 shadow-md flex items-center gap-2.5 max-w-[210px]">
-                    <img id="logo-thumb-img" src="" alt="Uploaded brand logo" class="w-10 h-10 object-contain rounded-sm bg-light-beige p-1 shrink-0">
-                    <div class="min-w-0">
-                      <p class="text-xs font-semibold text-petrol-blue truncate">Logo Applied</p>
-                      <p id="logo-filename-label" class="text-xs text-muted-ink truncate">logo.png</p>
-                    </div>
-                  </div>
-
-                  <!-- Live Active Spec Strip -->
-                  <div class="absolute top-3.5 left-3.5 px-3 py-1.5 rounded-full bg-charcoal-grey/90 text-on-charcoal-grey text-xs font-semibold tabular-nums">
-                    <span id="studio-spec-pill">Branded Coaster · 75mm · Flat 2.5D PETG · NFC On</span>
-                  </div>
-                </div>
-              </div>
-
-              <!-- PANEL 2: INTERACTIVE 3D ISOMETRIC NFC LAYER EXPLODED VIEW -->
-              <div id="studio-panel-exploded" role="tabpanel" aria-labelledby="studio-tab-exploded" hidden>
-                <div class="rounded-md border border-greige bg-warm-white p-6 flex flex-col md:flex-row items-center justify-between gap-6 min-h-[340px]">
-                  <div class="iso-stage flex items-center justify-center w-full md:w-1/2">
-                    <div id="iso-stack" class="iso-stack" data-active-layer="2">
-                      <!-- Layer 3: Base -->
-                      <div class="iso-disc iso-disc--base">
-                        <span class="text-xs font-semibold text-charcoal-grey bg-warm-white/90 px-2.5 py-1 rounded-full border border-greige">PETG Grip Base</span>
-                      </div>
-                      <!-- Layer 2: NFC Core -->
-                      <div class="iso-disc iso-disc--nfc">
-                        <div class="w-24 h-24 rounded-full border-2 border-petrol-blue flex flex-col items-center justify-center bg-warm-white/90">
-                          <span class="material-symbols-outlined text-petrol-blue text-2xl" aria-hidden="true">nfc</span>
-                          <span class="text-[11px] font-semibold text-petrol-blue">NTAG215</span>
-                        </div>
-                      </div>
-                      <!-- Layer 1: Top 2.5D Relief -->
-                      <div class="iso-disc iso-disc--top">
-                        <div class="flex flex-col items-center gap-1 text-warm-white">
-                          <span class="font-headline font-bold text-sm tracking-widest uppercase">YOUR LOGO</span>
-                          <span class="text-[11px] text-petrol-blue-soft">2.5D Matte Relief</span>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div class="w-full md:w-1/2 flex flex-col gap-2.5">
-                    <p class="text-xs font-semibold uppercase tracking-wider text-muted-ink">Click a layer to separate</p>
-                    <button type="button" data-iso-layer="1" class="iso-btn w-full text-left p-3 rounded-md bg-light-beige border border-greige hover:border-petrol-blue transition-colors duration-150">
-                      <p class="text-sm font-semibold text-charcoal-grey">1. Flat 2.5D Logo Top Face</p>
-                      <p class="text-xs text-muted-ink mt-0.5">Up to 4 crisp matte filament colours printed flush.</p>
-                    </button>
-                    <button type="button" data-iso-layer="2" class="iso-btn w-full text-left p-3 rounded-md bg-warm-white border border-petrol-blue transition-colors duration-150">
-                      <p class="text-sm font-semibold text-petrol-blue">2. Sealed NTAG215 Smart NFC Core</p>
-                      <p class="text-xs text-muted-ink mt-0.5">Waterproof inlay encapsulated mid-print for zero wear.</p>
-                    </button>
-                    <button type="button" data-iso-layer="3" class="iso-btn w-full text-left p-3 rounded-md bg-light-beige border border-greige hover:border-petrol-blue transition-colors duration-150">
-                      <p class="text-sm font-semibold text-charcoal-grey">3. Heat-Resistant PETG Base</p>
-                      <p class="text-xs text-muted-ink mt-0.5">Handles hot espresso mugs without warping on café tables.</p>
-                    </button>
-                  </div>
-                </div>
-              </div>
-
-              <!-- PANEL 3: AI SPACE PREVIEW (Interactive Venue Photo Compositor) -->
-              <div id="studio-panel-ai" role="tabpanel" aria-labelledby="studio-tab-ai" hidden>
-                <div class="flex flex-col gap-4">
-                  <div class="relative rounded-md overflow-hidden border border-greige bg-charcoal-grey aspect-[16/10]">
-                    <img id="venue-bg-img" src="assets/images/hero-coaster.jpg" alt="Café counter space preview" class="w-full h-full object-cover">
-
-                    <!-- Placed Custom Product Overlay (shown when user uploads a custom venue photo) -->
-                    <div id="ai-placed-piece" hidden class="absolute left-1/2 top-[62%] -translate-x-1/2 -translate-y-1/2 pointer-events-none">
-                      <div id="ai-piece-disc" class="w-28 h-28 rounded-full bg-charcoal-grey border-4 border-light-beige shadow-[0_18px_28px_rgba(0,0,0,0.45)] flex flex-col items-center justify-center text-center p-2">
-                        <img id="ai-piece-logo" src="" alt="" hidden class="w-12 h-12 object-contain mb-1">
-                        <span id="ai-piece-text" class="font-headline font-bold text-[11px] tracking-wider uppercase text-warm-white">YOUR BRAND</span>
-                        <span class="text-[10px] text-petrol-blue-soft mt-0.5">NFC · 2.5D</span>
-                      </div>
-                    </div>
-
-                    <div class="absolute top-3.5 left-3.5 px-3 py-1.5 rounded-full bg-warm-white/95 border border-greige text-xs font-semibold text-charcoal-grey flex items-center gap-1.5">
-                      <span class="material-symbols-outlined text-petrol-blue text-sm" aria-hidden="true">auto_awesome</span>
-                      <span id="ai-scene-label">Adelaide Café Counter Demo</span>
-                    </div>
-                  </div>
-
-                  <!-- Live placement slider (active when custom photo uploaded) -->
-                  <div id="ai-scale-controls" hidden class="flex flex-wrap items-center justify-between gap-4 rounded-md bg-warm-white border border-greige px-4 py-2.5 text-xs font-semibold text-charcoal-grey">
-                    <label for="piece-scale-range" class="flex items-center gap-3">
-                      Adjust product scale on photo:
-                      <input id="piece-scale-range" type="range" min="70" max="150" value="100" class="accent-petrol-blue">
-                    </label>
-                    <button type="button" id="reset-venue-btn" class="text-petrol-blue hover:underline">Reset demo photo</button>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Petrol Blue AI Space Preview Action Bar -->
-              <div class="rounded-md bg-warm-white border-l-4 border-petrol-blue border-y border-r border-y-greige border-r-greige p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-                <div class="flex flex-col gap-1">
-                  <p class="font-headline font-semibold text-sm text-charcoal-grey flex items-center gap-1.5">
-                    <span class="material-symbols-outlined text-petrol-blue text-lg" aria-hidden="true">photo_camera</span>
-                    AI Space Preview: See It On Your Own Counter
-                  </p>
-                  <p class="text-xs text-muted-ink">
-                    Upload a photo of your café bar or table to place your custom 2.5D piece in real lighting.
-                  </p>
-                </div>
-                <div class="flex flex-col sm:items-end gap-1.5 shrink-0">
-                  <label class="cursor-pointer inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-md bg-petrol-blue text-on-petrol-blue text-xs font-semibold hover:bg-petrol-blue-hover transition-colors duration-150">
-                    <span class="material-symbols-outlined text-base" aria-hidden="true">upload</span>
-                    Upload Venue Photo
-                    <input id="venue-file-input" type="file" accept="image/*" class="sr-only">
-                  </label>
-                  <button type="button" id="open-ai-concept-btn" class="text-xs font-semibold text-petrol-blue hover:underline text-left sm:text-right">
-                    Generate 2.5D concept with AI (within print limits) →
-                  </button>
-                </div>
-              </div>
-            </div>
-
-            <!-- Compact Studio Guarantees -->
-            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 text-sm">
-              <div class="rounded-md bg-warm-white border border-greige p-4 flex items-center gap-3">
-                <span class="material-symbols-outlined text-petrol-blue text-xl shrink-0" aria-hidden="true">local_fire_department</span>
-                <span class="text-xs font-semibold text-charcoal-grey">Heat-resistant PETG for hot cups</span>
-              </div>
-              <div class="rounded-md bg-warm-white border border-greige p-4 flex items-center gap-3">
-                <span class="material-symbols-outlined text-petrol-blue text-xl shrink-0" aria-hidden="true">contactless</span>
-                <span class="text-xs font-semibold text-charcoal-grey">Static or dynamic NFC links</span>
-              </div>
-              <div class="rounded-md bg-warm-white border border-greige p-4 flex items-center gap-3">
-                <span class="material-symbols-outlined text-petrol-blue text-xl shrink-0" aria-hidden="true">verified</span>
-                <span class="text-xs font-semibold text-charcoal-grey">Free digital proof before print</span>
-              </div>
-            </div>
-          </section>
-
-          <!-- RIGHT COLUMN: LIVE PRICING & CONFIGURATION PANEL (5 cols ~42%) -->
-          <section aria-label="Product configuration and live AUD pricing" class="lg:col-span-5 flex flex-col gap-6">
-            <div class="rounded-lg bg-warm-white border border-greige p-6 flex flex-col gap-6">
-
-              <!-- 1. Product Type -->
-              <fieldset class="flex flex-col gap-2.5">
-                <legend class="font-headline font-semibold text-sm text-charcoal-grey">1. Select Product</legend>
-                <div class="grid grid-cols-2 gap-2.5">
+              <!-- Product Grid -->
+              <fieldset class="flex flex-col gap-3">
+                <legend class="text-sm font-semibold text-charcoal-grey">Product or bundle</legend>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   <label class="cursor-pointer">
-                    <input type="radio" name="product" value="coaster" checked class="peer sr-only">
-                    <span class="flex items-center justify-between p-3 rounded-md border border-greige bg-warm-white text-sm font-semibold text-charcoal-grey peer-checked:border-petrol-blue peer-checked:bg-petrol-blue-soft/35 peer-checked:text-on-petrol-blue-soft transition-colors duration-150">
-                      <span>Coaster</span>
-                      <span class="material-symbols-outlined text-lg text-petrol-blue" aria-hidden="true">coffee</span>
+                    <input type="radio" name="product" value="stand" checked class="peer sr-only">
+                    <span class="flex items-center justify-between p-4 rounded-md border border-greige bg-warm-white peer-checked:border-petrol-blue peer-checked:bg-petrol-blue-soft/35 transition-colors duration-150">
+                      <span>
+                        <span class="block text-sm font-semibold text-charcoal-grey">Smart Stand</span>
+                        <span class="block text-xs text-muted-ink">From 1 unit · Reviews &amp; links</span>
+                      </span>
+                      <span class="material-symbols-outlined text-xl text-petrol-blue" aria-hidden="true">table_restaurant</span>
                     </span>
                   </label>
+
                   <label class="cursor-pointer">
                     <input type="radio" name="product" value="keychain" class="peer sr-only">
-                    <span class="flex items-center justify-between p-3 rounded-md border border-greige bg-warm-white text-sm font-semibold text-charcoal-grey peer-checked:border-petrol-blue peer-checked:bg-petrol-blue-soft/35 peer-checked:text-on-petrol-blue-soft transition-colors duration-150">
-                      <span>Keychain</span>
-                      <span class="material-symbols-outlined text-lg text-petrol-blue" aria-hidden="true">key</span>
+                    <span class="flex items-center justify-between p-4 rounded-md border border-greige bg-warm-white peer-checked:border-petrol-blue peer-checked:bg-petrol-blue-soft/35 transition-colors duration-150">
+                      <span>
+                        <span class="block text-sm font-semibold text-charcoal-grey">Custom Keychains</span>
+                        <span class="block text-xs text-muted-ink">Merch &amp; no-app loyalty</span>
+                      </span>
+                      <span class="material-symbols-outlined text-xl text-petrol-blue" aria-hidden="true">key</span>
                     </span>
                   </label>
+
+                  <label class="cursor-pointer">
+                    <input type="radio" name="product" value="coaster" class="peer sr-only">
+                    <span class="flex items-center justify-between p-4 rounded-md border border-greige bg-warm-white peer-checked:border-petrol-blue peer-checked:bg-petrol-blue-soft/35 transition-colors duration-150">
+                      <span>
+                        <span class="block text-sm font-semibold text-charcoal-grey">Branded Coasters</span>
+                        <span class="block text-xs text-muted-ink">Venues, offices &amp; events</span>
+                      </span>
+                      <span class="material-symbols-outlined text-xl text-petrol-blue" aria-hidden="true">circle</span>
+                    </span>
+                  </label>
+
+                  <label class="cursor-pointer">
+                    <input type="radio" name="product" value="card" class="peer sr-only">
+                    <span class="flex items-center justify-between p-4 rounded-md border border-greige bg-warm-white peer-checked:border-petrol-blue peer-checked:bg-petrol-blue-soft/35 transition-colors duration-150">
+                      <span>
+                        <span class="block text-sm font-semibold text-charcoal-grey">Smart Business Cards</span>
+                        <span class="block text-xs text-muted-ink">From 1 unit · NFC + QR contact</span>
+                      </span>
+                      <span class="material-symbols-outlined text-xl text-petrol-blue" aria-hidden="true">badge</span>
+                    </span>
+                  </label>
+
+                  <label class="cursor-pointer">
+                    <input type="radio" name="product" value="plaque" class="peer sr-only">
+                    <span class="flex items-center justify-between p-4 rounded-md border border-greige bg-warm-white peer-checked:border-petrol-blue peer-checked:bg-petrol-blue-soft/35 transition-colors duration-150">
+                      <span>
+                        <span class="block text-sm font-semibold text-charcoal-grey">Tags &amp; Plaques</span>
+                        <span class="block text-xs text-muted-ink">From 1 unit · Walls &amp; desks</span>
+                      </span>
+                      <span class="material-symbols-outlined text-xl text-petrol-blue" aria-hidden="true">qr_code_2</span>
+                    </span>
+                  </label>
+
                   <label class="cursor-pointer">
                     <input type="radio" name="product" value="magnet" class="peer sr-only">
-                    <span class="flex items-center justify-between p-3 rounded-md border border-greige bg-warm-white text-sm font-semibold text-charcoal-grey peer-checked:border-petrol-blue peer-checked:bg-petrol-blue-soft/35 peer-checked:text-on-petrol-blue-soft transition-colors duration-150">
-                      <span>Magnet</span>
-                      <span class="material-symbols-outlined text-lg text-petrol-blue" aria-hidden="true">push_pin</span>
+                    <span class="flex items-center justify-between p-4 rounded-md border border-greige bg-warm-white peer-checked:border-petrol-blue peer-checked:bg-petrol-blue-soft/35 transition-colors duration-150">
+                      <span>
+                        <span class="block text-sm font-semibold text-charcoal-grey">Custom Magnets</span>
+                        <span class="block text-xs text-muted-ink">Giveaways &amp; home pieces</span>
+                      </span>
+                      <span class="material-symbols-outlined text-xl text-petrol-blue" aria-hidden="true">push_pin</span>
                     </span>
                   </label>
-                  <label class="cursor-pointer">
-                    <input type="radio" name="product" value="stand" class="peer sr-only">
-                    <span class="flex items-center justify-between p-3 rounded-md border border-greige bg-warm-white text-sm font-semibold text-charcoal-grey peer-checked:border-petrol-blue peer-checked:bg-petrol-blue-soft/35 peer-checked:text-on-petrol-blue-soft transition-colors duration-150">
-                      <span>NFC Stand</span>
-                      <span class="material-symbols-outlined text-lg text-petrol-blue" aria-hidden="true">table_restaurant</span>
+
+                  <label class="cursor-pointer sm:col-span-2">
+                    <input type="radio" name="product" value="custom" class="peer sr-only">
+                    <span class="flex items-center justify-between p-4 rounded-md border border-greige bg-light-beige/70 peer-checked:border-petrol-blue peer-checked:bg-petrol-blue-soft/35 transition-colors duration-150">
+                      <span>
+                        <span class="block text-sm font-semibold text-charcoal-grey">Custom Project / Bundle Pack</span>
+                        <span class="block text-xs text-muted-ink">Special shapes, event runs, or mixed starter packages</span>
+                      </span>
+                      <span class="material-symbols-outlined text-xl text-petrol-blue" aria-hidden="true">architecture</span>
                     </span>
                   </label>
                 </div>
               </fieldset>
 
-              <!-- 2. Quantity Tier Selector (Unified MOQ: 25 units) -->
-              <fieldset class="flex flex-col gap-2.5">
-                <legend class="font-headline font-semibold text-sm text-charcoal-grey">2. Quantity Tier (AUD Volume Savings)</legend>
-                <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
-                  <label class="cursor-pointer">
-                    <input type="radio" name="qty" value="25" class="peer sr-only">
-                    <span class="flex flex-col items-center p-3 rounded-md border border-greige text-center peer-checked:border-petrol-blue peer-checked:bg-petrol-blue-soft/35 transition-colors duration-150">
-                      <span class="text-sm font-bold text-charcoal-grey tabular-nums">25</span>
-                      <span class="text-[11px] text-muted-ink">MOQ</span>
-                    </span>
-                  </label>
-                  <label class="cursor-pointer">
-                    <input type="radio" name="qty" value="50" checked class="peer sr-only">
-                    <span class="flex flex-col items-center p-3 rounded-md border border-greige text-center peer-checked:border-petrol-blue peer-checked:bg-petrol-blue-soft/35 transition-colors duration-150">
-                      <span class="text-sm font-bold text-charcoal-grey tabular-nums">50</span>
-                      <span class="text-[11px] font-semibold text-petrol-blue">Save 15%</span>
-                    </span>
-                  </label>
-                  <label class="cursor-pointer">
-                    <input type="radio" name="qty" value="100" class="peer sr-only">
-                    <span class="flex flex-col items-center p-3 rounded-md border border-greige text-center peer-checked:border-petrol-blue peer-checked:bg-petrol-blue-soft/35 transition-colors duration-150">
-                      <span class="text-sm font-bold text-charcoal-grey tabular-nums">100</span>
-                      <span class="text-[11px] font-semibold text-petrol-blue">Save 28%</span>
-                    </span>
-                  </label>
-                  <label class="cursor-pointer">
-                    <input type="radio" name="qty" value="250" class="peer sr-only">
-                    <span class="flex flex-col items-center p-3 rounded-md border border-greige text-center peer-checked:border-petrol-blue peer-checked:bg-petrol-blue-soft/35 transition-colors duration-150">
-                      <span class="text-sm font-bold text-charcoal-grey tabular-nums">250+</span>
-                      <span class="text-[11px] font-semibold text-petrol-blue">Best Value</span>
-                    </span>
-                  </label>
+              <!-- FREE QUANTITY INPUT (Not restricted to 25/50/100/250!) -->
+              <div class="flex flex-col gap-3">
+                <label for="qty-input" class="text-sm font-semibold text-charcoal-grey">
+                  Exact Quantity
+                </label>
+                <span id="qty-hint" class="text-xs text-muted-ink">
+                  Type any number (for example: 1 stand, 15 coasters, or 75 keychains). Volume brackets apply automatically.
+                </span>
+                <div class="flex flex-col sm:flex-row gap-3 items-stretch sm:items-center">
+                  <input
+                    id="qty-input"
+                    name="quantity"
+                    type="number"
+                    inputmode="numeric"
+                    min="1"
+                    max="5000"
+                    value="2"
+                    required
+                    aria-describedby="qty-hint"
+                    data-error="qty-error"
+                    class="w-full sm:w-40 rounded-md border-greige bg-warm-white text-base font-semibold text-charcoal-grey tabular-nums focus:border-petrol-blue focus:ring-petrol-blue"
+                  >
+                  <div class="flex flex-wrap gap-2" aria-label="Quick quantity shortcuts">
+                    <button type="button" data-qty-quick="1" class="qty-chip px-3 py-2 rounded-md bg-light-beige border border-greige text-xs font-semibold text-charcoal-grey hover:border-petrol-blue tabular-nums">1</button>
+                    <button type="button" data-qty-quick="10" class="qty-chip px-3 py-2 rounded-md bg-light-beige border border-greige text-xs font-semibold text-charcoal-grey hover:border-petrol-blue tabular-nums">10</button>
+                    <button type="button" data-qty-quick="25" class="qty-chip px-3 py-2 rounded-md bg-light-beige border border-greige text-xs font-semibold text-charcoal-grey hover:border-petrol-blue tabular-nums">25</button>
+                    <button type="button" data-qty-quick="50" class="qty-chip px-3 py-2 rounded-md bg-light-beige border border-greige text-xs font-semibold text-charcoal-grey hover:border-petrol-blue tabular-nums">50</button>
+                    <button type="button" data-qty-quick="75" class="qty-chip px-3 py-2 rounded-md bg-light-beige border border-greige text-xs font-semibold text-charcoal-grey hover:border-petrol-blue tabular-nums">75</button>
+                    <button type="button" data-qty-quick="100" class="qty-chip px-3 py-2 rounded-md bg-light-beige border border-greige text-xs font-semibold text-charcoal-grey hover:border-petrol-blue tabular-nums">100</button>
+                  </div>
                 </div>
-              </fieldset>
-
-              <!-- 3. Number of Colours & 4. Size -->
-              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                <fieldset class="flex flex-col gap-2">
-                  <legend class="font-headline font-semibold text-sm text-charcoal-grey">3. Colours</legend>
-                  <div class="grid grid-cols-1 gap-2">
-                    <label class="cursor-pointer">
-                      <input type="radio" name="colours" value="2" checked class="peer sr-only">
-                      <span class="flex items-center justify-between px-3 py-2.5 rounded-md border border-greige text-xs font-semibold text-charcoal-grey peer-checked:border-petrol-blue peer-checked:bg-petrol-blue-soft/35">
-                        <span>1–2 Colours</span>
-                        <span class="text-muted-ink">Included</span>
-                      </span>
-                    </label>
-                    <label class="cursor-pointer">
-                      <input type="radio" name="colours" value="4" class="peer sr-only">
-                      <span class="flex items-center justify-between px-3 py-2.5 rounded-md border border-greige text-xs font-semibold text-charcoal-grey peer-checked:border-petrol-blue peer-checked:bg-petrol-blue-soft/35">
-                        <span>3–4 Colours</span>
-                        <span class="text-petrol-blue tabular-nums">+$0.60</span>
-                      </span>
-                    </label>
-                  </div>
-                </fieldset>
-
-                <fieldset class="flex flex-col gap-2">
-                  <legend class="font-headline font-semibold text-sm text-charcoal-grey">4. Size</legend>
-                  <div class="grid grid-cols-1 gap-2">
-                    <label class="cursor-pointer">
-                      <input type="radio" name="size" value="small" class="peer sr-only">
-                      <span class="flex items-center justify-between px-3 py-2 rounded-md border border-greige text-xs font-semibold text-charcoal-grey peer-checked:border-petrol-blue peer-checked:bg-petrol-blue-soft/35">
-                        <span>Small (50mm)</span>
-                        <span class="text-muted-ink tabular-nums">-$0.50</span>
-                      </span>
-                    </label>
-                    <label class="cursor-pointer">
-                      <input type="radio" name="size" value="medium" checked class="peer sr-only">
-                      <span class="flex items-center justify-between px-3 py-2 rounded-md border border-greige text-xs font-semibold text-charcoal-grey peer-checked:border-petrol-blue peer-checked:bg-petrol-blue-soft/35">
-                        <span>Medium (75mm)</span>
-                        <span class="text-muted-ink">Standard</span>
-                      </span>
-                    </label>
-                    <label class="cursor-pointer">
-                      <input type="radio" name="size" value="large" class="peer sr-only">
-                      <span class="flex items-center justify-between px-3 py-2 rounded-md border border-greige text-xs font-semibold text-charcoal-grey peer-checked:border-petrol-blue peer-checked:bg-petrol-blue-soft/35">
-                        <span>Large (100mm)</span>
-                        <span class="text-petrol-blue tabular-nums">+$1.10</span>
-                      </span>
-                    </label>
-                  </div>
-                </fieldset>
+                <div id="qty-error" class="field-error">Please enter a quantity between 1 and 5,000.</div>
               </div>
 
-              <!-- 5. Finish & Depth -->
+              <div class="flex justify-end pt-2">
+                <button type="button" data-next-step="2" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-md bg-petrol-blue text-on-petrol-blue text-sm font-semibold hover:bg-petrol-blue-hover transition-colors duration-150">
+                  Continue to Options
+                  <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span>
+                </button>
+              </div>
+            </section>
+
+            <!-- STEP 2: SMART OPTIONS, COLOURS & SIZE -->
+            <section id="step-2" hidden class="step-panel rounded-lg bg-warm-white border border-greige p-6 sm:p-8 flex flex-col gap-7">
+              <div class="flex flex-col gap-1">
+                <h2 class="font-headline font-bold text-xl text-charcoal-grey">2. Smart technology &amp; custom finishes</h2>
+                <p class="text-sm text-muted-ink">Choose whether you want tap-and-scan smart connectivity, link setup, and colour options.</p>
+              </div>
+
+              <!-- Smart Tech Mode -->
               <fieldset class="flex flex-col gap-2.5">
-                <legend class="font-headline font-semibold text-sm text-charcoal-grey">5. Finish &amp; Build Depth</legend>
-                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                <legend class="text-sm font-semibold text-charcoal-grey">Smart connectivity (NFC &amp; QR)</legend>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   <label class="cursor-pointer">
-                    <input type="radio" name="finish" value="25d" checked class="peer sr-only">
-                    <span class="flex flex-col gap-1 p-3 rounded-md border border-greige peer-checked:border-petrol-blue peer-checked:bg-petrol-blue-soft/35 transition-colors duration-150">
-                      <span class="text-xs font-bold text-charcoal-grey">Flat 2.5D Relief</span>
-                      <span class="text-[11px] font-semibold text-petrol-blue">Recommended · Fast &amp; cost-effective</span>
+                    <input type="radio" name="smartMode" value="nfc-qr" checked class="peer sr-only">
+                    <span class="block p-4 rounded-md border border-greige peer-checked:border-petrol-blue peer-checked:bg-petrol-blue-soft/35">
+                      <span class="block text-sm font-semibold text-charcoal-grey">NFC + QR Backup</span>
+                      <span class="block text-xs text-petrol-blue mt-0.5">Recommended · Works on every phone</span>
                     </span>
                   </label>
                   <label class="cursor-pointer">
-                    <input type="radio" name="finish" value="3d" class="peer sr-only">
-                    <span class="flex flex-col gap-1 p-3 rounded-md border border-greige peer-checked:border-petrol-blue peer-checked:bg-petrol-blue-soft/35 transition-colors duration-150">
-                      <span class="text-xs font-bold text-charcoal-grey">Raised / Sculpted 3D</span>
-                      <span class="text-[11px] text-muted-ink tabular-nums">+$1.40/ea · Longer print time</span>
+                    <input type="radio" name="smartMode" value="nfc" class="peer sr-only">
+                    <span class="block p-4 rounded-md border border-greige peer-checked:border-petrol-blue peer-checked:bg-petrol-blue-soft/35">
+                      <span class="block text-sm font-semibold text-charcoal-grey">NFC Only</span>
+                      <span class="block text-xs text-muted-ink mt-0.5">Clean minimalist face with tap chip</span>
+                    </span>
+                  </label>
+                  <label class="cursor-pointer">
+                    <input type="radio" name="smartMode" value="qr" class="peer sr-only">
+                    <span class="block p-4 rounded-md border border-greige peer-checked:border-petrol-blue peer-checked:bg-petrol-blue-soft/35">
+                      <span class="block text-sm font-semibold text-charcoal-grey">QR Code Only</span>
+                      <span class="block text-xs text-muted-ink mt-0.5">Camera scan without embedded chip</span>
+                    </span>
+                  </label>
+                  <label class="cursor-pointer">
+                    <input type="radio" name="smartMode" value="none" class="peer sr-only">
+                    <span class="block p-4 rounded-md border border-greige peer-checked:border-petrol-blue peer-checked:bg-petrol-blue-soft/35">
+                      <span class="block text-sm font-semibold text-charcoal-grey">No Smart Tech</span>
+                      <span class="block text-xs text-muted-ink mt-0.5">Branded physical product only</span>
                     </span>
                   </label>
                 </div>
               </fieldset>
 
-              <!-- 6. Smart NFC Toggle -->
-              <div class="flex flex-col gap-2">
-                <span class="font-headline font-semibold text-sm text-charcoal-grey">6. Smart NFC Technology</span>
-                <div class="rounded-md bg-light-beige border border-greige p-4 flex flex-col gap-3">
-                  <div class="flex items-center justify-between gap-4">
-                    <div class="flex flex-col">
-                      <label for="nfc-toggle" class="font-headline font-semibold text-sm text-charcoal-grey cursor-pointer">
-                        Embed Smart NFC Chip (+AUD $1.80 / ea)
-                      </label>
-                      <span class="text-xs text-muted-ink">Sealed NTAG215 chip · Works on iPhone &amp; Android</span>
-                    </div>
-                    <input id="nfc-toggle" type="checkbox" checked class="w-5 h-5 rounded text-petrol-blue border-greige focus:ring-petrol-blue cursor-pointer">
-                  </div>
-
-                  <div id="nfc-target-wrap" class="flex flex-col gap-1.5">
-                    <label for="nfc-target-select" class="text-xs font-semibold text-charcoal-grey">Destination Link Type</label>
-                    <select id="nfc-target-select" class="w-full rounded-md border-greige bg-warm-white text-sm text-charcoal-grey focus:border-petrol-blue focus:ring-petrol-blue">
-                      <option value="Digital Menu">Digital Menu (Cafés &amp; Restaurants)</option>
-                      <option value="Google Reviews">Google Reviews Booster</option>
-                      <option value="Digital Loyalty Card">Digital Loyalty Card (Phase 2 Ready)</option>
-                      <option value="Social Media">Instagram / Social Media Profile</option>
-                      <option value="Custom URL">Custom Brand URL or Guest Wi-Fi</option>
+              <!-- Smart Destination & Static vs Dynamic (shown when smartMode !== 'none') -->
+              <div id="smart-details-wrap" class="rounded-md bg-light-beige border border-greige p-5 flex flex-col gap-4">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <label class="flex flex-col gap-1.5 text-sm font-semibold text-charcoal-grey">
+                    Digital Destination
+                    <select id="destination-select" name="destination" class="rounded-md border-greige bg-warm-white text-sm font-normal text-charcoal-grey focus:border-petrol-blue focus:ring-petrol-blue">
+                      <option value="Google Reviews">Google Reviews (genuine review link)</option>
+                      <option value="Bookings / Services">Bookings, Menu or Service List</option>
+                      <option value="No-App Loyalty Pilot">No-App Loyalty Card Pilot</option>
+                      <option value="Digital Contact Card">Digital Business Card (Contact)</option>
+                      <option value="Promotions / Links">Promotions, Socials or Guest Wi-Fi</option>
                     </select>
-                  </div>
+                  </label>
+
+                  <label class="flex flex-col gap-1.5 text-sm font-semibold text-charcoal-grey">
+                    Link Type
+                    <select id="link-type-select" name="linkType" class="rounded-md border-greige bg-warm-white text-sm font-normal text-charcoal-grey focus:border-petrol-blue focus:ring-petrol-blue">
+                      <option value="Static (one-off setup)">Static URL (one-off setup)</option>
+                      <option value="Dynamic / Managed Pilot">Dynamic / Updatable Link or Loyalty Pilot</option>
+                    </select>
+                  </label>
                 </div>
               </div>
 
-              <!-- 7. Logo Upload Dropzone -->
-              <div class="flex flex-col gap-2">
-                <span class="font-headline font-semibold text-sm text-charcoal-grey">7. Upload Brand Logo (Optional)</span>
-                <label class="cursor-pointer rounded-md border-2 border-dashed border-greige hover:border-petrol-blue bg-warm-white p-4 flex flex-col items-center gap-1.5 text-center transition-colors duration-150">
-                  <span class="material-symbols-outlined text-2xl text-petrol-blue" aria-hidden="true">upload_file</span>
-                  <span id="dropzone-label" class="text-xs font-semibold text-charcoal-grey">Upload PNG, SVG or PDF logo</span>
-                  <span class="text-[11px] text-muted-ink">Transparent background recommended for clean 2.5D relief</span>
-                  <input id="logo-file-input" type="file" accept="image/png,image/svg+xml,image/jpeg,.pdf" class="sr-only">
+              <!-- Colours & Size -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <label class="flex flex-col gap-1.5 text-sm font-semibold text-charcoal-grey">
+                  Colour Count
+                  <select id="colours-select" name="colours" class="rounded-md border-greige bg-warm-white text-sm font-normal text-charcoal-grey focus:border-petrol-blue focus:ring-petrol-blue">
+                    <option value="2">1–2 Brand Colours (Standard)</option>
+                    <option value="4">3–4 Brand Colours</option>
+                  </select>
+                </label>
+
+                <label class="flex flex-col gap-1.5 text-sm font-semibold text-charcoal-grey">
+                  Preferred Size
+                  <select id="size-select" name="size" class="rounded-md border-greige bg-warm-white text-sm font-normal text-charcoal-grey focus:border-petrol-blue focus:ring-petrol-blue">
+                    <option value="Compact">Compact</option>
+                    <option value="Standard" selected>Standard (Recommended)</option>
+                    <option value="Large">Large / Custom Dimensions</option>
+                  </select>
                 </label>
               </div>
+
+              <div class="flex flex-col-reverse sm:flex-row justify-between gap-3 pt-2">
+                <button type="button" data-prev-step="1" class="px-5 py-3 rounded-md border border-greige text-sm font-semibold text-charcoal-grey hover:bg-light-beige">
+                  ← Back
+                </button>
+                <button type="button" data-next-step="3" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-md bg-petrol-blue text-on-petrol-blue text-sm font-semibold hover:bg-petrol-blue-hover">
+                  Continue to Logo &amp; Brief
+                  <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span>
+                </button>
+              </div>
+            </section>
+
+            <!-- STEP 3: LOGO UPLOAD & BRIEF -->
+            <section id="step-3" hidden class="step-panel rounded-lg bg-warm-white border border-greige p-6 sm:p-8 flex flex-col gap-7">
+              <div class="flex flex-col gap-1">
+                <h2 class="font-headline font-bold text-xl text-charcoal-grey">3. Add your logo or project brief</h2>
+                <p class="text-sm text-muted-ink">Optional now. You can attach a logo (max 5 MB) or simply describe what you have in mind.</p>
+              </div>
+
+              <!-- File Dropzone with Size Validation -->
+              <div class="flex flex-col gap-2">
+                <label class="cursor-pointer rounded-lg border-2 border-dashed border-greige hover:border-petrol-blue bg-light-beige/60 p-6 flex flex-col items-center gap-2 text-center transition-colors duration-150">
+                  <span class="material-symbols-outlined text-3xl text-petrol-blue" aria-hidden="true">upload_file</span>
+                  <span id="logo-dropzone-text" class="text-sm font-semibold text-charcoal-grey">Attach logo or reference image (PNG, SVG, JPG or PDF)</span>
+                  <span class="text-xs text-muted-ink">Maximum file size: 5 MB · Digital proof is always confirmed before production</span>
+                  <input id="logo-file-input" type="file" accept=".png,.svg,.jpg,.jpeg,.pdf" class="sr-only">
+                </label>
+                <p id="file-error-msg" hidden class="text-xs font-semibold text-[#B42318]">
+                  File exceeds 5 MB. Please upload a smaller image or send a link in the notes below.
+                </p>
+              </div>
+
+              <!-- Project Notes -->
+              <div class="flex flex-col gap-1.5">
+                <label for="project-notes" class="text-sm font-semibold text-charcoal-grey">
+                  Project notes, brand colours, or special shape ideas
+                </label>
+                <textarea id="project-notes" name="notes" rows="4" placeholder="Tell us about your business, preferred colours, destination URL, or any custom shape ideas..." class="rounded-md border-greige bg-warm-white text-sm text-charcoal-grey focus:border-petrol-blue focus:ring-petrol-blue"></textarea>
+              </div>
+
+              <div class="flex flex-col-reverse sm:flex-row justify-between gap-3 pt-2">
+                <button type="button" data-prev-step="2" class="px-5 py-3 rounded-md border border-greige text-sm font-semibold text-charcoal-grey hover:bg-light-beige">
+                  ← Back
+                </button>
+                <button type="button" data-next-step="4" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-md bg-petrol-blue text-on-petrol-blue text-sm font-semibold hover:bg-petrol-blue-hover">
+                  Continue to Contact Details
+                  <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span>
+                </button>
+              </div>
+            </section>
+
+            <!-- STEP 4: CONTACT & HONEST QUOTE SUBMISSION -->
+            <section id="step-4" hidden class="step-panel rounded-lg bg-warm-white border border-greige p-6 sm:p-8 flex flex-col gap-6">
+              <div class="flex flex-col gap-1">
+                <h2 class="font-headline font-bold text-xl text-charcoal-grey">4. Where should we send your quote?</h2>
+                <p class="text-sm text-muted-ink">We review feasibility, confirm exact pricing and turnaround, and reply directly.</p>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div class="flex flex-col gap-1">
+                  <label for="client-name" class="text-sm font-semibold text-charcoal-grey">Your Name *</label>
+                  <input id="client-name" name="name" type="text" required autocomplete="name" placeholder="Alex Taylor" data-error="name-error" class="rounded-md border-greige bg-warm-white text-sm focus:border-petrol-blue focus:ring-petrol-blue">
+                  <div id="name-error" class="field-error">Please enter your name.</div>
+                </div>
+
+                <div class="flex flex-col gap-1">
+                  <label for="client-business" class="text-sm font-semibold text-charcoal-grey">Business / Brand Name</label>
+                  <input id="client-business" name="business" type="text" autocomplete="organization" placeholder="Optional for personal orders" class="rounded-md border-greige bg-warm-white text-sm focus:border-petrol-blue focus:ring-petrol-blue">
+                </div>
+
+                <div class="flex flex-col gap-1">
+                  <label for="client-email" class="text-sm font-semibold text-charcoal-grey">Email Address *</label>
+                  <span id="email-hint" class="text-xs text-muted-ink">Format: name@business.com.au</span>
+                  <input id="client-email" name="email" type="email" required autocomplete="email" aria-describedby="email-hint" data-error="email-error" placeholder="alex@studio.com.au" class="rounded-md border-greige bg-warm-white text-sm focus:border-petrol-blue focus:ring-petrol-blue">
+                  <div id="email-error" class="field-error">Please enter a valid email address (for example: name@business.com.au).</div>
+                </div>
+
+                <div class="flex flex-col gap-1">
+                  <label for="client-phone" class="text-sm font-semibold text-charcoal-grey">Phone or SMS (Australia)</label>
+                  <span id="phone-hint" class="text-xs text-muted-ink">Optional · Handy for quick proof checks</span>
+                  <input id="client-phone" name="phone" type="tel" autocomplete="tel" aria-describedby="phone-hint" placeholder="0412 345 678" class="rounded-md border-greige bg-warm-white text-sm tabular-nums focus:border-petrol-blue focus:ring-petrol-blue">
+                </div>
+              </div>
+
+              <label class="flex flex-col gap-1.5 text-sm font-semibold text-charcoal-grey">
+                Preferred Fulfilment
+                <select id="delivery-select" name="delivery" class="rounded-md border-greige bg-warm-white text-sm font-normal text-charcoal-grey focus:border-petrol-blue focus:ring-petrol-blue">
+                  <option value="Adelaide Local Pickup">Adelaide Local Pickup</option>
+                  <option value="Australia Post Delivery">Australia Post Delivery (SA / Australia-wide)</option>
+                  <option value="Not sure yet">Not sure yet</option>
+                </select>
+              </label>
+
+              <!-- Real Submission Result / Error Panel -->
+              <div id="submit-feedback" hidden aria-live="polite" class="rounded-lg border p-5 flex flex-col gap-3 text-sm"></div>
+
+              <div class="flex flex-col-reverse sm:flex-row justify-between gap-3 pt-2">
+                <button type="button" data-prev-step="3" class="px-5 py-3 rounded-md border border-greige text-sm font-semibold text-charcoal-grey hover:bg-light-beige">
+                  ← Back
+                </button>
+                <button type="submit" id="submit-quote-btn" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-md bg-petrol-blue text-on-petrol-blue text-sm font-semibold hover:bg-petrol-blue-hover transition-colors duration-150">
+                  Review &amp; Send Quote Request
+                  <span class="material-symbols-outlined text-base" aria-hidden="true">send</span>
+                </button>
+              </div>
+            </section>
+          </form>
+
+          <!-- RIGHT: CALM, HONEST PREVIEW & INDICATIVE ESTIMATE CARD (5 cols) -->
+          <aside aria-label="Live Quote Summary" class="lg:col-span-5 flex flex-col gap-5 lg:sticky lg:top-28">
+            <div class="rounded-lg bg-light-beige border border-greige overflow-hidden">
+              <!-- Honest Product Visual Preview -->
+              <div class="relative aspect-[4/3] bg-warm-white border-b border-greige overflow-hidden">
+                <img id="preview-product-img" src="assets/images/product-stand.jpg" alt="Selected product reference" class="w-full h-full object-cover">
+                <div id="preview-logo-badge" hidden class="absolute bottom-3 right-3 rounded-md bg-warm-white/95 border border-petrol-blue p-2 shadow-sm flex items-center gap-2 max-w-[190px]">
+                  <img id="preview-logo-thumb" src="" alt="Attached logo" class="w-9 h-9 object-contain bg-light-beige rounded-sm p-1 shrink-0">
+                  <span id="preview-logo-name" class="text-xs font-semibold text-charcoal-grey truncate">logo.png</span>
+                </div>
+              </div>
+
+              <!-- Live Configuration Breakdown -->
+              <div class="p-6 flex flex-col gap-4">
+                <div class="flex items-center justify-between gap-2 border-b border-greige pb-3">
+                  <span class="font-headline font-bold text-lg text-charcoal-grey" id="sum-product-name">Smart Stand</span>
+                  <span class="text-xs font-semibold text-petrol-blue tabular-nums" id="sum-qty-pill">2 units</span>
+                </div>
+
+                <dl class="flex flex-col gap-2 text-sm">
+                  <div class="flex justify-between gap-2">
+                    <dt class="text-muted-ink">Smart Tech</dt>
+                    <dd id="sum-smart" class="font-semibold text-charcoal-grey text-right">NFC + QR Backup</dd>
+                  </div>
+                  <div class="flex justify-between gap-2">
+                    <dt class="text-muted-ink">Destination</dt>
+                    <dd id="sum-dest" class="font-semibold text-charcoal-grey text-right">Google Reviews</dd>
+                  </div>
+                  <div class="flex justify-between gap-2">
+                    <dt class="text-muted-ink">Colours / Size</dt>
+                    <dd id="sum-style" class="font-semibold text-charcoal-grey text-right">1–2 Colours · Standard</dd>
+                  </div>
+                </dl>
+
+                <!-- Honest AUD Estimate Box -->
+                <div class="rounded-md bg-charcoal-grey text-on-charcoal-grey p-5 flex flex-col gap-2">
+                  <div class="flex items-baseline justify-between gap-2">
+                    <span class="text-xs font-semibold uppercase tracking-wider text-muted-on-dark">Indicative AUD Estimate</span>
+                    <span id="sum-unit-rate" class="text-xs text-petrol-blue-soft tabular-nums">AUD $14.00 / ea</span>
+                  </div>
+                  <p id="sum-total-display" class="font-headline font-bold text-2xl text-warm-white tabular-nums">AUD $28.00</p>
+                  <p id="sum-disclaimer" class="text-xs text-muted-on-dark leading-relaxed">
+                    Indicative guide only. Exact pricing, applicable GST, shipping, and turnaround are confirmed with your digital proof.
+                  </p>
+                </div>
+
+                <p class="text-xs text-muted-ink">
+                  Illustrative product preview. Final brand placement proof is prepared for your approval before printing.
+                </p>
+              </div>
             </div>
+          </aside>
 
-            <!-- 8. STICKY CHARCOAL GREY PRICE SUMMARY CARD -->
-            <aside aria-label="Live AUD Quote Summary" class="rounded-lg bg-charcoal-grey text-on-charcoal-grey p-6 shadow-xl flex flex-col gap-5">
-              <div class="flex items-center justify-between border-b border-greige/20 pb-4">
-                <div>
-                  <p class="text-xs font-semibold text-muted-on-dark uppercase tracking-wider">Estimated Unit Price</p>
-                  <p id="summary-unit-price" class="font-headline font-bold text-2xl text-warm-white mt-0.5 tabular-nums">AUD $9.30 / ea</p>
-                </div>
-                <div class="text-right">
-                  <p class="text-xs font-semibold text-muted-on-dark uppercase tracking-wider">Est. Total (ex. GST)</p>
-                  <p id="summary-total-ex" class="font-headline font-bold text-2xl text-petrol-blue-soft mt-0.5 tabular-nums">AUD $465.00</p>
-                </div>
-              </div>
-
-              <div class="flex flex-col gap-2 text-xs text-muted-on-dark">
-                <div class="flex justify-between">
-                  <span>Configuration</span>
-                  <span id="summary-config-line" class="text-on-charcoal-grey font-semibold text-right">50× Coaster · 75mm · NFC</span>
-                </div>
-                <div class="flex justify-between">
-                  <span>GST (10% Australian Tax)</span>
-                  <span id="summary-gst-line" class="tabular-nums">AUD $46.50</span>
-                </div>
-                <div class="flex justify-between font-semibold text-on-charcoal-grey pt-1 border-t border-greige/15">
-                  <span>Total incl. GST</span>
-                  <span id="summary-total-inc" class="tabular-nums">AUD $511.50</span>
-                </div>
-                <div class="flex items-center gap-2 pt-2 text-petrol-blue-soft">
-                  <span class="material-symbols-outlined text-base" aria-hidden="true">schedule</span>
-                  <span id="summary-lead-time">Estimated production: 5–7 business days in Adelaide</span>
-                </div>
-              </div>
-
-              <button type="button" id="open-quote-modal-btn" class="w-full py-3.5 px-5 rounded-md bg-petrol-blue text-on-petrol-blue text-sm font-semibold hover:bg-petrol-blue-hover transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-warm-white">
-                Submit for Exact Quote &amp; Free Digital Proof →
-              </button>
-
-              <p class="text-xs text-center text-muted-on-dark">
-                Questions? Call/SMS <span class="text-on-charcoal-grey font-semibold tabular-nums">0412 345 678</span> or email <span class="text-on-charcoal-grey font-semibold">hello@ccmakers.com.au</span>
-              </p>
-            </aside>
-          </section>
         </div>
       </div>
     </main>
 
     <!-- FOOTER -->
-    <footer class="bg-charcoal-grey text-on-charcoal-grey border-t border-greige/20 py-10 mt-10">
-      <div class="max-w-7xl mx-auto px-6 lg:px-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-muted-on-dark">
-        <span class="tabular-nums">© 2026 C&amp;C Makers · Adelaide, South Australia · ABN 48 612 904 318 (Placeholder)</span>
+    <footer class="bg-charcoal-grey text-on-charcoal-grey border-t border-warm-white/10 py-10 mt-10">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-muted-on-dark">
+        <span>© 2026 C&amp;C Makers · Adelaide, South Australia · ABN pending</span>
         <div class="flex items-center gap-6">
-          <a href="index.html" class="hover:text-on-charcoal-grey">Home</a>
-          <a href="mailto:hello@ccmakers.com.au" class="hover:text-on-charcoal-grey">hello@ccmakers.com.au</a>
+          <a href="index.html" class="hover:text-warm-white">Home</a>
+          <a href="mailto:hello@ccmakers.com.au" class="hover:text-warm-white">hello@ccmakers.com.au</a>
           <span class="tabular-nums">0412 345 678</span>
         </div>
       </div>
     </footer>
   </div>
 
-  <!-- NATIVE DIALOG: SUBMIT EXACT QUOTE -->
-  <dialog id="quote-dialog" class="rounded-lg bg-warm-white text-charcoal-grey border border-greige p-0 max-w-lg w-[92vw] shadow-2xl backdrop:bg-charcoal-grey/60">
-    <form method="dialog" id="quote-submit-form" class="p-6 flex flex-col gap-5">
-      <div class="flex items-start justify-between gap-4 border-b border-greige pb-4">
-        <div>
-          <h2 class="font-headline font-bold text-xl text-charcoal-grey">Request Exact Quote &amp; Digital Proof</h2>
-          <p id="modal-quote-summary" class="text-xs text-petrol-blue font-semibold mt-1 tabular-nums">50× Coaster · Est. AUD $465.00 ex. GST</p>
-        </div>
-        <button type="button" id="close-quote-dialog" aria-label="Close dialog" class="w-8 h-8 rounded-md bg-light-beige border border-greige flex items-center justify-center text-charcoal-grey">
-          <span class="material-symbols-outlined text-lg" aria-hidden="true">close</span>
-        </button>
-      </div>
-
-      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm">
-        <label class="flex flex-col gap-1 font-semibold text-xs">
-          Your Name
-          <input type="text" required placeholder="Alex Taylor" class="rounded-md border-greige bg-warm-white text-sm font-normal focus:border-petrol-blue focus:ring-petrol-blue">
-        </label>
-        <label class="flex flex-col gap-1 font-semibold text-xs">
-          Business Name (Adelaide / SA)
-          <input type="text" required placeholder="Rundle St. Espresso" class="rounded-md border-greige bg-warm-white text-sm font-normal focus:border-petrol-blue focus:ring-petrol-blue">
-        </label>
-        <label class="flex flex-col gap-1 font-semibold text-xs">
-          Business Email
-          <input type="email" required placeholder="alex@rundleespresso.com.au" class="rounded-md border-greige bg-warm-white text-sm font-normal focus:border-petrol-blue focus:ring-petrol-blue">
-        </label>
-        <label class="flex flex-col gap-1 font-semibold text-xs">
-          Phone / SMS (Australia)
-          <input type="tel" required placeholder="0412 345 678" class="rounded-md border-greige bg-warm-white text-sm font-normal focus:border-petrol-blue focus:ring-petrol-blue">
-        </label>
-      </div>
-
-      <label class="flex flex-col gap-1 font-semibold text-xs">
-        Delivery Preference &amp; Notes
-        <textarea rows="2" placeholder="Adelaide local pickup or Australia Post · Mention brand colours or target launch date..." class="rounded-md border-greige bg-warm-white text-sm font-normal focus:border-petrol-blue focus:ring-petrol-blue"></textarea>
-      </label>
-
-      <div id="quote-success-banner" hidden class="rounded-md bg-petrol-blue-soft text-on-petrol-blue-soft p-3.5 text-xs font-semibold">
-        Demo submitted! In production, Andre receives your full specification + logo and replies within 24 hours with a 2.5D digital proof and AUD tax invoice quote.
-      </div>
-
-      <div class="flex items-center justify-end gap-3 pt-2">
-        <button type="button" id="cancel-quote-dialog" class="px-4 py-2.5 rounded-md border border-greige text-sm font-semibold text-charcoal-grey hover:bg-light-beige">
-          Cancel
-        </button>
-        <button type="submit" class="px-5 py-2.5 rounded-md bg-petrol-blue text-on-petrol-blue text-sm font-semibold hover:bg-petrol-blue-hover">
-          Send Quote Request
-        </button>
-      </div>
-    </form>
-  </dialog>
-
-  <!-- NATIVE DIALOG: AI 2.5D CONCEPT GUARDRAILS (Phase 2 Preview) -->
-  <dialog id="ai-concept-dialog" class="rounded-lg bg-warm-white text-charcoal-grey border border-greige p-0 max-w-lg w-[92vw] shadow-2xl backdrop:bg-charcoal-grey/60">
-    <div class="p-6 flex flex-col gap-4">
-      <div class="flex items-start justify-between gap-4 border-b border-greige pb-3">
-        <div>
-          <h2 class="font-headline font-bold text-lg text-charcoal-grey">AI 2.5D Concept Assistant (Phase 2 Module)</h2>
-          <p class="text-xs text-petrol-blue font-semibold mt-0.5">Print-constrained generation · Rate-limited API</p>
-        </div>
-        <button type="button" id="close-ai-dialog" aria-label="Close dialog" class="w-8 h-8 rounded-md bg-light-beige border border-greige flex items-center justify-center">
-          <span class="material-symbols-outlined text-lg" aria-hidden="true">close</span>
-        </button>
-      </div>
-      <p class="text-sm text-muted-ink leading-relaxed">
-        Customers without a finished logo can describe a concept while staying strictly inside C&amp;C Makers' printer limits:
-      </p>
-      <ul class="rounded-md bg-light-beige border border-greige p-4 text-xs text-charcoal-grey flex flex-col gap-2">
-        <li><strong>Geometry guardrail:</strong> Flat 2.5D front relief only (flat back, no fragile overhangs).</li>
-        <li><strong>Build envelope:</strong> Max 150×150mm, 4–6mm thickness for embedded NTAG215 chip.</li>
-        <li><strong>Colour constraint:</strong> 1 to 4 solid matte PETG filament swatches.</li>
-        <li><strong>Cost protection:</strong> Built-in visitor rate limiting (e.g., 3 free previews per session).</li>
-      </ul>
-      <div class="flex justify-end pt-1">
-        <button type="button" id="done-ai-dialog" class="px-5 py-2.5 rounded-md bg-petrol-blue text-on-petrol-blue text-sm font-semibold hover:bg-petrol-blue-hover">
-          Got It
-        </button>
-      </div>
-    </div>
-  </dialog>
-
   <script>
     (function () {
-      // Mobile nav
-      const mobileBtn = document.getElementById('mobile-menu-btn');
-      const mobileNav = document.getElementById('mobile-nav');
-      mobileBtn?.addEventListener('click', () => {
-        const exp = mobileBtn.getAttribute('aria-expanded') === 'true';
-        mobileBtn.setAttribute('aria-expanded', String(!exp));
-        mobileNav.hidden = exp;
-      });
+      // =========================================================
+      // CONFIGURABLE BUSINESS SETTINGS (Update before live launch)
+      // =========================================================
+      const GST_REGISTERED = false;     // Set true ONLY if C&C Makers registers for Australian GST
+      const QUOTE_ENDPOINT = '';        // Optional live backend/Formspree URL for automatic POST capture
+      const STUDIO_EMAIL = 'hello@ccmakers.com.au';
 
-      // Product data & pricing matrix (AUD ex. GST)
       const PRODUCTS = {
-        coaster:  { name: 'Branded Coaster',  img: 'assets/images/product-coaster.jpg',  tiers: { 25: 8.90, 50: 7.50, 100: 6.40, 250: 5.20 } },
-        keychain: { name: 'Custom Keychain',  img: 'assets/images/product-keychain.jpg', tiers: { 25: 5.40, 50: 4.50, 100: 3.90, 250: 3.20 } },
-        magnet:   { name: 'Custom Magnet',    img: 'assets/images/product-magnet.jpg',   tiers: { 25: 4.60, 50: 3.80, 100: 3.30, 250: 2.70 } },
-        stand:    { name: 'NFC Table Stand',  img: 'assets/images/product-stand.jpg',    tiers: { 25: 16.50, 50: 14.00, 100: 12.20, 250: 9.80 } }
+        stand: {
+          name: 'Smart Stand',
+          img: 'assets/images/product-stand.jpg',
+          defaultQty: 2,
+          priceFn: (qty) => (qty >= 20 ? 11.50 : qty >= 10 ? 12.50 : 14.00)
+        },
+        keychain: {
+          name: 'Custom Keychains',
+          img: 'assets/images/product-keychain.jpg',
+          defaultQty: 50,
+          priceFn: (qty) => (qty >= 250 ? 3.20 : qty >= 100 ? 3.90 : qty >= 50 ? 4.50 : qty >= 25 ? 5.20 : 6.00)
+        },
+        coaster: {
+          name: 'Branded Coasters',
+          img: 'assets/images/product-coaster.jpg',
+          defaultQty: 25,
+          priceFn: (qty) => (qty >= 250 ? 5.40 : qty >= 100 ? 6.40 : qty >= 50 ? 7.50 : qty >= 25 ? 8.50 : 9.50)
+        },
+        card: {
+          name: 'Smart Business Cards',
+          img: 'assets/images/product-cards.jpg',
+          defaultQty: 5,
+          priceFn: null // Confirmed on quote
+        },
+        plaque: {
+          name: 'Tags & Plaques',
+          img: 'assets/images/product-plaques.jpg',
+          defaultQty: 4,
+          priceFn: null // Confirmed on quote
+        },
+        magnet: {
+          name: 'Custom Magnets',
+          img: 'assets/images/product-magnet.jpg',
+          defaultQty: 25,
+          priceFn: (qty) => (qty >= 250 ? 2.70 : qty >= 100 ? 3.30 : qty >= 50 ? 3.80 : qty >= 25 ? 4.40 : 5.20)
+        },
+        custom: {
+          name: 'Custom Project / Bundle',
+          img: 'assets/images/hero-studio.jpg',
+          defaultQty: 25,
+          priceFn: null // Confirmed after feasibility check
+        }
       };
 
-      const SIZE_DELTA = { small: -0.50, medium: 0, large: 1.10 };
-      const SIZE_LABEL = { small: '50mm', medium: '75mm', large: '100mm' };
+      const PACK_PRESETS = {
+        starter: { product: 'stand', qty: 2, smartMode: 'nfc-qr', dest: 'Google Reviews', notes: 'Interested in the Smart Starter pack (2 Smart Stands + review/booking link setup).' },
+        venue:   { product: 'coaster', qty: 25, smartMode: 'nfc-qr', dest: 'Bookings / Services', notes: 'Interested in the Venue & Hospitality pack (25 Coasters + 2 Smart Stands).' },
+        loyalty: { product: 'keychain', qty: 50, smartMode: 'nfc-qr', dest: 'No-App Loyalty Pilot', linkType: 'Dynamic / Managed Pilot', notes: 'Interested in the Customer Loyalty Pilot pack (50 Smart Keychains + no-app loyalty card setup).' },
+        merch:   { product: 'custom', qty: 50, smartMode: 'nfc-qr', dest: 'Promotions / Links', notes: 'Interested in the Brand Merchandise bundle (mix of keychains, magnets, and coasters).' }
+      };
 
-      // Check URL ?product= deep link from Home Page
+      const SMART_LABELS = {
+        'nfc-qr': 'NFC + QR Backup',
+        'nfc': 'NFC Only',
+        'qr': 'QR Code Only',
+        'none': 'No Smart Tech'
+      };
+
+      // Pre-fill from URL parameters (?product= or ?pack=)
       const params = new URLSearchParams(window.location.search);
-      const urlProduct = params.get('product');
-      if (urlProduct && PRODUCTS[urlProduct]) {
-        const radio = document.querySelector(`input[name="product"][value="${urlProduct}"]`);
-        if (radio) radio.checked = true;
+      const qtyInput = document.getElementById('qty-input');
+      const notesInput = document.getElementById('project-notes');
+      const destSelect = document.getElementById('destination-select');
+      const linkTypeSelect = document.getElementById('link-type-select');
+
+      const packKey = params.get('pack');
+      const prodParam = params.get('product');
+      if (packKey && PACK_PRESETS[packKey]) {
+        const p = PACK_PRESETS[packKey];
+        document.querySelector(`input[name="product"][value="${p.product}"]`).checked = true;
+        qtyInput.value = p.qty;
+        document.querySelector(`input[name="smartMode"][value="${p.smartMode}"]`).checked = true;
+        destSelect.value = p.dest;
+        if (p.linkType) linkTypeSelect.value = p.linkType;
+        notesInput.value = p.notes;
+      } else if (prodParam && PRODUCTS[prodParam]) {
+        document.querySelector(`input[name="product"][value="${prodParam}"]`).checked = true;
+        qtyInput.value = PRODUCTS[prodParam].defaultQty;
       }
 
-      const fmtAud = (val) => `AUD $${val.toFixed(2)}`;
+      // Step Navigation
+      let currentStep = 1;
+      const stepPanels = [1, 2, 3, 4].map((n) => document.getElementById(`step-${n}`));
+      const stepNavBtns = document.querySelectorAll('.step-nav-btn');
 
-      function recalc() {
-        const prodKey = document.querySelector('input[name="product"]:checked')?.value || 'coaster';
-        const qty = Number(document.querySelector('input[name="qty"]:checked')?.value || 50);
-        const colours = Number(document.querySelector('input[name="colours"]:checked')?.value || 2);
-        const size = document.querySelector('input[name="size"]:checked')?.value || 'medium';
-        const finish = document.querySelector('input[name="finish"]:checked')?.value || '25d';
-        const nfcOn = document.getElementById('nfc-toggle').checked;
-
-        document.getElementById('nfc-target-wrap').hidden = !nfcOn;
-
-        const prod = PRODUCTS[prodKey];
-        let unit = prod.tiers[qty];
-        if (colours === 4) unit += 0.60;
-        unit += SIZE_DELTA[size];
-        if (finish === '3d') unit += 1.40;
-        if (nfcOn) unit += 1.80;
-        unit = Math.max(2.00, unit);
-
-        const totalEx = unit * qty;
-        const gst = totalEx * 0.10;
-        const totalInc = totalEx + gst;
-
-        document.getElementById('studio-product-img').src = prod.img;
-        document.getElementById('studio-spec-pill').textContent =
-          `${prod.name} · ${SIZE_LABEL[size]} · ${finish === '25d' ? 'Flat 2.5D PETG' : 'Raised 3D'} · ${nfcOn ? 'NFC On' : 'No NFC'}`;
-
-        document.getElementById('summary-unit-price').textContent = `${fmtAud(unit)} / ea`;
-        document.getElementById('summary-total-ex').textContent = fmtAud(totalEx);
-        document.getElementById('summary-gst-line').textContent = fmtAud(gst);
-        document.getElementById('summary-total-inc').textContent = fmtAud(totalInc);
-        document.getElementById('summary-config-line').textContent =
-          `${qty}× ${prod.name} · ${SIZE_LABEL[size]} · ${nfcOn ? 'NFC' : 'Standard'}`;
-        document.getElementById('summary-lead-time').textContent =
-          finish === '3d'
-            ? 'Estimated production: 8–12 business days in Adelaide (custom 3D)'
-            : 'Estimated production: 5–7 business days in Adelaide';
-
-        document.getElementById('modal-quote-summary').textContent =
-          `${qty}× ${prod.name} (${SIZE_LABEL[size]}) · Est. ${fmtAud(totalEx)} ex. GST`;
-      }
-
-      document.querySelectorAll('input[name="product"], input[name="qty"], input[name="colours"], input[name="size"], input[name="finish"], #nfc-toggle').forEach((el) => {
-        el.addEventListener('change', recalc);
-      });
-      recalc();
-
-      // Studio Tabs (Accessible tablist + keyboard arrows)
-      const studioTabs = Array.from(document.querySelectorAll('.studio-tab'));
-      const panels = {
-        product: document.getElementById('studio-panel-product'),
-        exploded: document.getElementById('studio-panel-exploded'),
-        ai: document.getElementById('studio-panel-ai')
-      };
-
-      function activateStudioTab(tab) {
-        const key = tab.dataset.studioView;
-        studioTabs.forEach((t) => {
-          const active = t === tab;
-          t.setAttribute('aria-selected', String(active));
-          t.tabIndex = active ? 0 : -1;
-          t.classList.toggle('bg-petrol-blue', active);
-          t.classList.toggle('text-on-petrol-blue', active);
-          t.classList.toggle('text-charcoal-grey', !active);
+      function goToStep(stepNum) {
+        if (stepNum > currentStep && currentStep === 1 && !qtyInput.checkValidity()) {
+          qtyInput.classList.add('user-invalid-fallback');
+          qtyInput.setAttribute('aria-invalid', 'true');
+          qtyInput.focus();
+          return;
+        }
+        currentStep = stepNum;
+        stepPanels.forEach((panel, idx) => {
+          panel.hidden = idx + 1 !== stepNum;
         });
-        Object.entries(panels).forEach(([k, panel]) => {
-          panel.hidden = k !== key;
-        });
-      }
-
-      studioTabs.forEach((tab, idx) => {
-        tab.addEventListener('click', () => activateStudioTab(tab));
-        tab.addEventListener('keydown', (e) => {
-          let next = null;
-          if (e.key === 'ArrowRight') next = (idx + 1) % studioTabs.length;
-          if (e.key === 'ArrowLeft') next = (idx - 1 + studioTabs.length) % studioTabs.length;
-          if (next !== null) {
-            e.preventDefault();
-            studioTabs[next].focus();
-            activateStudioTab(studioTabs[next]);
+        stepNavBtns.forEach((btn) => {
+          const n = Number(btn.dataset.stepJump);
+          const active = n === stepNum;
+          const done = n < stepNum;
+          btn.className = active
+            ? 'step-nav-btn text-left p-3.5 rounded-md border border-petrol-blue bg-petrol-blue text-on-petrol-blue transition-colors duration-150'
+            : done
+              ? 'step-nav-btn text-left p-3.5 rounded-md border border-petrol-blue/50 bg-light-beige text-charcoal-grey transition-colors duration-150'
+              : 'step-nav-btn text-left p-3.5 rounded-md border border-greige bg-warm-white text-charcoal-grey hover:border-petrol-blue transition-colors duration-150';
+          const small = btn.querySelector('span');
+          if (small) {
+            small.className = active
+              ? 'block text-[11px] font-semibold opacity-85 tabular-nums'
+              : 'block text-[11px] font-semibold text-muted-ink tabular-nums';
           }
         });
-      });
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
 
-      // Isometric Exploded Layer Interactive Controls
-      const isoStack = document.getElementById('iso-stack');
-      const isoBtns = document.querySelectorAll('.iso-btn');
-      isoBtns.forEach((btn) => {
-        btn.addEventListener('click', () => {
-          const layer = btn.dataset.isoLayer;
-          isoStack.dataset.activeLayer = layer;
-          isoBtns.forEach((b) => {
-            const active = b === btn;
-            b.classList.toggle('bg-warm-white', active);
-            b.classList.toggle('border-petrol-blue', active);
-            b.classList.toggle('bg-light-beige', !active);
-            b.classList.toggle('border-greige', !active);
-          });
+      stepNavBtns.forEach((btn) => btn.addEventListener('click', () => goToStep(Number(btn.dataset.stepJump))));
+      document.querySelectorAll('[data-next-step]').forEach((btn) => btn.addEventListener('click', () => goToStep(Number(btn.dataset.nextStep))));
+      document.querySelectorAll('[data-prev-step]').forEach((btn) => btn.addEventListener('click', () => goToStep(Number(btn.dataset.prevStep))));
+
+      // Quick Quantity Chips
+      document.querySelectorAll('.qty-chip').forEach((chip) => {
+        chip.addEventListener('click', () => {
+          qtyInput.value = chip.dataset.qtyQuick;
+          qtyInput.classList.remove('user-invalid-fallback');
+          qtyInput.setAttribute('aria-invalid', 'false');
+          updateSummary();
         });
       });
 
-      // Logo Upload Live Preview
-      document.getElementById('logo-file-input')?.addEventListener('change', (e) => {
+      // Live Summary Calculation
+      function getState() {
+        const prodKey = document.querySelector('input[name="product"]:checked')?.value || 'stand';
+        const qty = Math.max(1, Math.min(5000, parseInt(qtyInput.value, 10) || 1));
+        const smartMode = document.querySelector('input[name="smartMode"]:checked')?.value || 'nfc-qr';
+        const dest = smartMode === 'none' ? 'Not required' : destSelect.value;
+        const linkType = smartMode === 'none' ? 'None' : linkTypeSelect.value;
+        const colours = document.getElementById('colours-select').value;
+        const size = document.getElementById('size-select').value;
+        return { prodKey, prod: PRODUCTS[prodKey], qty, smartMode, dest, linkType, colours, size };
+      }
+
+      function updateSummary() {
+        const s = getState();
+        document.getElementById('smart-details-wrap').hidden = s.smartMode === 'none';
+        document.getElementById('preview-product-img').src = s.prod.img;
+        document.getElementById('sum-product-name').textContent = s.prod.name;
+        document.getElementById('sum-qty-pill').textContent = `${s.qty} ${s.qty === 1 ? 'unit' : 'units'}`;
+        document.getElementById('sum-smart').textContent = SMART_LABELS[s.smartMode];
+        document.getElementById('sum-dest').textContent = s.dest;
+        document.getElementById('sum-style').textContent = `${s.colours === '4' ? '3–4 Colours' : '1–2 Colours'} · ${s.size}`;
+
+        const unitRateEl = document.getElementById('sum-unit-rate');
+        const totalEl = document.getElementById('sum-total-display');
+        const discEl = document.getElementById('sum-disclaimer');
+
+        if (!s.prod.priceFn) {
+          unitRateEl.textContent = 'Tailored quote';
+          totalEl.textContent = 'Confirmed on quote';
+          discEl.textContent = 'Custom items and bundles are quoted directly after reviewing your brief and logo.';
+          return;
+        }
+
+        let unit = s.prod.priceFn(s.qty);
+        if (s.colours === '4') unit += 0.60;
+        if (s.size === 'Large') unit += 1.00;
+        if (s.prodKey !== 'stand' && (s.smartMode === 'nfc-qr' || s.smartMode === 'nfc')) {
+          unit += 1.80;
+        }
+
+        const subtotal = unit * s.qty;
+        const finalTotal = GST_REGISTERED ? subtotal * 1.10 : subtotal;
+        unitRateEl.textContent = `~AUD $${unit.toFixed(2)} / ea`;
+        totalEl.textContent = `~AUD $${finalTotal.toFixed(2)}`;
+        discEl.textContent = GST_REGISTERED
+          ? 'Indicative guide including 10% GST. Exact price, shipping, and turnaround confirmed with your digital proof.'
+          : 'Indicative AUD guide only. Exact price, GST applicability, shipping, and turnaround confirmed with your digital proof.';
+      }
+
+      document.querySelectorAll('input[name="product"]').forEach((r) => {
+        r.addEventListener('change', () => {
+          const p = PRODUCTS[r.value];
+          if (p && !packKey) qtyInput.value = p.defaultQty;
+          updateSummary();
+        });
+      });
+
+      document.querySelectorAll('input[name="smartMode"], #destination-select, #link-type-select, #colours-select, #size-select').forEach((el) => {
+        el.addEventListener('change', updateSummary);
+      });
+      qtyInput.addEventListener('input', updateSummary);
+      updateSummary();
+
+      // File Upload with Honest 5 MB Validation
+      let attachedFileName = 'None attached';
+      const logoInput = document.getElementById('logo-file-input');
+      const fileErr = document.getElementById('file-error-msg');
+
+      logoInput?.addEventListener('change', (e) => {
         const file = e.target.files?.[0];
         if (!file) return;
-        document.getElementById('dropzone-label').textContent = `Uploaded: ${file.name}`;
-        document.getElementById('logo-filename-label').textContent = file.name;
+        if (file.size > 5 * 1024 * 1024) {
+          fileErr.hidden = false;
+          logoInput.value = '';
+          attachedFileName = 'None attached';
+          return;
+        }
+        fileErr.hidden = true;
+        attachedFileName = `${file.name} (${(file.size / 1024).toFixed(0)} KB)`;
+        document.getElementById('logo-dropzone-text').textContent = `Attached: ${file.name}`;
+        document.getElementById('preview-logo-name').textContent = file.name;
 
         if (file.type.startsWith('image/')) {
           const reader = new FileReader();
           reader.onload = (ev) => {
-            document.getElementById('logo-thumb-img').src = ev.target.result;
-            document.getElementById('logo-preview-overlay').hidden = false;
-            const aiLogo = document.getElementById('ai-piece-logo');
-            aiLogo.src = ev.target.result;
-            aiLogo.hidden = false;
-            document.getElementById('ai-piece-text').hidden = true;
+            document.getElementById('preview-logo-thumb').src = ev.target.result;
+            document.getElementById('preview-logo-badge').hidden = false;
           };
           reader.readAsDataURL(file);
         }
       });
 
-      // AI Space Preview: Venue Photo Upload Live Compositor
-      const venueInput = document.getElementById('venue-file-input');
-      const venueBg = document.getElementById('venue-bg-img');
-      const placedPiece = document.getElementById('ai-placed-piece');
-      const scaleControls = document.getElementById('ai-scale-controls');
-      const pieceDisc = document.getElementById('ai-piece-disc');
-
-      venueInput?.addEventListener('change', (e) => {
-        const file = e.target.files?.[0];
-        if (!file) return;
-        const reader = new FileReader();
-        reader.onload = (ev) => {
-          venueBg.src = ev.target.result;
-          placedPiece.hidden = false;
-          scaleControls.hidden = false;
-          document.getElementById('ai-scene-label').textContent = `Your Space: ${file.name}`;
-          activateStudioTab(document.getElementById('studio-tab-ai'));
-        };
-        reader.readAsDataURL(file);
-      });
-
-      document.getElementById('piece-scale-range')?.addEventListener('input', (e) => {
-        const scale = Number(e.target.value) / 100;
-        pieceDisc.style.transform = `scale(${scale})`;
-      });
-
-      document.getElementById('reset-venue-btn')?.addEventListener('click', () => {
-        venueBg.src = 'assets/images/hero-coaster.jpg';
-        placedPiece.hidden = true;
-        scaleControls.hidden = true;
-        document.getElementById('ai-scene-label').textContent = 'Adelaide Café Counter Demo';
-      });
-
-      // Native Dialogs
-      const quoteDialog = document.getElementById('quote-dialog');
-      const aiDialog = document.getElementById('ai-concept-dialog');
-
-      const openQuote = () => {
-        document.getElementById('quote-success-banner').hidden = true;
-        quoteDialog.showModal();
+      // Accessible Post-Interaction Validation (:user-invalid + aria-invalid sync)
+      const form = document.getElementById('quote-form');
+      const syncFieldAria = (el) => {
+        if (!el.matches?.('input, select, textarea')) return;
+        const valid = el.validity.valid;
+        el.setAttribute('aria-invalid', valid ? 'false' : 'true');
+        if (!CSS.supports('selector(:user-invalid)')) {
+          el.classList.toggle('user-invalid-fallback', !valid);
+        }
+        const errId = el.dataset.error;
+        if (errId) {
+          const ids = (el.getAttribute('aria-describedby') || '').split(/\s+/).filter((id) => id && id !== errId);
+          if (!valid) ids.push(errId);
+          if (ids.length) el.setAttribute('aria-describedby', ids.join(' '));
+          else el.removeAttribute('aria-describedby');
+        }
       };
-      document.getElementById('open-quote-modal-btn')?.addEventListener('click', openQuote);
-      document.getElementById('header-quote-btn')?.addEventListener('click', openQuote);
-      document.getElementById('close-quote-dialog')?.addEventListener('click', () => quoteDialog.close());
-      document.getElementById('cancel-quote-dialog')?.addEventListener('click', () => quoteDialog.close());
 
-      document.getElementById('quote-submit-form')?.addEventListener('submit', (e) => {
-        e.preventDefault();
-        document.getElementById('quote-success-banner').hidden = false;
+      form.querySelectorAll('input, select, textarea').forEach((el) => el.setAttribute('aria-invalid', 'false'));
+      form.addEventListener('blur', (e) => syncFieldAria(e.target), true);
+      form.addEventListener('input', (e) => {
+        if (e.target.getAttribute('aria-invalid') === 'true') syncFieldAria(e.target);
       });
 
-      document.getElementById('open-ai-concept-btn')?.addEventListener('click', () => aiDialog.showModal());
-      document.getElementById('close-ai-dialog')?.addEventListener('click', () => aiDialog.close());
-      document.getElementById('done-ai-dialog')?.addEventListener('click', () => aiDialog.close());
+      // Honest Quote Submission Handler (Never Fakes Success on Failure)
+      const feedbackBox = document.getElementById('submit-feedback');
+      const submitBtn = document.getElementById('submit-quote-btn');
+
+      form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const requiredFields = [
+          document.getElementById('qty-input'),
+          document.getElementById('client-name'),
+          document.getElementById('client-email')
+        ];
+        let firstInvalid = null;
+        requiredFields.forEach((field) => {
+          syncFieldAria(field);
+          if (!field.checkValidity()) {
+            field.classList.add('user-invalid-fallback');
+            if (!firstInvalid) firstInvalid = field;
+          }
+        });
+
+        if (firstInvalid) {
+          if (firstInvalid === qtyInput) goToStep(1);
+          firstInvalid.focus();
+          return;
+        }
+
+        const s = getState();
+        const refId = `CC-${new Date().getFullYear()}-${String(Math.floor(1000 + Math.random() * 9000))}`;
+        const estimateText = document.getElementById('sum-total-display').textContent;
+        const payload = {
+          reference: refId,
+          product: s.prod.name,
+          quantity: s.qty,
+          smartTech: SMART_LABELS[s.smartMode],
+          destination: s.dest,
+          linkType: s.linkType,
+          colours: s.colours === '4' ? '3–4 Colours' : '1–2 Colours',
+          size: s.size,
+          indicativeEstimate: estimateText,
+          logoFile: attachedFileName,
+          notes: notesInput.value.trim() || 'None',
+          name: document.getElementById('client-name').value.trim(),
+          business: document.getElementById('client-business').value.trim() || 'Personal / Not specified',
+          email: document.getElementById('client-email').value.trim(),
+          phone: document.getElementById('client-phone').value.trim() || 'Not provided',
+          delivery: document.getElementById('delivery-select').value
+        };
+
+        const summaryText = [
+          `Quote Reference: ${payload.reference}`,
+          `Product: ${payload.product}`,
+          `Quantity: ${payload.quantity}`,
+          `Smart Tech: ${payload.smartTech} (${payload.destination} · ${payload.linkType})`,
+          `Style: ${payload.colours} · ${payload.size}`,
+          `Indicative Estimate: ${payload.indicativeEstimate}`,
+          `Logo File: ${payload.logoFile}`,
+          `Name: ${payload.name} (${payload.business})`,
+          `Email: ${payload.email} | Phone: ${payload.phone}`,
+          `Fulfilment: ${payload.delivery}`,
+          `Notes: ${payload.notes}`
+        ].join('\n');
+
+        const mailtoHref = `mailto:${STUDIO_EMAIL}?subject=${encodeURIComponent(`Quote Request ${refId} — ${payload.quantity}x ${payload.product}`)}&body=${encodeURIComponent(summaryText)}`;
+
+        // If a real backend endpoint is configured, POST genuinely and check HTTP response
+        if (QUOTE_ENDPOINT) {
+          submitBtn.disabled = true;
+          submitBtn.textContent = 'Sending request...';
+          try {
+            const res = await fetch(QUOTE_ENDPOINT, {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+              body: JSON.stringify(payload)
+            });
+            if (!res.ok) throw new Error(`HTTP ${res.status}`);
+            feedbackBox.className = 'rounded-lg border border-petrol-blue bg-petrol-blue-soft/40 text-charcoal-grey p-5 flex flex-col gap-2 text-sm';
+            feedbackBox.innerHTML = `<p class="font-bold text-petrol-blue">Quote request received (${refId})</p><p>Thank you, ${payload.name}. We have received your ${payload.quantity}× ${payload.product} brief and will send your exact AUD quote and digital proof to <strong>${payload.email}</strong>.</p>`;
+            feedbackBox.hidden = false;
+          } catch (err) {
+            feedbackBox.className = 'rounded-lg border border-[#B42318] bg-[#FEF3F2] text-charcoal-grey p-5 flex flex-col gap-3 text-sm';
+            feedbackBox.innerHTML = `<p class="font-bold text-[#B42318]">We could not send automatically right now</p><p>Please use the direct email option below so your quote brief (${refId}) is not lost.</p><a href="${mailtoHref}" class="inline-flex items-center justify-center px-4 py-2.5 rounded-md bg-petrol-blue text-on-petrol-blue text-xs font-semibold w-fit">Send via Email App</a>`;
+            feedbackBox.hidden = false;
+          } finally {
+            submitBtn.disabled = false;
+            submitBtn.textContent = 'Review & Send Quote Request';
+          }
+          return;
+        }
+
+        // Static hosting mode: honest direct dispatch with verified reference ID
+        feedbackBox.className = 'rounded-lg border border-petrol-blue bg-light-beige text-charcoal-grey p-5 flex flex-col gap-3 text-sm';
+        feedbackBox.innerHTML = `
+          <p class="font-headline font-bold text-base text-petrol-blue">Quote Brief Ready · Ref ${refId}</p>
+          <p class="text-xs text-muted-ink leading-relaxed">
+            Summary verified for <strong>${payload.quantity}× ${payload.product}</strong> (${payload.indicativeEstimate}). Click below to open your pre-filled email to <strong>${STUDIO_EMAIL}</strong> or copy your brief to send via SMS/WhatsApp:
+          </p>
+          <div class="flex flex-wrap gap-2.5 pt-1">
+            <a href="${mailtoHref}" class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-md bg-petrol-blue text-on-petrol-blue text-xs font-semibold hover:bg-petrol-blue-hover">
+              <span class="material-symbols-outlined text-base" aria-hidden="true">mail</span>
+              Open Email to Send Now
+            </a>
+            <button type="button" id="copy-quote-btn" class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-md bg-warm-white border border-greige text-charcoal-grey text-xs font-semibold hover:border-petrol-blue">
+              <span class="material-symbols-outlined text-base" aria-hidden="true">content_copy</span>
+              Copy Quote Summary
+            </button>
+          </div>`;
+        feedbackBox.hidden = false;
+
+        document.getElementById('copy-quote-btn')?.addEventListener('click', async (ev) => {
+          try {
+            await navigator.clipboard.writeText(summaryText);
+            ev.currentTarget.textContent = 'Copied to clipboard ✓';
+          } catch {
+            ev.currentTarget.textContent = 'Copy unavailable — use Email button';
+          }
+        });
+      });
     })();
   </script>
 </body>

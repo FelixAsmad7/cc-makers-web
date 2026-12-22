@@ -351,6 +351,266 @@
   min-height: 348px;
 }
 
+/* V7 Lab Titanium Phone: Richer proportions on 900px+, snug fit on 768px laptops */
+.titanium-phone--lab {
+  max-width: 276px;
+  border-radius: 36px;
+  padding: 8px;
+}
+
+.titanium-phone--lab .titanium-phone__screen {
+  border-radius: 28px;
+  height: 416px;
+  min-height: 416px;
+  background: #FFFFFF;
+}
+
+.titanium-phone--lab .dynamic-island {
+  width: 68px;
+  height: 18px;
+  padding-right: 6px;
+}
+
+@media (min-width: 1024px) and (max-height: 810px) {
+  .titanium-phone--lab {
+    max-width: 256px;
+  }
+  .titanium-phone--lab .titanium-phone__screen {
+    height: 378px;
+    min-height: 378px;
+  }
+}
+
+/* Authentic Bottom Safari / Mobile Browser URL Bar (proves zero-app web experience) */
+.safari-url-bar {
+  background-color: #F2F2F7;
+  border-top: 1px solid rgba(24, 27, 31, 0.1);
+  padding: 5px 10px 7px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  flex-shrink: 0;
+}
+
+.safari-url-pill {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  background: #FFFFFF;
+  border: 1px solid rgba(24, 27, 31, 0.08);
+  border-radius: 8px;
+  padding: 3px 8px;
+  font-size: 9.5px;
+  font-weight: 500;
+  color: #3A3F47;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+/* Zero-CLS Dual Physical Hardware Stage (Keychain <-> Loyalty Card auto-loop) */
+.hardware-cycle-stage {
+  position: relative;
+  width: 146px;
+  height: 158px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.hardware-object {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transform: translateY(8px) scale(0.95);
+  pointer-events: none;
+  transition: opacity 220ms var(--ease-out-quint), transform 260ms var(--ease-out-quint);
+}
+
+.hardware-object.is-visible {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  pointer-events: auto;
+}
+
+/* Realistic Horizontal Matte NFC Loyalty Card (85.6 × 54mm ratio) */
+.physical-card-shell {
+  width: 138px;
+  height: 88px;
+  border-radius: 11px;
+  padding: 9px 10px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow:
+    0 22px 36px -14px rgba(0, 0, 0, 0.78),
+    0 1.5px 0 rgba(255, 255, 255, 0.2) inset,
+    0 -2px 0 rgba(0, 0, 0, 0.35) inset;
+  transition: background-color 240ms ease-out, border-color 240ms ease-out;
+}
+
+.physical-card-shell[data-brand="brewery"] {
+  background:
+    repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.03) 0px, rgba(255, 255, 255, 0.03) 1px, transparent 1px, transparent 3px),
+    linear-gradient(145deg, #3D6846 0%, #24422B 100%);
+  border: 1.5px solid #D9A758;
+  color: #F6E6CE;
+}
+
+.physical-card-shell[data-brand="bakery"] {
+  background:
+    repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.04) 0px, rgba(255, 255, 255, 0.04) 1px, transparent 1px, transparent 3px),
+    linear-gradient(145deg, #C9643D 0%, #964120 100%);
+  border: 1.5px solid #F6E6CE;
+  color: #F6E6CE;
+}
+
+.physical-card-shell[data-brand="spa"] {
+  background:
+    repeating-linear-gradient(0deg, rgba(24, 27, 31, 0.03) 0px, rgba(24, 27, 31, 0.03) 1px, transparent 1px, transparent 3px),
+    linear-gradient(145deg, #C47C61 0%, #9E573E 100%);
+  border: 1.5px solid #E5E8DC;
+  color: #FAF8F5;
+}
+
+/* Real-World Interaction Scene Thumbnail inside Tap & Scan Actions */
+.tap-scene-preview {
+  position: relative;
+  height: 100px;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid rgba(250, 248, 245, 0.16);
+  background: #111418;
+}
+
+.tap-scene-preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 520ms var(--ease-out-quint), opacity 240ms ease-out;
+}
+
+.tap-scene-preview:hover img {
+  transform: scale(1.04);
+}
+
+.nfc-beacon--sm {
+  position: relative;
+  width: 9px;
+  height: 9px;
+  border-radius: 9999px;
+  background-color: var(--petrol-cyan);
+  border: 1.5px solid var(--warm-white);
+  box-shadow: 0 0 12px rgba(103, 195, 222, 0.85);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .nfc-beacon--sm::after {
+    content: "";
+    position: absolute;
+    inset: -5px;
+    border-radius: 9999px;
+    border: 1.5px solid var(--petrol-cyan);
+    opacity: 0;
+    animation: nfc-radar 2.1s cubic-bezier(0.2, 0.8, 0.2, 1) infinite;
+  }
+}
+
+/* In-Phone Authentic Interactive Controls */
+.g-star-btn {
+  cursor: pointer;
+  padding: 2px;
+  border-radius: 6px;
+  color: #C4C7CE;
+  transition: transform var(--dur-press) var(--ease-out-quint), color 140ms ease-out;
+}
+
+.g-star-btn:hover {
+  transform: scale(1.16);
+}
+
+.g-star-btn:active {
+  transform: scale(0.92);
+}
+
+.g-star-btn.is-lit {
+  color: #F4B400;
+}
+
+.booking-slot-btn {
+  cursor: pointer;
+  border: 1px solid #DFD9D0;
+  background: #FAF8F5;
+  color: #181B1F;
+  transition: transform var(--dur-press) var(--ease-out-quint), background-color 160ms ease-out, border-color 160ms ease-out, color 160ms ease-out;
+}
+
+.booking-slot-btn:hover {
+  border-color: #A96147;
+}
+
+.booking-slot-btn:active {
+  transform: scale(0.96);
+}
+
+.booking-slot-btn[aria-pressed="true"] {
+  background: #A96147;
+  border-color: #A96147;
+  color: #FFFFFF;
+}
+
+.menu-item-row {
+  cursor: pointer;
+  width: 100%;
+  text-align: left;
+  border: 1px solid #E5E0D8;
+  background: #FAF8F5;
+  transition: transform var(--dur-press) var(--ease-out-quint), background-color 160ms ease-out, border-color 160ms ease-out;
+}
+
+.menu-item-row:hover {
+  border-color: #2F5338;
+}
+
+.menu-item-row:active {
+  transform: scale(0.98);
+}
+
+.menu-item-row[aria-pressed="true"] {
+  background: #EAF2EC;
+  border-color: #2F5338;
+}
+
+/* Lab Loop Mini Icon Button */
+.loop-icon-btn {
+  width: 24px;
+  height: 24px;
+  border-radius: 6px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(17, 20, 24, 0.9);
+  border: 1px solid rgba(250, 248, 245, 0.14);
+  color: #A6AEB8;
+  transition: color 150ms ease-out, border-color 150ms ease-out, transform var(--dur-press) var(--ease-out-quint);
+}
+
+.loop-icon-btn:hover {
+  color: #67C3DE;
+  border-color: rgba(103, 195, 222, 0.45);
+}
+
+.loop-icon-btn:active {
+  transform: scale(0.94);
+}
+
 .dynamic-island {
   width: 84px;
   height: 22px;

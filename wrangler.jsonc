@@ -1,0 +1,25 @@
+{
+  // Cloudflare configuration for your own account. Before the first deploy,
+  // replace database_id with the id that `npx wrangler d1 create cc-makers`
+  // prints, and create the bucket with `npx wrangler r2 bucket create cc-makers-logos`.
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "cc-makers",
+  "main": "./worker/index.ts",
+  "compatibility_date": "2026-05-15",
+  "compatibility_flags": ["nodejs_compat"],
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "cc-makers",
+      "database_id": "00000000-0000-4000-8000-000000000000",
+      "migrations_dir": "drizzle"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "BUCKET",
+      "bucket_name": "cc-makers-logos"
+    }
+  ],
+  "observability": { "enabled": true }
+}

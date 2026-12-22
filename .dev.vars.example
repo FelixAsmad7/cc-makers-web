@@ -1,0 +1,17 @@
+# Copy this file to .dev.vars for local development. In production, set each
+# value with: npx wrangler secret put NAME
+#
+# Username and password the browser asks for when you open a customer's logo
+# at /logos/<file>. Without ADMIN_PASSWORD, logo downloads stay switched off.
+# Use a long random password (20+ characters).
+ADMIN_USER=studio
+ADMIN_PASSWORD=
+
+# Any long random text. It hashes visitor IP addresses for the enquiry limit,
+# so the database never stores a real IP.
+RATE_LIMIT_SALT=
+
+# Optional Cloudflare Turnstile check on the forms. Set it together with
+# VITE_TURNSTILE_SITE_KEY in .env before running npm run build.
+# Cloudflare's always-pass test secret: 1x0000000000000000000000000000000AA
+TURNSTILE_SECRET_KEY=

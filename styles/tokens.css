@@ -1,4 +1,4 @@
-/* C&C Makers (Create & Connect) V5 — Taste · Impeccable · Emil Kowalski Motion · Scroll Craft */
+/* C&C Makers (Create & Connect) V4 — Precision Industrial Tech Design System */
 :root {
   --warm-white: #FAF8F5;
   --on-warm-white: #181B1F;
@@ -20,13 +20,8 @@
   --muted-on-dark: #A6AEB8;
   --error-red: #B42318;
   --error-bg: #FEF3F2;
-
-  /* Emil Kowalski Precision Motion Curves & Optimal Durations (180-240ms) */
-  --ease-out-quint: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-tactile: cubic-bezier(0.22, 1, 0.36, 1);
   --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
-  --dur-press: 120ms;
-  --dur-ui: 200ms;
-  --dur-reveal: 420ms;
 }
 
 /* Cross-Document View Transitions */
@@ -41,20 +36,20 @@
 }
 
 ::view-transition-group(.product-card-vt) {
-  animation-duration: 340ms;
-  animation-timing-function: var(--ease-out-quint);
+  animation-duration: 360ms;
+  animation-timing-function: var(--ease-tactile);
 }
 
 ::view-transition-new(.product-card-vt):only-child {
-  animation: vt-card-in 260ms var(--ease-out-quint) both;
+  animation: vt-card-in 300ms var(--ease-tactile) both;
 }
 
 ::view-transition-old(.product-card-vt):only-child {
-  animation: vt-card-out 180ms ease-in both;
+  animation: vt-card-out 200ms ease-in both;
 }
 
 @keyframes vt-card-in {
-  from { opacity: 0; transform: translateY(10px) scale(0.97); }
+  from { opacity: 0; transform: translateY(12px) scale(0.97); }
 }
 
 @keyframes vt-card-out {
@@ -98,19 +93,7 @@
 }
 
 /* =========================================================
-   EMIL KOWALSKI TACTILE PRESS FEEDBACK (120ms tactile snap)
-   ========================================================= */
-@media (prefers-reduced-motion: no-preference) {
-  .tactile-btn {
-    transition: transform var(--dur-press) var(--ease-out-quint), background-color var(--dur-ui) ease-out, border-color var(--dur-ui) ease-out, color var(--dur-ui) ease-out;
-  }
-  .tactile-btn:active {
-    transform: scale(0.97);
-  }
-}
-
-/* =========================================================
-   ROCK-SOLID FROSTED STICKY HEADER + SCROLL CRAFT PROGRESS RAIL
+   ROCK-SOLID FROSTED STICKY HEADER
    ========================================================= */
 .site-header {
   position: sticky;
@@ -121,7 +104,7 @@
   -webkit-backdrop-filter: blur(16px);
   backdrop-filter: blur(16px);
   border-bottom: 1px solid var(--greige);
-  transition: box-shadow var(--dur-ui) ease-out, background-color var(--dur-ui) ease-out;
+  transition: box-shadow 200ms ease-out, background-color 200ms ease-out;
 }
 
 .site-header.is-scrolled {
@@ -129,94 +112,45 @@
   box-shadow: 0 10px 30px -16px rgba(24, 27, 31, 0.22);
 }
 
-/* Scroll Craft Live Optical Progress Bar along bottom edge of header */
-.scroll-progress-bar {
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: -1px;
-  height: 2px;
-  background: linear-gradient(90deg, var(--petrol-blue) 0%, var(--petrol-cyan) 100%);
-  transform-origin: left center;
-  transform: scaleX(var(--scroll-progress, 0));
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  @supports (animation-timeline: scroll(root block)) {
-    @keyframes page-scroll-fill {
-      from { transform: scaleX(0); }
-      to   { transform: scaleX(1); }
-    }
-    .scroll-progress-bar {
-      animation: page-scroll-fill auto linear both;
-      animation-timeline: scroll(root block);
-    }
-  }
-}
-
-/* Mobile drawer opens from trigger origin (Emil Kowalski origin principle) */
-.mobile-drawer-origin {
-  transform-origin: top right;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .mobile-drawer-origin.is-opening {
-    animation: drawer-origin-in 210ms var(--ease-out-quint) both;
-  }
-  @keyframes drawer-origin-in {
-    from { opacity: 0; transform: translateY(-6px) scale(0.98); }
-    to   { opacity: 1; transform: translateY(0) scale(1); }
-  }
-}
-
 /* =========================================================
-   ARCHITECTURAL SURFACES (Gallery Light + Obsidian Lab)
+   ARCHITECTURAL SURFACES (Precision Industrial Tech)
    ========================================================= */
 .hero-ambient-stage {
   background-color: var(--warm-white);
   background-image:
     radial-gradient(ellipse 75% 50% at 50% 0%, rgba(239, 234, 226, 0.9) 0%, rgba(250, 248, 245, 0) 70%),
-    linear-gradient(to right, rgba(24, 27, 31, 0.028) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(24, 27, 31, 0.028) 1px, transparent 1px);
+    linear-gradient(to right, rgba(24, 27, 31, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(24, 27, 31, 0.03) 1px, transparent 1px);
   background-size: 100% 100%, 64px 64px, 64px 64px;
 }
 
 .obsidian-lab-surface {
   background-color: var(--obsidian);
   background-image:
-    radial-gradient(ellipse 60% 45% at 72% 28%, rgba(27, 94, 115, 0.25) 0%, transparent 68%),
-    radial-gradient(ellipse 40% 35% at 18% 80%, rgba(103, 195, 222, 0.08) 0%, transparent 65%),
+    radial-gradient(ellipse 60% 45% at 72% 28%, rgba(27, 94, 115, 0.28) 0%, transparent 68%),
+    radial-gradient(ellipse 40% 35% at 18% 80%, rgba(103, 195, 222, 0.09) 0%, transparent 65%),
     linear-gradient(to right, rgba(250, 248, 245, 0.032) 1px, transparent 1px),
     linear-gradient(to bottom, rgba(250, 248, 245, 0.032) 1px, transparent 1px);
   background-size: 100% 100%, 100% 100%, 48px 48px, 48px 48px;
 }
 
+/* Subtle CAD crosshair registration mark */
+.cad-corner {
+  position: relative;
+}
+
 /* =========================================================
-   KINETIC HERO ENTRANCE & SCROLL CRAFT HERO DEPTH PARALLAX
+   KINETIC HERO ENTRANCE (Visible at rest, opt-in motion)
    ========================================================= */
 @media (prefers-reduced-motion: no-preference) {
   @keyframes hero-rise {
     from { opacity: 0; transform: translateY(16px); }
     to   { opacity: 1; transform: translateY(0); }
   }
-  .hero-stagger-1 { animation: hero-rise 460ms var(--ease-out-quint) 20ms both; }
-  .hero-stagger-2 { animation: hero-rise 500ms var(--ease-out-quint) 100ms both; }
-  .hero-stagger-3 { animation: hero-rise 520ms var(--ease-out-quint) 180ms both; }
-  .hero-stagger-4 { animation: hero-rise 580ms var(--ease-out-quint) 240ms both; }
-
-  /* Scroll Craft Layer 01: Subtle physical scale & depth as Hero exits viewport */
-  @supports ((animation-timeline: view()) and (animation-range: exit)) {
-    @keyframes hero-reel-depth {
-      from { transform: scale(1) translateY(0); }
-      to   { transform: scale(0.965) translateY(-18px); }
-    }
-    .scroll-hero-depth {
-      animation: hero-reel-depth auto linear both;
-      animation-timeline: view(block);
-      animation-range: exit 0% exit 95%;
-    }
-  }
+  .hero-stagger-1 { animation: hero-rise 480ms var(--ease-tactile) 30ms both; }
+  .hero-stagger-2 { animation: hero-rise 520ms var(--ease-tactile) 110ms both; }
+  .hero-stagger-3 { animation: hero-rise 540ms var(--ease-tactile) 190ms both; }
+  .hero-stagger-4 { animation: hero-rise 600ms var(--ease-tactile) 260ms both; }
 }
 
 /* =========================================================
@@ -244,12 +178,12 @@
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  .reel-slide { transition: opacity 560ms var(--ease-out-quint); }
+  .reel-slide { transition: opacity 620ms var(--ease-tactile); }
   .reel-slide.is-active img { animation: ken-burns-drift 5.4s ease-out forwards; }
   .reel-stage[data-paused="true"] .reel-slide.is-active img { animation-play-state: paused; }
   @keyframes ken-burns-drift {
     from { transform: scale(1.01) translate3d(0, 0, 0); }
-    to   { transform: scale(1.06) translate3d(-0.9%, -0.5%, 0); }
+    to   { transform: scale(1.065) translate3d(-1%, -0.6%, 0); }
   }
 }
 
@@ -260,7 +194,7 @@
   border-radius: 9999px;
   background-color: var(--petrol-cyan);
   border: 2px solid var(--warm-white);
-  box-shadow: 0 0 18px rgba(103, 195, 222, 0.8);
+  box-shadow: 0 0 18px rgba(103, 195, 222, 0.75);
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -283,16 +217,14 @@
   }
 }
 
-/* Live Toast originates cleanly from bottom-left (Emil Kowalski origin) */
 .reel-toast {
-  transform-origin: bottom left;
-  transform: translateY(0) scale(1);
+  transform: translateY(0);
   opacity: 1;
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  .reel-toast.is-switching { opacity: 0; transform: translateY(6px) scale(0.97); }
-  .reel-toast { transition: opacity 200ms ease-out, transform 240ms var(--ease-out-quint); }
+  .reel-toast.is-switching { opacity: 0; transform: translateY(8px); }
+  .reel-toast { transition: opacity 220ms ease-out, transform 300ms var(--ease-tactile); }
 }
 
 .reel-progress-fill {
@@ -318,8 +250,17 @@
 }
 
 /* =========================================================
-   BESPOKE HARDWARE SIMULATOR: CUSTOM CLIENT-SHAPED TAGS + TITANIUM PHONE
+   BESPOKE HARDWARE SIMULATOR: MACHINED PHONE + PHYSICAL KEYCHAIN
    ========================================================= */
+.hardware-stage {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* Realistic Machined Titanium Smartphone Frame */
 .titanium-phone {
   position: relative;
   width: 100%;
@@ -330,7 +271,7 @@
   box-shadow:
     0 32px 68px -20px rgba(0, 0, 0, 0.72),
     0 0 0 1px rgba(255, 255, 255, 0.14) inset,
-    0 0 40px -12px rgba(103, 195, 222, 0.18);
+    0 0 40px -12px rgba(103, 195, 222, 0.22);
 }
 
 .titanium-phone__screen {
@@ -344,12 +285,14 @@
   flex-direction: column;
 }
 
+/* Dynamic Island Hardware Pill */
 .dynamic-island {
   width: 84px;
   height: 22px;
   border-radius: 9999px;
   background: #0d0f12;
   margin: 0 auto;
+  position: relative;
   display: flex;
   align-items: center;
   justify-content: flex-end;
@@ -364,7 +307,7 @@
   background: radial-gradient(circle at 35% 35%, #2b4c5e, #0d151a);
 }
 
-/* Native NFC System Notification originates cleanly from top-center Dynamic Island */
+/* Native iOS-style NFC Detected Banner Drop */
 .nfc-system-pill {
   position: absolute;
   top: 42px;
@@ -380,107 +323,90 @@
   gap: 10px;
   box-shadow: 0 14px 30px -10px rgba(0, 0, 0, 0.45);
   border: 1px solid rgba(103, 195, 222, 0.35);
-  transform-origin: top center;
   opacity: 0;
-  transform: translateY(-14px) scale(0.92);
+  transform: translateY(-16px) scale(0.96);
   pointer-events: none;
 }
 
 @media (prefers-reduced-motion: no-preference) {
   .nfc-system-pill.is-showing {
-    animation: nfc-toast-drop 2.2s var(--ease-out-quint) forwards;
+    animation: nfc-toast-drop 2.2s var(--ease-tactile) forwards;
   }
 
   @keyframes nfc-toast-drop {
-    0%   { opacity: 0; transform: translateY(-14px) scale(0.92); }
+    0%   { opacity: 0; transform: translateY(-16px) scale(0.95); }
     14%  { opacity: 1; transform: translateY(0) scale(1); }
     82%  { opacity: 1; transform: translateY(0) scale(1); }
-    100% { opacity: 0; transform: translateY(-8px) scale(0.96); }
+    100% { opacity: 0; transform: translateY(-10px) scale(0.97); }
   }
 }
 
-/* Physical Interactive Custom-Shaped Hardware Object (Adapts Shape & Client Colours!) */
+/* Physical Custom Matte Keychain Object (Tap-to-Phone Animation!) */
 .physical-tag-btn {
   position: relative;
   cursor: pointer;
   user-select: none;
   transform-origin: center;
-  transition: transform 220ms var(--ease-out-quint);
+  transition: transform 320ms var(--ease-tactile);
 }
 
 .physical-tag-btn:hover {
   transform: translateY(-4px) rotate(-2deg);
 }
 
-.physical-tag-btn:active {
-  transform: scale(0.96);
-}
-
-.physical-tag-shell {
-  width: 138px;
-  height: 162px;
-  overflow: hidden;
+.physical-tag-body {
+  width: 112px;
+  height: 152px;
+  border-radius: 22px;
+  background:
+    repeating-linear-gradient(
+      0deg,
+      rgba(255, 255, 255, 0.025) 0px,
+      rgba(255, 255, 255, 0.025) 1px,
+      transparent 1px,
+      transparent 3px
+    ),
+    linear-gradient(155deg, #2b3038 0%, #191c22 100%);
+  border: 1.5px solid rgba(255, 255, 255, 0.14);
+  box-shadow:
+    0 22px 36px -14px rgba(0, 0, 0, 0.72),
+    0 2px 0 rgba(255, 255, 255, 0.08) inset,
+    0 -3px 0 rgba(0, 0, 0, 0.45) inset;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: space-between;
-  padding: 15px 16px 20px;
-  box-shadow:
-    0 24px 40px -14px rgba(0, 0, 0, 0.72),
-    0 2px 0 rgba(255, 255, 255, 0.14) inset,
-    0 -3px 0 rgba(0, 0, 0, 0.35) inset;
-  transition: border-radius 260ms var(--ease-out-quint), background-color 220ms ease-out, border-color 220ms ease-out, width 220ms var(--ease-out-quint), height 220ms var(--ease-out-quint);
+  padding: 16px 12px;
+  transition: background-color 240ms ease-out, border-color 240ms ease-out;
 }
 
-/* Client Theme 1: Craft Brewery Hop-Green & Amber Botanical Shield */
-.physical-tag-shell[data-shape="hop"] {
-  width: 140px;
-  height: 164px;
-  padding: 16px 18px 26px;
-  border-radius: 50% 50% 48% 48% / 26% 26% 70% 70%;
+.physical-tag-body.is-warm-stone {
   background:
-    repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.03) 0px, rgba(255, 255, 255, 0.03) 1px, transparent 1px, transparent 3px),
-    linear-gradient(155deg, #4B7A54 0%, #2F5338 100%);
-  border: 2px solid #D9A758;
-}
-
-/* Client Theme 2: Artisan Bakery Burnt-Ochre & Butter-Cream Medallion */
-.physical-tag-shell[data-shape="sunburst"] {
-  border-radius: 9999px;
-  width: 148px;
-  height: 148px;
-  padding: 14px 16px 20px;
-  background:
-    repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.04) 0px, rgba(255, 255, 255, 0.04) 1px, transparent 1px, transparent 3px),
-    linear-gradient(150deg, #D06A42 0%, #A94B28 100%);
-  border: 2.5px solid #F6E6CE;
-}
-
-/* Client Theme 3: Botanical Wellness Terracotta-Clay & Soft Sage Arch */
-.physical-tag-shell[data-shape="arch"] {
-  width: 136px;
-  height: 162px;
-  padding: 16px 16px 18px;
-  border-radius: 70px 70px 18px 18px;
-  background:
-    repeating-linear-gradient(0deg, rgba(24, 27, 31, 0.03) 0px, rgba(24, 27, 31, 0.03) 1px, transparent 1px, transparent 3px),
-    linear-gradient(160deg, #C98267 0%, #A96147 100%);
-  border: 2px solid #E5E8DC;
+    repeating-linear-gradient(
+      0deg,
+      rgba(24, 27, 31, 0.03) 0px,
+      rgba(24, 27, 31, 0.03) 1px,
+      transparent 1px,
+      transparent 3px
+    ),
+    linear-gradient(155deg, #e7e1d7 0%, #cec6ba 100%);
+  border-color: rgba(255, 255, 255, 0.5);
 }
 
 @media (prefers-reduced-motion: no-preference) {
   .physical-tag-btn.is-tapping {
-    animation: keychain-physical-tap 740ms var(--ease-out-quint);
+    animation: keychain-physical-tap 760ms var(--ease-tactile);
   }
 
   @keyframes keychain-physical-tap {
     0%   { transform: translate3d(0, 0, 0) rotate(0deg); }
-    42%  { transform: translate3d(44px, -36px, 0) rotate(13deg) scale(1.04); }
-    58%  { transform: translate3d(44px, -36px, 0) rotate(13deg) scale(1.02); }
+    42%  { transform: translate3d(44px, -36px, 0) rotate(14deg) scale(1.04); }
+    58%  { transform: translate3d(44px, -36px, 0) rotate(14deg) scale(1.02); }
     100% { transform: translate3d(0, 0, 0) rotate(0deg); }
   }
 }
 
+/* Precision Electromagnetic Field Ripple on Phone Antenna */
 .em-wave-ring {
   position: absolute;
   left: 50%;
@@ -497,7 +423,7 @@
 
 @media (prefers-reduced-motion: no-preference) {
   .em-wave-ring.is-bursting {
-    animation: em-burst 680ms var(--ease-out-quint) forwards;
+    animation: em-burst 700ms var(--ease-tactile) forwards;
   }
 
   @keyframes em-burst {
@@ -506,7 +432,7 @@
   }
 
   .stamp-pop {
-    animation: stamp-spring 360ms var(--ease-spring) both;
+    animation: stamp-spring 400ms var(--ease-spring) both;
   }
 
   @keyframes stamp-spring {
@@ -515,16 +441,16 @@
   }
 
   .step-fade-in {
-    animation: step-enter 240ms var(--ease-out-quint) both;
+    animation: step-enter 280ms var(--ease-tactile) both;
   }
 
   @keyframes step-enter {
-    from { opacity: 0; transform: translateY(8px); }
+    from { opacity: 0; transform: translateY(10px); }
     to   { opacity: 1; transform: translateY(0); }
   }
 
   .price-tick {
-    animation: price-pulse 280ms var(--ease-out-quint);
+    animation: price-pulse 320ms var(--ease-tactile);
   }
 
   @keyframes price-pulse {
@@ -533,10 +459,11 @@
   }
 }
 
-/* Clean Segmented Switch */
+/* Clean Segmented Switch (NO colliding inner underlines!) */
 .lab-seg-btn {
+  position: relative;
   border: 1px solid transparent;
-  transition: background-color var(--dur-ui) ease-out, color var(--dur-ui) ease-out, border-color var(--dur-ui) ease-out;
+  transition: background-color 180ms ease-out, color 180ms ease-out, border-color 180ms ease-out;
 }
 
 .lab-seg-btn[aria-selected="true"] {
@@ -547,47 +474,21 @@
 }
 
 /* =========================================================
-   SCROLL CRAFT: LAYERED REVEALS WITH STAGGERED COLUMNS (A -> B -> C)
+   EDITORIAL MAGAZINE CARDS & SIGNAL BEAM
    ========================================================= */
+.editorial-tile__img {
+  transform: scale(1);
+}
+
 @media (prefers-reduced-motion: no-preference) {
-  @supports ((animation-timeline: view()) and (animation-range: entry)) {
-    @keyframes scroll-reveal-up {
-      from { opacity: 0.15; transform: translateY(24px); }
-      to   { opacity: 1; transform: translateY(0); }
-    }
-
-    .scroll-reveal {
-      animation: scroll-reveal-up auto linear both;
-      animation-timeline: view(block);
-      animation-range: entry 0% entry 28%;
-    }
-
-    .scroll-reveal-delay-1 {
-      animation-range: entry 4% entry 34%;
-    }
-    .scroll-reveal-delay-2 {
-      animation-range: entry 8% entry 40%;
-    }
+  .editorial-tile__img {
+    transition: transform 620ms var(--ease-tactile);
+  }
+  .editorial-tile:hover .editorial-tile__img {
+    transform: scale(1.05);
   }
 }
 
-.js-reveal-pending { opacity: 0; transform: translateY(18px); }
-.js-reveal-visible {
-  opacity: 1;
-  transform: translateY(0);
-  transition: opacity 420ms var(--ease-out-quint) var(--stagger-ms, 0ms), transform 460ms var(--ease-out-quint) var(--stagger-ms, 0ms);
-}
-
-/* Editorial Full-Bleed Tiles */
-.editorial-tile__img { transform: scale(1); }
-.editorial-tile-copy { text-shadow: 0 2px 14px rgba(17, 20, 24, 0.72); }
-
-@media (prefers-reduced-motion: no-preference) {
-  .editorial-tile__img { transition: transform 520ms var(--ease-out-quint); }
-  .editorial-tile:hover .editorial-tile__img { transform: scale(1.045); }
-}
-
-/* Animated Optical Signal Beam */
 .signal-track {
   position: relative;
   overflow: hidden;
@@ -603,27 +504,57 @@
     background: linear-gradient(90deg, transparent, var(--petrol-blue), var(--petrol-cyan), transparent);
     animation: signal-glide 3.4s cubic-bezier(0.4, 0, 0.2, 1) infinite;
   }
+
   @keyframes signal-glide {
     0%   { transform: translateX(0); }
     100% { transform: translateX(460%); }
   }
 }
 
+/* Scroll-Driven Reveals (Compositor safe) */
+@media (prefers-reduced-motion: no-preference) {
+  @supports ((animation-timeline: view()) and (animation-range: entry)) {
+    @keyframes scroll-reveal-up {
+      from { opacity: 0.2; transform: translateY(20px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    .scroll-reveal {
+      animation: scroll-reveal-up auto linear both;
+      animation-timeline: view(block);
+      animation-range: entry 0% entry 28%;
+    }
+  }
+}
+
+.js-reveal-pending { opacity: 0; transform: translateY(18px); }
+.js-reveal-visible {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 460ms var(--ease-tactile), transform 500ms var(--ease-tactile);
+}
+
 /* Tactile Product Cards & Native Accordions */
 @media (prefers-reduced-motion: no-preference) {
   .product-card {
-    transition: transform 220ms var(--ease-out-quint), border-color var(--dur-ui) ease-out, box-shadow 220ms ease-out;
+    transition: transform 240ms var(--ease-tactile), border-color 180ms ease-out, box-shadow 240ms ease-out;
   }
   .product-card:hover {
     transform: translateY(-4px);
     border-color: var(--petrol-blue);
     box-shadow: 0 20px 36px -20px rgba(24, 27, 31, 0.18);
   }
-  .product-card__img { transition: transform 420ms var(--ease-out-quint); }
-  .product-card:hover .product-card__img { transform: scale(1.04); }
+  .product-card__img {
+    transition: transform 460ms var(--ease-tactile);
+  }
+  .product-card:hover .product-card__img {
+    transform: scale(1.045);
+  }
 }
 
-.spec-accordion details { border-top: 1px solid var(--greige); }
+.spec-accordion details {
+  border-top: 1px solid var(--greige);
+}
 
 .spec-accordion summary {
   list-style: none;
@@ -637,7 +568,9 @@
   cursor: pointer;
 }
 
-.spec-accordion summary::-webkit-details-marker { display: none; }
+.spec-accordion summary::-webkit-details-marker {
+  display: none;
+}
 
 .spec-accordion summary::before {
   content: "";
@@ -655,7 +588,7 @@
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  .spec-accordion summary::before { transition: transform 180ms var(--ease-out-quint); }
+  .spec-accordion summary::before { transition: transform 180ms ease-out; }
 }
 
 .spec-accordion details::details-content {
@@ -664,18 +597,20 @@
   contain: layout;
 }
 
-.spec-accordion details:not([open])::details-content { block-size: 0; }
+.spec-accordion details:not([open])::details-content {
+  block-size: 0;
+}
 
 @media (prefers-reduced-motion: no-preference) {
   .spec-accordion details::details-content {
     transition: block-size, content-visibility, display;
-    transition-duration: 220ms;
-    transition-timing-function: var(--ease-out-quint);
+    transition-duration: 240ms;
+    transition-timing-function: ease-out;
     transition-behavior: allow-discrete;
   }
 }
 
-/* Form Validation After Interaction */
+/* Form Validation After Interaction (:user-invalid) */
 .field-error {
   display: none;
   color: var(--error-red);

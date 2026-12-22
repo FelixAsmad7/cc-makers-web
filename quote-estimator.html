@@ -51,7 +51,7 @@
       }
     };
   </script>
-  <link rel="stylesheet" href="styles/tokens.css?v=6">
+  <link rel="stylesheet" href="styles/tokens.css?v=5">
 </head>
 <body class="bg-warm-white text-on-warm-white font-body antialiased selection:bg-petrol-blue selection:text-white">
   <div class="min-h-screen flex flex-col">
@@ -450,59 +450,6 @@
                 </button>
               </div>
             </section>
-
-            <!-- V6 IN-PLACE CONFIRMATION CARD MORPH -->
-            <section id="quote-confirmation-card" hidden aria-live="polite" class="confirm-card-morph rounded-xl bg-charcoal-grey text-on-charcoal-grey border border-warm-white/15 p-7 sm:p-9 flex flex-col gap-6 shadow-2xl">
-              <div class="flex flex-wrap items-center justify-between gap-3">
-                <span id="confirm-status-pill" class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-petrol-blue text-white text-xs font-semibold tracking-wider uppercase">
-                  <span class="material-symbols-outlined text-sm" aria-hidden="true">verified</span>
-                  Quote Brief Ready
-                </span>
-                <span id="confirm-ref-id" class="text-xs font-semibold text-petrol-cyan tabular-nums tracking-wider">REF CC-2026-0000</span>
-              </div>
-
-              <div class="flex flex-col gap-2">
-                <h2 id="confirm-heading" tabindex="-1" class="font-display font-bold text-3xl sm:text-4xl text-warm-white tracking-[-0.03em] leading-tight focus-visible:outline-none">
-                  Ready to send!
-                </h2>
-                <p id="confirm-lead" class="text-sm sm:text-base text-muted-on-dark leading-relaxed">
-                  Your brief is verified and formatted. Click below to open your email app to hello@ccmakers.com.au or copy your summary for SMS/WhatsApp.
-                </p>
-              </div>
-
-              <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
-                <div class="rounded-lg bg-white/5 border border-white/10 p-4 flex flex-col gap-1">
-                  <span class="text-[11px] font-semibold uppercase tracking-wider text-muted-on-dark">Item &amp; Qty</span>
-                  <span id="confirm-item" class="font-display font-bold text-sm text-warm-white leading-snug">50× Branded Coasters</span>
-                </div>
-                <div class="rounded-lg bg-white/5 border border-white/10 p-4 flex flex-col gap-1">
-                  <span class="text-[11px] font-semibold uppercase tracking-wider text-muted-on-dark">Smart Tech</span>
-                  <span id="confirm-smart" class="font-display font-bold text-sm text-warm-white leading-snug">NFC + QR Backup</span>
-                </div>
-                <div class="rounded-lg bg-white/5 border border-white/10 p-4 flex flex-col gap-1">
-                  <span class="text-[11px] font-semibold uppercase tracking-wider text-muted-on-dark">Fulfilment &amp; Guide</span>
-                  <span id="confirm-delivery" class="font-display font-bold text-sm text-warm-white leading-snug tabular-nums">Adelaide Pickup</span>
-                </div>
-              </div>
-
-              <div id="confirm-actions" class="flex flex-wrap items-center gap-3 pt-1">
-                <a id="confirm-mailto-btn" href="mailto:hello@ccmakers.com.au" class="tactile-btn inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-md bg-petrol-cyan text-charcoal-grey text-sm font-bold hover:bg-warm-white transition-colors duration-150">
-                  <span class="material-symbols-outlined text-base" aria-hidden="true">mail</span>
-                  Open Email to Send Now
-                </a>
-                <button type="button" id="confirm-copy-btn" class="tactile-btn inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-md bg-white/10 border border-white/20 text-warm-white text-sm font-semibold hover:bg-white/20 transition-colors duration-150">
-                  <span class="material-symbols-outlined text-base" aria-hidden="true">content_copy</span>
-                  <span>Copy Quote Summary</span>
-                </button>
-              </div>
-
-              <div class="pt-3 border-t border-white/12 flex flex-wrap items-center justify-between gap-3 text-xs text-muted-on-dark">
-                <button type="button" id="confirm-edit-btn" class="inline-flex items-center gap-1.5 font-semibold text-warm-white hover:text-petrol-cyan transition-colors duration-150">
-                  ← Edit Quote Details
-                </button>
-                <a href="index.html" class="hover:text-warm-white transition-colors duration-150">Return to C&amp;C Makers Home</a>
-              </div>
-            </section>
           </form>
 
           <!-- RIGHT: CALM, HONEST PREVIEW & INDICATIVE ESTIMATE CARD (5 cols) -->
@@ -643,7 +590,7 @@
         'none': 'No Smart Tech'
       };
 
-      // Pre-fill from URL parameters (?product=, ?pack=, ?qty=, ?smart=, ?notes=)
+      // Pre-fill from URL parameters (?product= or ?pack=)
       const params = new URLSearchParams(window.location.search);
       const qtyInput = document.getElementById('qty-input');
       const notesInput = document.getElementById('project-notes');
@@ -652,10 +599,6 @@
 
       const packKey = params.get('pack');
       const prodParam = params.get('product');
-      const qtyParam = parseInt(params.get('qty'), 10);
-      const smartParam = params.get('smart');
-      const notesParam = params.get('notes');
-
       if (packKey && PACK_PRESETS[packKey]) {
         const p = PACK_PRESETS[packKey];
         document.querySelector(`input[name="product"][value="${p.product}"]`).checked = true;
@@ -669,17 +612,6 @@
         qtyInput.value = PRODUCTS[prodParam].defaultQty;
       }
 
-      if (!isNaN(qtyParam) && qtyParam >= 1 && qtyParam <= 5000) {
-        qtyInput.value = String(qtyParam);
-      }
-      if (smartParam && SMART_LABELS[smartParam]) {
-        const smartRadio = document.querySelector(`input[name="smartMode"][value="${smartParam}"]`);
-        if (smartRadio) smartRadio.checked = true;
-      }
-      if (notesParam) {
-        notesInput.value = notesParam;
-      }
-
       // Step Navigation
       let currentStep = 1;
       const stepPanels = [1, 2, 3, 4].map((n) => document.getElementById(`step-${n}`));
@@ -691,11 +623,6 @@
           qtyInput.setAttribute('aria-invalid', 'true');
           qtyInput.focus();
           return;
-        }
-        const confirmCardEl = document.getElementById('quote-confirmation-card');
-        if (confirmCardEl) {
-          confirmCardEl.hidden = true;
-          confirmCardEl.classList.remove('is-active');
         }
         currentStep = stepNum;
         stepPanels.forEach((panel, idx) => {
@@ -871,73 +798,9 @@
         if (e.target.getAttribute('aria-invalid') === 'true') syncFieldAria(e.target);
       });
 
-      // Honest Quote Submission Handler with In-Place Confirmation Card Morph
+      // Honest Quote Submission Handler (Never Fakes Success on Failure)
       const feedbackBox = document.getElementById('submit-feedback');
       const submitBtn = document.getElementById('submit-quote-btn');
-      const confirmCard = document.getElementById('quote-confirmation-card');
-      const confirmStatusPill = document.getElementById('confirm-status-pill');
-      const confirmRefId = document.getElementById('confirm-ref-id');
-      const confirmHeading = document.getElementById('confirm-heading');
-      const confirmLead = document.getElementById('confirm-lead');
-      const confirmItem = document.getElementById('confirm-item');
-      const confirmSmart = document.getElementById('confirm-smart');
-      const confirmDelivery = document.getElementById('confirm-delivery');
-      const confirmMailtoBtn = document.getElementById('confirm-mailto-btn');
-      const confirmCopyBtn = document.getElementById('confirm-copy-btn');
-      let latestSummaryText = '';
-
-      function showConfirmationCard({ mode, refId, payload, mailtoHref, summaryText }) {
-        latestSummaryText = summaryText;
-        document.getElementById('step-4').hidden = true;
-        feedbackBox.hidden = true;
-
-        confirmRefId.textContent = `REF ${refId}`;
-        confirmItem.textContent = `${payload.quantity}× ${payload.product}`;
-        confirmSmart.textContent = payload.smartTech;
-        confirmDelivery.innerHTML = '';
-        confirmDelivery.appendChild(document.createTextNode(payload.delivery));
-        const guideSpan = document.createElement('span');
-        guideSpan.className = 'block text-xs font-semibold text-petrol-cyan mt-0.5 whitespace-nowrap';
-        guideSpan.textContent = payload.indicativeEstimate;
-        confirmDelivery.appendChild(guideSpan);
-        confirmMailtoBtn.href = mailtoHref;
-
-        if (mode === 'sent') {
-          confirmStatusPill.innerHTML = '<span class="material-symbols-outlined text-sm" aria-hidden="true">check_circle</span> Quote Request Received';
-          confirmHeading.textContent = `We’ve got it, ${payload.name}!`;
-          confirmLead.textContent = `Your brief for ${payload.quantity}× ${payload.product} has been received. We’ll send your exact AUD quote and digital proof to ${payload.email}.`;
-        } else {
-          confirmStatusPill.innerHTML = '<span class="material-symbols-outlined text-sm" aria-hidden="true">verified</span> Quote Brief Ready';
-          confirmHeading.textContent = `Ready to send, ${payload.name}!`;
-          confirmLead.textContent = `Summary verified and formatted. Click below to open your email app to ${STUDIO_EMAIL} or copy your brief for SMS/WhatsApp.`;
-        }
-
-        const copyLabel = confirmCopyBtn.querySelector('span:last-child');
-        if (copyLabel) copyLabel.textContent = 'Copy Quote Summary';
-
-        confirmCard.hidden = false;
-        confirmCard.classList.remove('is-active');
-        void confirmCard.offsetWidth;
-        confirmCard.classList.add('is-active');
-        confirmCard.scrollIntoView({ behavior: 'smooth', block: 'center' });
-        setTimeout(() => confirmHeading.focus({ preventScroll: true }), 120);
-      }
-
-      confirmCopyBtn?.addEventListener('click', async () => {
-        const label = confirmCopyBtn.querySelector('span:last-child');
-        try {
-          await navigator.clipboard.writeText(latestSummaryText);
-          if (label) label.textContent = 'Copied to clipboard ✓';
-        } catch {
-          if (label) label.textContent = 'Copy unavailable — use Email';
-        }
-      });
-
-      document.getElementById('confirm-edit-btn')?.addEventListener('click', () => {
-        confirmCard.hidden = true;
-        confirmCard.classList.remove('is-active');
-        goToStep(4);
-      });
 
       form.addEventListener('submit', async (e) => {
         e.preventDefault();
@@ -1010,7 +873,9 @@
               body: JSON.stringify(payload)
             });
             if (!res.ok) throw new Error(`HTTP ${res.status}`);
-            showConfirmationCard({ mode: 'sent', refId, payload, mailtoHref, summaryText });
+            feedbackBox.className = 'rounded-lg border border-petrol-blue bg-petrol-blue-soft/40 text-charcoal-grey p-5 flex flex-col gap-2 text-sm';
+            feedbackBox.innerHTML = `<p class="font-bold text-petrol-blue">Quote request received (${refId})</p><p>Thank you, ${payload.name}. We have received your ${payload.quantity}× ${payload.product} brief and will send your exact AUD quote and digital proof to <strong>${payload.email}</strong>.</p>`;
+            feedbackBox.hidden = false;
           } catch (err) {
             feedbackBox.className = 'rounded-lg border border-[#B42318] bg-[#FEF3F2] text-charcoal-grey p-5 flex flex-col gap-3 text-sm';
             feedbackBox.innerHTML = `<p class="font-bold text-[#B42318]">We could not send automatically right now</p><p>Please use the direct email option below so your quote brief (${refId}) is not lost.</p><a href="${mailtoHref}" class="inline-flex items-center justify-center px-4 py-2.5 rounded-md bg-petrol-blue text-on-petrol-blue text-xs font-semibold w-fit">Send via Email App</a>`;
@@ -1022,8 +887,33 @@
           return;
         }
 
-        // Static hosting mode: morph Step 4 into honest, celebratory Confirmation Card
-        showConfirmationCard({ mode: 'static', refId, payload, mailtoHref, summaryText });
+        // Static hosting mode: honest direct dispatch with verified reference ID
+        feedbackBox.className = 'rounded-lg border border-petrol-blue bg-light-beige text-charcoal-grey p-5 flex flex-col gap-3 text-sm';
+        feedbackBox.innerHTML = `
+          <p class="font-headline font-bold text-base text-petrol-blue">Quote Brief Ready · Ref ${refId}</p>
+          <p class="text-xs text-muted-ink leading-relaxed">
+            Summary verified for <strong>${payload.quantity}× ${payload.product}</strong> (${payload.indicativeEstimate}). Click below to open your pre-filled email to <strong>${STUDIO_EMAIL}</strong> or copy your brief to send via SMS/WhatsApp:
+          </p>
+          <div class="flex flex-wrap gap-2.5 pt-1">
+            <a href="${mailtoHref}" class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-md bg-petrol-blue text-on-petrol-blue text-xs font-semibold hover:bg-petrol-blue-hover">
+              <span class="material-symbols-outlined text-base" aria-hidden="true">mail</span>
+              Open Email to Send Now
+            </a>
+            <button type="button" id="copy-quote-btn" class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-md bg-warm-white border border-greige text-charcoal-grey text-xs font-semibold hover:border-petrol-blue">
+              <span class="material-symbols-outlined text-base" aria-hidden="true">content_copy</span>
+              Copy Quote Summary
+            </button>
+          </div>`;
+        feedbackBox.hidden = false;
+
+        document.getElementById('copy-quote-btn')?.addEventListener('click', async (ev) => {
+          try {
+            await navigator.clipboard.writeText(summaryText);
+            ev.currentTarget.textContent = 'Copied to clipboard ✓';
+          } catch {
+            ev.currentTarget.textContent = 'Copy unavailable — use Email button';
+          }
+        });
       });
     })();
   </script>
